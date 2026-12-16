@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T16:58:17+09:00",
- "count": 43,
+ "updated": "2026-12-16T18:02:52+09:00",
+ "count": 19,
  "cases": [
   {
    "id": "AB-1108",
@@ -63,111 +63,6 @@
    "posted": "2026-12-15"
   },
   {
-   "id": "AB-1088",
-   "title": "保険代理店向けAIサービスのシステム要件定義",
-   "category": "AI導入PM・PMO",
-   "industry": "保険",
-   "summary": "大手SIerが進める保険代理店向けAI活用型サービス（SaaS×BPO）の構築で、システム要件定義を担当する。",
-   "must": [
-    "要件定義・設計の経験",
-    "業務要件をシステム要件に落とし込んだ経験",
-    "顧客折衝・ドキュメント作成"
-   ],
-   "nice": [
-    "保険業界の業務知見",
-    "AIエージェントの知見"
-   ],
-   "reward": "〜81万円",
-   "reward_value": 81,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "2027年1月1日",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "AB-1090",
-   "title": "保険代理店向けAIサービスの業務設計・BPR",
-   "category": "業務改革・AI活用推進",
-   "industry": "保険",
-   "summary": "大手SIerが進める保険代理店向けAI活用型サービス（SaaS×BPO）の構築で、業務要件定義と業務設計を担う。",
-   "must": [
-    "金融業の業務知見",
-    "BPR・業務要件定義の経験",
-    "業務コンサルティング経験"
-   ],
-   "nice": [
-    "AIを使った業務改革の経験",
-    "BPOサービスの業務設計"
-   ],
-   "reward": "〜81万円",
-   "reward_value": 81,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "2027年1月1日",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "AB-1116",
-   "title": "AXコンサルタント（稼働60%）",
-   "category": "業務改革・AI活用推進",
-   "industry": "",
-   "summary": "大企業の業務改革・AX（AI活用）プロジェクトで、生成AI・AIエージェントのユースケースをPoCで終わらせず本番運用に近づける。",
-   "must": [
-    "大企業での業務改革・DX/AXのリード経験",
-    "生成AIユースケースを本番に近づけた経験",
-    "経営層・部門長との合意形成"
-   ],
-   "nice": [],
-   "reward": "スキル見合い",
-   "reward_value": null,
-   "remote": "一部リモート",
-   "area": "",
-   "utilization": "60%",
-   "start": "2027-01 or 02スタート",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "AB-1160",
-   "title": "購買システムのAI需要予測機能の開発",
-   "category": "データ・AI基盤",
-   "industry": "製造業",
-   "summary": "大手製造業の購買システムに、AIによる需要予測機能を開発する。",
-   "must": [
-    "Python・PyTorch・Pandas",
-    "AWS（Fargate・Lambda）・Docker"
-   ],
-   "nice": [],
-   "reward": "スキル見合い",
-   "reward_value": null,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "AB-1063",
-   "title": "生成AIマルチテナントSaaSのAIアーキテクト",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "生成AIを使ったマルチテナントSaaSで、バックエンドとクラウド基盤のアーキテクチャ設計・技術選定をリードする。",
-   "must": [
-    "バックエンド開発",
-    "クラウド基盤の設計・構築",
-    "アーキテクチャ設計・技術選定のリード"
-   ],
-   "nice": [],
-   "reward": "〜76万円",
-   "reward_value": 76,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "即日",
-   "posted": "2026-12-13"
-  },
-  {
    "id": "AB-1010",
    "title": "AI駆動開発・AI導入リード（仕様駆動開発）",
    "category": "業務改革・AI活用推進",
@@ -186,69 +81,6 @@
    "utilization": "",
    "start": "即日",
    "posted": "2026-12-12"
-  },
-  {
-   "id": "AB-986",
-   "title": "コールセンター向けAIシステムの企画・開発推進",
-   "category": "AI導入PM・PMO",
-   "industry": "",
-   "summary": "コールセンター向けの音声AI・ボイスボット・チャットボット・生成AIの企画と開発を、リーダーとして推進する。",
-   "must": [
-    "生成AIシステムの開発・導入経験",
-    "業務ヒアリングからの要件整理",
-    "AI製品の比較・選定"
-   ],
-   "nice": [
-    "コールセンターシステムの導入経験",
-    "RAGを用いたFAQ検索の知識"
-   ],
-   "reward": "〜48万円",
-   "reward_value": 48,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "2027年1月1日",
-   "posted": "2026-12-12"
-  },
-  {
-   "id": "AB-1013",
-   "title": "全社AI推進・AIガバナンス設計支援（副業向け）",
-   "category": "AI戦略・構想",
-   "industry": "",
-   "summary": "全社AI推進・DXのグランドデザインと、生成AIのセキュリティ・ガバナンス・運用ルール策定をPMとして支援する。月20〜60時間の低稼働。",
-   "must": [
-    "全社AI推進またはDX構想策定の経験",
-    "セキュリティ・ガバナンス・運用ルール策定の知見",
-    "経営層と現場を巻き込んだPM経験"
-   ],
-   "nice": [],
-   "reward": "〜27万円",
-   "reward_value": 27,
-   "remote": "要相談",
-   "area": "大阪",
-   "utilization": "月20〜60時間",
-   "start": "2027年1月~長期",
-   "posted": "2026-12-12"
-  },
-  {
-   "id": "AB-828",
-   "title": "大手EC向けショッピングAIエージェント開発",
-   "category": "生成AI開発・PoC",
-   "industry": "EC",
-   "summary": "大手ECサイト向けに、買い物機能を備えたAIエージェントを開発する。",
-   "must": [
-    "PythonでのAIエージェント開発",
-    "MCPサーバの開発",
-    "LangChain・AutoGen等"
-   ],
-   "nice": [],
-   "reward": "〜48万円",
-   "reward_value": 48,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "随時~",
-   "posted": "2026-12-10"
   },
   {
    "id": "AB-709",
@@ -293,25 +125,6 @@
    "posted": "2026-12-09"
   },
   {
-   "id": "AB-730",
-   "title": "AIエージェント実行基盤の開発推進",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "AIトランジションのプロジェクトで、AIエージェントの実行基盤となるAI基盤の開発を推進する。",
-   "must": [
-    "生成AI・AIエージェントを使った業務アプリ開発",
-    "基本設計以降を一人称で進められること"
-   ],
-   "nice": [],
-   "reward": "〜66万円",
-   "reward_value": 66,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "2027年1月1日",
-   "posted": "2026-12-09"
-  },
-  {
    "id": "AB-641",
    "title": "AX支援案件のテックリード（全体設計）",
    "category": "生成AI開発・PoC",
@@ -325,42 +138,6 @@
    "area": "",
    "utilization": "",
    "start": "1月〜",
-   "posted": "2026-12-08"
-  },
-  {
-   "id": "AB-640",
-   "title": "生成AI×業務システムのFDE",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "学習管理システムに生成AIを組み込む開発を、顧客に近い立場（FDE）で担う。",
-   "must": [],
-   "nice": [],
-   "reward": "〜81万円",
-   "reward_value": 81,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "1月〜",
-   "posted": "2026-12-08"
-  },
-  {
-   "id": "AB-643",
-   "title": "データマネジメント推進のPM",
-   "category": "データ・AI基盤",
-   "industry": "",
-   "summary": "DWH・BI・データ連携・データガバナンスなど、データ利活用基盤のプロジェクトをPM／PLとして推進する。将来的にAI活用へ広げる。",
-   "must": [
-    "PMまたはPL経験5年以上",
-    "データマネジメント・データ基盤の企画推進",
-    "要件定義・計画・見積・進捗品質管理"
-   ],
-   "nice": [],
-   "reward": "〜81万円",
-   "reward_value": 81,
-   "remote": "要相談",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "即日〜中長期",
    "posted": "2026-12-08"
   },
   {
@@ -393,26 +170,6 @@
    "area": "東京都内",
    "utilization": "",
    "start": "1月〜",
-   "posted": "2026-12-04"
-  },
-  {
-   "id": "AB-619",
-   "title": "自治体DX向けAIエージェント・音声マイニングPoC",
-   "category": "生成AI開発・PoC",
-   "industry": "自治体",
-   "summary": "自治体向けDXプロジェクトで、業務特化型のAIエージェントや音声マイニングのPoCを設計・実装・評価する。",
-   "must": [
-    "AIエージェントの設計・開発",
-    "PoCの設計・実装・評価",
-    "外部システム・API連携"
-   ],
-   "nice": [],
-   "reward": "〜72万円",
-   "reward_value": 72,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "2027年1月中旬~2027年3月末",
    "posted": "2026-12-04"
   },
   {
@@ -464,38 +221,6 @@
    "posted": "2026-12-03"
   },
   {
-   "id": "AB-585",
-   "title": "EC向けAI SaaS（検索・レコメンド）の導入PM",
-   "category": "AI導入PM・PMO",
-   "industry": "EC",
-   "summary": "EC事業者へのAI SaaS（サイト内検索・レコメンド）の導入を、PMとして推進する。開発作業はなし。",
-   "must": [],
-   "nice": [],
-   "reward": "〜81万円",
-   "reward_value": 81,
-   "remote": "出社中心",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "",
-   "posted": "2026-12-03"
-  },
-  {
-   "id": "AB-577",
-   "title": "ダイナミックプライシングの機械学習・数理最適化",
-   "category": "データ・AI基盤",
-   "industry": "EC",
-   "summary": "EC事業のダイナミックプライシングに向けて、機械学習と数理最適化のアルゴリズムを開発する。",
-   "must": [],
-   "nice": [],
-   "reward": "〜76万円",
-   "reward_value": 76,
-   "remote": "出社中心",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "1月〜長期",
-   "posted": "2026-12-03"
-  },
-  {
    "id": "AB-479",
    "title": "AI駆動開発の導入・定着支援（SIerのAI推進組織）",
    "category": "業務改革・AI活用推進",
@@ -516,22 +241,6 @@
    "posted": "2026-12-01"
   },
   {
-   "id": "AB-463",
-   "title": "生成AI導入提案のプリセールス",
-   "category": "AIプロダクト・事業開発",
-   "industry": "",
-   "summary": "生成AIの導入に向けた技術提案、デモ、PoCの企画を担う。案件によりオンサイト・出張あり。",
-   "must": [],
-   "nice": [],
-   "reward": "〜72万円",
-   "reward_value": 72,
-   "remote": "一部リモート",
-   "area": "",
-   "utilization": "",
-   "start": "即日",
-   "posted": "2026-11-30"
-  },
-  {
    "id": "AB-449",
    "title": "生成AI導入支援（AXエンジニア）",
    "category": "業務改革・AI活用推進",
@@ -545,45 +254,6 @@
    "area": "一都三県",
    "utilization": "",
    "start": "即日",
-   "posted": "2026-11-27"
-  },
-  {
-   "id": "AB-452",
-   "title": "ローカルLLM・RAGの技術検証",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "ローカルLLMとRAGの技術検証をリードし、検討結果を顧客に説明する。",
-   "must": [
-    "Linux／Docker／Python",
-    "RAGの構築経験",
-    "技術検討をリードし顧客に説明した経験"
-   ],
-   "nice": [],
-   "reward": "〜72万円",
-   "reward_value": 72,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "2027年1月~2027年3月末",
-   "posted": "2026-11-27"
-  },
-  {
-   "id": "AB-453",
-   "title": "社内業務向けAIエージェントのPoC開発",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "社内業務を対象に、Azure／Microsoft 365環境でAIエージェントのPoCを設計・実装する。",
-   "must": [
-    "AIエージェントの設計・実装経験",
-    "一人称で作業を進められること"
-   ],
-   "nice": [],
-   "reward": "〜72万円",
-   "reward_value": 72,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "2027年1月~2027年3月末",
    "posted": "2026-11-27"
   },
   {
@@ -624,38 +294,6 @@
    "posted": "2026-11-26"
   },
   {
-   "id": "AB-433",
-   "title": "AI駆動開発の内製化支援",
-   "category": "業務改革・AI活用推進",
-   "industry": "",
-   "summary": "開発組織へのAI駆動開発の導入と内製化を、開発メンバー兼推進役として支援する。",
-   "must": [],
-   "nice": [],
-   "reward": "〜63万円",
-   "reward_value": 63,
-   "remote": "要相談",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "随時",
-   "posted": "2026-11-25"
-  },
-  {
-   "id": "AB-420",
-   "title": "仮想経営会議AIエージェントの構築支援",
-   "category": "生成AI開発・PoC",
-   "industry": "製造業",
-   "summary": "経営会議を模擬するAIエージェントのPoC構築を支援する。",
-   "must": [],
-   "nice": [],
-   "reward": "〜45万円",
-   "reward_value": 45,
-   "remote": "要相談",
-   "area": "",
-   "utilization": "",
-   "start": "",
-   "posted": "2026-11-25"
-  },
-  {
    "id": "AB-411",
    "title": "金融機関向けAIプロダクトのPdM（Tech PM）",
    "category": "AIプロダクト・事業開発",
@@ -692,63 +330,6 @@
    "posted": "2026-11-18"
   },
   {
-   "id": "AB-281",
-   "title": "生成AIベンダーのBizDev・AIコンサル・PM",
-   "category": "AI導入PM・PMO",
-   "industry": "",
-   "summary": "RAG製品を持つ生成AIベンダーで、大企業向けの生成AI導入をBizDev・コンサル・PMの立場で推進する。",
-   "must": [
-    "SIerのPM、またはコンサルファーム出身（IT・DXコンサル）",
-    "大企業でのAzure生成AI環境の構築支援",
-    "工数見積もり",
-    "要件定義での顧客折衝"
-   ],
-   "nice": [],
-   "reward": "〜85万円",
-   "reward_value": 85,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "随時",
-   "posted": "2026-11-18"
-  },
-  {
-   "id": "AB-367",
-   "title": "AI・データ活用ソリューションのPM",
-   "category": "AI導入PM・PMO",
-   "industry": "",
-   "summary": "大企業向けAI・データ活用ソリューションのデリバリーを推進する。顧客折衝から開発調整、納品・受入まで一連を主体的に回す。",
-   "must": [
-    "SI・ITコンサル・SaaS導入等のPM経験",
-    "WBS・課題・リスク・品質の管理",
-    "ビジネス要求を開発要件に落とし込むIT知識"
-   ],
-   "nice": [],
-   "reward": "〜72万円",
-   "reward_value": 72,
-   "remote": "一部リモート",
-   "area": "",
-   "utilization": "60~100 %",
-   "start": "ASAP",
-   "posted": "2026-11-18"
-  },
-  {
-   "id": "AB-360",
-   "title": "AI作図・検図支援システムの検証・開発",
-   "category": "生成AI開発・PoC",
-   "industry": "製造業",
-   "summary": "設備機器メーカーの作図・検図業務を支援するAIシステムについて、要件定義から検証・開発・導入までを担う。まずは3か月程度の検証フェーズ。",
-   "must": [],
-   "nice": [],
-   "reward": "スキル見合い",
-   "reward_value": null,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "",
-   "posted": "2026-11-18"
-  },
-  {
    "id": "AB-220",
    "title": "生成AIプロダクトのプリセールス",
    "category": "AIプロダクト・事業開発",
@@ -758,38 +339,6 @@
    "nice": [],
    "reward": "〜139万円",
    "reward_value": 139,
-   "remote": "要相談",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "随時〜長期",
-   "posted": "2026-11-17"
-  },
-  {
-   "id": "AB-221",
-   "title": "業務課題をAIで解決するForward Deployed Engineer",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "顧客の業務に入り込み、LLMを使った業務ワークフローの設計、AIエージェントのPoC、開発、本番導入までを支援する。",
-   "must": [],
-   "nice": [],
-   "reward": "〜85万円",
-   "reward_value": 85,
-   "remote": "要相談",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "随時〜長期",
-   "posted": "2026-11-17"
-  },
-  {
-   "id": "AB-219",
-   "title": "大企業のAI変革をリードするAIコンサルタント",
-   "category": "AI戦略・構想",
-   "industry": "",
-   "summary": "AI導入の構想策定、業務の棚卸し、KPI・ROIの設計、AIガバナンスの整備から実装支援まで、企業のAI変革を一貫して支援する。",
-   "must": [],
-   "nice": [],
-   "reward": "スキル見合い",
-   "reward_value": null,
    "remote": "要相談",
    "area": "東京都内",
    "utilization": "",

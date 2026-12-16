@@ -66,16 +66,16 @@ nav .btn { min-height: 38px; padding: 0 16px; font-size: 13.5px; color: #fff; }
 .facts dd { font-weight: 700; font-size: 15px; }
 .slab { background: var(--yel); padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; }
 .slab .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; font-weight: 700; }
-.slab .big { font-size: clamp(64px, 8vw, 104px); font-weight: 800; line-height: 1; margin: 10px 0 4px; }
-.slab .big small { font: 900 22px "Noto Sans JP", sans-serif; margin-left: 6px; }
-.slab .med { font-size: 15px; margin-bottom: 22px; }
-.slab .med b { font-size: 22px; }
-.bars { list-style: none; border-top: 2px solid var(--ink); margin-top: auto; }
-.bars button { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 11.5em minmax(0, 1fr) 2.2em; gap: 10px; align-items: center; width: 100%; min-height: 40px; border-bottom: 1px solid rgba(16,20,24,.18); font-size: 14px; }
-.bars button:hover span:first-child, .bars button:focus-visible span:first-child { text-decoration: underline; }
-.bars .bar { height: 10px; background: rgba(16,20,24,.14); }
-.bars .bar i { display: block; height: 100%; background: var(--ink); }
-.bars .n { text-align: right; font-weight: 800; }
+.floor { font-size: 15px; margin: 8px 0 18px; }
+.floor b { font-size: 17px; }
+.top4 { list-style: none; border-top: 2px solid var(--ink); }
+.top4 button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(16,20,24,.2); }
+.top4 button:hover .t, .top4 button:focus-visible .t { text-decoration: underline; }
+.top4 .p { font-size: clamp(30px, 3.4vw, 40px); font-weight: 800; line-height: 1; white-space: nowrap; }
+.top4 .p small { font: 700 12px "Noto Sans JP", sans-serif; display: block; margin-top: 4px; }
+.top4 .t { font-weight: 700; font-size: 15px; line-height: 1.5; }
+.top4 .w { display: block; font-weight: 400; font-size: 13px; color: #3b4148; }
+.slab .all { margin-top: 18px; font-weight: 700; font-size: 14px; align-self: flex-start; }
 
 /* board */
 .board { background: var(--soft); border-top: 1px solid var(--line); }
@@ -203,6 +203,7 @@ footer a:hover { color: var(--ink); }
   .dock.hide { display: none; }
   body { padding-bottom: 72px; }
 }
+@media (max-width: 480px) { .top4 button { grid-template-columns: 5.6em minmax(0, 1fr); } .top4 .p { font-size: 26px; } }
 @media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } .bars button { grid-template-columns: 8.5em minmax(0, 1fr) 2em; font-size: 13.5px; } }
 </style>
 </head>
@@ -238,10 +239,10 @@ footer a:hover { color: var(--ink); }
         </dl>
       </div>
       <div class="slab" aria-live="polite">
-        <div class="top"><span>いま掲載中のAI案件</span><span id="upd" class="num"></span></div>
-        <div class="big num" id="cnt">—<small>件</small></div>
-        <div class="med">報酬の目安は中央値 <b class="num" id="med">—</b> 万円／月<span id="remote"></span></div>
-        <ul class="bars" id="bars" aria-label="領域別の件数（押すと絞り込み）"></ul>
+        <div class="top"><span>報酬の高い案件</span><span id="upd" class="num"></span></div>
+        <p class="floor">掲載は、報酬の目安が<b class="num">月90万円以上</b>の案件だけです。</p>
+        <ol class="top4" id="top4"></ol>
+        <a class="all" href="#board">すべての案件を見る</a>
       </div>
     </div>
   </section>
@@ -262,7 +263,6 @@ footer a:hover { color: var(--ink); }
         </select>
         <select id="pay-f" aria-label="報酬の目安">
           <option value="0">報酬：指定なし</option>
-          <option value="80">80万円以上</option>
           <option value="100">100万円以上</option>
           <option value="120">120万円以上</option>
         </select>
@@ -272,7 +272,7 @@ footer a:hover { color: var(--ink); }
         </select>
       </div>
       <div class="tabs" id="tabs" role="group" aria-label="領域"></div>
-      <div class="meta-line"><span><b class="num" id="hit">0</b> 件</span><span>報酬は月額・稼働100%換算の上限の目安</span></div>
+      <div class="meta-line"><span>報酬は月額・稼働100%換算の上限の目安</span></div>
       <div class="rows" id="rows"></div>
       <div class="more"><button class="btn line" id="more" hidden>さらに表示する</button></div>
       <p class="note">掲載内容は取引先から受け取った情報を要約したものです。募集が終わっている場合があります。報酬はご経験・稼働率で変わり、契約前に書面でご提示します。</p>
@@ -330,7 +330,7 @@ footer a:hover { color: var(--ink); }
       <dl>
         <dt>費用はかかりますか？</dt><dd>登録・面談・案件のご紹介まで、費用は一切かかりません。</dd>
         <dt>AIの開発経験がなくても登録できますか？</dt><dd>できます。構想策定・業務設計・PMOなど、開発をしないAI案件も多くあります。コンサル・PMのご経験を伺ったうえで、合う案件をご提案します。</dd>
-        <dt>会社員（副業）でも大丈夫ですか？</dt><dd>稼働60%の案件や、月20〜60時間の低稼働の案件もあります。お勤め先の副業規定の範囲でご相談ください。</dd>
+        <dt>会社員（副業）でも大丈夫ですか？</dt><dd>稼働率の条件は案件ごとに違います。面談でご希望の稼働を伺い、合う案件をお探しします。お勤め先の副業規定の範囲でご相談ください。</dd>
         <dt>掲載されている企業名は分かりますか？</dt><dd>取引先との守秘義務のため、サイトでは伏せています。面談の際に、ご提案する案件の企業名と内容をお伝えします。</dd>
         <dt>他のエージェント経由で提案中の案件があります。</dt><dd>同じ案件への二重の提案を避けるため、登録時か面談でお知らせください。内容を伏せたままでも構いません。</dd>
         <dt>登録した情報を削除できますか？</dt><dd>はい。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。</dd>
@@ -428,17 +428,12 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const isNew = (d) => d && (Date.now() - new Date(d + "T00:00:00+09:00")) / 864e5 <= 7;
 
 function summary(cs, updated) {
-  $("cnt").innerHTML = cs.length + "<small>件</small>";
-  const v = cs.map((c) => c.reward_value).filter(Boolean).sort((a, b) => a - b);
-  $("med").textContent = v.length ? (v.length % 2 ? v[(v.length - 1) / 2] : Math.round((v[v.length / 2 - 1] + v[v.length / 2]) / 2)) : "—";
-  const rem = cs.filter((c) => c.remote === "フルリモート" || c.remote === "一部リモート").length;
-  $("remote").textContent = cs.length ? `、リモート可は ${rem} 件` : "";
   const u = new Date(updated);
   $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日更新`;
-  const cats = ORDER.map((k) => [k, cs.filter((c) => c.category === k).length]).filter((x) => x[1]);
-  const max = Math.max(...cats.map((x) => x[1]), 1);
-  $("bars").innerHTML = cats.map(([k, n]) => `<li><button type="button" data-cat="${esc(k)}"><span>${esc(k)}</span><span class="bar"><i style="width:${Math.round((n / max) * 100)}%"></i></span><span class="n num">${n}</span></button></li>`).join("");
-  $("tabs").innerHTML = ["", ...cats.map((x) => x[0])].map((k) => `<button type="button" data-cat="${esc(k)}" aria-pressed="${k === st.cat}">${k ? esc(k) : "すべて"}</button>`).join("");
+  const top = [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0)).slice(0, 4);
+  $("top4").innerHTML = top.map((c) => `<li><button type="button" data-open="${esc(c.id)}"><span class="p num">〜${c.reward_value}<small>万円／月</small></span><span class="t">${esc(c.title)}<span class="w">${esc([c.remote, c.area].filter(Boolean).join("・"))}</span></span></button></li>`).join("");
+  const cats = ORDER.filter((k) => cs.some((c) => c.category === k));
+  $("tabs").innerHTML = ["", ...cats].map((k) => `<button type="button" data-cat="${esc(k)}" aria-pressed="${k === st.cat}">${k ? esc(k) : "すべて"}</button>`).join("");
 }
 
 function setCat(k) {
@@ -483,12 +478,16 @@ function row(c) {
 
 function render() {
   const cs = list();
-  $("hit").textContent = cs.length;
   $("rows").innerHTML = cs.length ? cs.slice(0, st.shown).map(row).join("") : '<div class="empty">条件に合う案件がありません。条件を変えるか、ご登録いただければ新しい案件が届いた時にご案内します。</div>';
   $("more").hidden = cs.length <= st.shown;
 }
 
-$("bars").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; setCat(b.dataset.cat); $("board").scrollIntoView(); });
+$("top4").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-open]"); if (!b) return;
+  st.cat = ""; st.remote = ""; st.pay = 0; st.q = ""; st.sort = "pay"; $("sort-f").value = "pay"; $("q").value = ""; $("remote-f").value = ""; $("pay-f").value = "0";
+  st.open = b.dataset.open; st.shown = Math.max(PAGE, st.all.length); setCat("");
+  document.querySelector(`.row[data-id="${CSS.escape(b.dataset.open)}"]`)?.scrollIntoView();
+});
 $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) setCat(b.dataset.cat); });
 $("q").addEventListener("input", (e) => { st.q = e.target.value; st.shown = PAGE; render(); });
 $("remote-f").addEventListener("change", (e) => { st.remote = e.target.value; st.shown = PAGE; render(); });
