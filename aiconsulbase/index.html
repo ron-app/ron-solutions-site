@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag：計測のみ（GT-PJRRPZ7L）。登録完了は /aiconsulbase/done/ の表示で数える（AI業務診断の /thanks/ とは分ける） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GT-PJRRPZ7L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GT-PJRRPZ7L');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIコンサルBase｜フリーランスのAIコンサルタント向け案件サイト</title>
+<meta name="description" content="生成AIの構想策定・導入PM・PoC・定着支援など、AIコンサルの案件だけを毎日更新で掲載。報酬の目安・働き方・必須スキルを案件ごとに表示します。登録・面談は無料。運営：株式会社Ron Solutions">
+<meta property="og:title" content="AIコンサルBase｜AIコンサルの案件だけを、毎日更新で。">
+<meta property="og:description" content="フリーランスのAIコンサルタント向け案件サイト。報酬の目安・働き方・必須スキルを案件ごとに表示。登録は30秒、無料です。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ron-solutions.jp/aiconsulbase/">
+<link rel="canonical" href="https://ron-solutions.jp/aiconsulbase/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2540'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%2353d1c1' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0b2540; --ink-2: #13365c; --teal: #1fa595; --teal-l: #53d1c1; --teal-soft: #e6f6f4;
+  --cta: #ef7d33; --cta-d: #d6681f; --text: #1c2a39; --sub: #5b6b7c; --bg: #f4f7fa; --line: #dfe6ed; --white: #fff;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; color: var(--text); background: var(--white); line-height: 1.85; letter-spacing: .03em; -webkit-font-smoothing: antialiased; }
+a { color: var(--teal); text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.en { font-family: "Montserrat", sans-serif; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* header */
+.header { position: fixed; inset: 0 0 auto 0; z-index: 50; background: rgba(255,255,255,.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.header .wrap { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.logo { display: flex; align-items: center; gap: 10px; color: var(--ink); }
+.logo-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--ink); color: var(--teal-l); display: grid; place-items: center; font: 800 14px "Montserrat", sans-serif; }
+.logo-name { font-weight: 700; font-size: 18px; letter-spacing: .02em; line-height: 1.15; }
+.logo-name b { font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--teal); }
+.logo-name small { display: block; font: 600 9.5px "Montserrat", sans-serif; letter-spacing: .18em; color: var(--sub); }
+.nav { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 500; }
+.nav a:not(.btn) { color: var(--text); }
+.nav a:not(.btn):hover { color: var(--teal); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--cta); color: #fff; font-weight: 700; border: 0; border-radius: 999px; padding: 15px 36px; font-size: 16px; cursor: pointer; box-shadow: 0 6px 18px rgba(239,125,51,.32); transition: .2s; font-family: inherit; }
+.btn:hover { background: var(--cta-d); transform: translateY(-1px); }
+.btn.sm { padding: 9px 20px; font-size: 14px; box-shadow: none; }
+.btn.ghost { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); box-shadow: none; }
+.btn.ghost:hover { background: var(--teal-soft); }
+.btn[disabled] { opacity: .6; cursor: wait; }
+
+/* hero */
+.hero { background: radial-gradient(ellipse 720px 460px at 88% -8%, rgba(83,209,193,.28), transparent 60%), linear-gradient(155deg, var(--ink), #071a2e); color: #fff; padding: 136px 0 84px; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+.pill { display: inline-block; font-size: 13px; font-weight: 700; color: var(--teal-l); background: rgba(83,209,193,.12); border: 1px solid rgba(83,209,193,.4); border-radius: 999px; padding: 4px 14px; margin-bottom: 20px; }
+.hero h1 { font-size: 42px; line-height: 1.42; font-weight: 700; }
+.hero h1 em { font-style: normal; color: var(--teal-l); }
+.nw { display: inline-block; }
+.hero .lead { margin: 20px 0 30px; font-size: 16px; color: rgba(255,255,255,.85); max-width: 34em; }
+.hero .note { font-size: 12.5px; color: rgba(255,255,255,.65); margin-top: 12px; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-cta .btn.ghost { color: #fff; border-color: rgba(255,255,255,.5); }
+.hero-cta .btn.ghost:hover { background: rgba(255,255,255,.08); }
+.stats { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 26px; display: grid; gap: 18px; }
+.stat { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px dashed rgba(255,255,255,.16); padding-bottom: 14px; }
+.stat:last-child { border-bottom: 0; padding-bottom: 0; }
+.stat span { font-size: 13.5px; color: rgba(255,255,255,.75); }
+.stat b { font: 800 34px "Montserrat", sans-serif; color: #fff; }
+.stat b small { font: 700 14px "Noto Sans JP", sans-serif; margin-left: 4px; color: rgba(255,255,255,.8); }
+.stats .upd { font-size: 12px; color: rgba(255,255,255,.55); text-align: right; }
+
+/* sections */
+section { padding: 88px 0; }
+.sec-head { text-align: center; margin-bottom: 44px; }
+.sec-head .en { display: block; font-size: 13px; font-weight: 700; letter-spacing: .22em; color: var(--teal); margin-bottom: 6px; }
+.sec-head h2 { font-size: 30px; color: var(--ink); line-height: 1.5; }
+.sec-head p { color: var(--sub); margin-top: 10px; font-size: 15px; }
+.bg { background: var(--bg); }
+
+.feats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.feat { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 30px 26px; }
+.feat .num { font: 800 13px "Montserrat", sans-serif; color: var(--teal); letter-spacing: .14em; }
+.feat h3 { font-size: 18.5px; color: var(--ink); margin: 8px 0 10px; line-height: 1.5; }
+.feat p { font-size: 14.5px; color: var(--sub); }
+
+/* cases */
+.filters { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; gap: 14px; margin-bottom: 22px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: #fff; color: var(--text); border-radius: 999px; padding: 6px 14px; font-size: 13.5px; cursor: pointer; font-family: inherit; transition: .15s; }
+.chip:hover { border-color: var(--teal); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.frow { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.frow select, .frow input { border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: 14px; font-family: inherit; background: #fff; color: var(--text); }
+.frow input { flex: 1; min-width: 200px; }
+.count { font-size: 14px; color: var(--sub); margin-bottom: 14px; }
+.count b { color: var(--ink); font-size: 18px; }
+.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.case { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 10px; transition: .2s; }
+.case:hover { border-color: var(--teal); box-shadow: 0 10px 26px rgba(11,37,64,.08); }
+.case-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 12px; }
+.tag { border-radius: 6px; padding: 2px 9px; font-weight: 700; }
+.tag.cat { background: var(--teal-soft); color: #0f7a6d; }
+.tag.ind { background: #eef2f7; color: var(--ink-2); font-weight: 500; }
+.tag.new { background: #fff1e6; color: var(--cta-d); }
+.case h3 { font-size: 17px; color: var(--ink); line-height: 1.55; }
+.case .sum { font-size: 14px; color: var(--sub); }
+.meta { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 13.5px; margin-top: 2px; }
+.meta dt { color: var(--sub); }
+.meta dd { color: var(--text); }
+.meta dd.pay { font-weight: 700; color: var(--ink); font-size: 15px; }
+.skills { display: flex; flex-wrap: wrap; gap: 6px; }
+.skills span { font-size: 12.5px; border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; color: var(--text); }
+.case-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 12px; color: var(--sub); }
+.case-foot button { font-size: 13.5px; }
+.more { text-align: center; margin-top: 26px; }
+.empty { text-align: center; color: var(--sub); padding: 40px 0; background: #fff; border-radius: 16px; border: 1px dashed var(--line); }
+.disclaim { font-size: 12.5px; color: var(--sub); margin-top: 18px; }
+
+/* flow */
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: s; }
+.step { background: #fff; border-radius: 16px; padding: 26px 20px; border: 1px solid var(--line); position: relative; }
+.step::before { counter-increment: s; content: "STEP " counter(s); font: 800 12px "Montserrat", sans-serif; letter-spacing: .14em; color: var(--teal); }
+.step h3 { font-size: 16.5px; color: var(--ink); margin: 6px 0 8px; }
+.step p { font-size: 13.5px; color: var(--sub); }
+
+/* about */
+.about { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: center; }
+.about h3 { font-size: 22px; color: var(--ink); line-height: 1.6; }
+.about p { color: var(--sub); font-size: 15px; margin-top: 10px; }
+.about ul { list-style: none; display: grid; gap: 10px; }
+.about li { background: var(--bg); border-radius: 12px; padding: 14px 18px 14px 44px; position: relative; font-size: 14.5px; }
+.about li::before { content: ""; position: absolute; left: 18px; top: 22px; width: 12px; height: 7px; border-left: 2.5px solid var(--teal); border-bottom: 2.5px solid var(--teal); transform: rotate(-45deg); }
+
+/* faq */
+.faq { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 0 22px; }
+.faq summary { cursor: pointer; list-style: none; font-weight: 700; color: var(--ink); padding: 18px 28px 18px 0; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 14px; font-size: 22px; color: var(--teal); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 0 18px; color: var(--sub); font-size: 14.5px; }
+
+/* form */
+.form-box { max-width: 760px; margin: 0 auto; background: #fff; border-radius: 20px; padding: 40px 40px 34px; box-shadow: 0 20px 50px rgba(11,37,64,.08); border: 1px solid var(--line); }
+.f { margin-bottom: 20px; }
+.f > label, .f > .lb { display: block; font-weight: 700; font-size: 14.5px; color: var(--ink); margin-bottom: 7px; }
+.req { font-size: 11px; background: var(--cta); color: #fff; border-radius: 4px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; }
+.opt { font-size: 11px; background: #e6ebf0; color: var(--sub); border-radius: 4px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; }
+.f input[type=text], .f input[type=email], .f input[type=tel], .f input[type=url], .f select, .f textarea { width: 100%; border: 1px solid #cfd8e2; border-radius: 10px; padding: 12px 14px; font-size: 15px; font-family: inherit; background: #fbfcfd; color: var(--text); }
+.f input:focus, .f select:focus, .f textarea:focus { outline: 2px solid rgba(31,165,149,.35); border-color: var(--teal); background: #fff; }
+.f textarea { min-height: 88px; resize: vertical; }
+.f .hint { font-size: 12.5px; color: var(--sub); margin-top: 5px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opts label { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #cfd8e2; border-radius: 10px; padding: 8px 12px; font-size: 14px; cursor: pointer; background: #fbfcfd; }
+.opts input { accent-color: var(--teal); }
+.opts label:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); }
+.picked { background: var(--teal-soft); border-radius: 10px; padding: 10px 14px; font-size: 14px; color: #0f7a6d; display: none; margin-bottom: 18px; }
+.picked.on { display: block; }
+.picked button { background: none; border: 0; color: var(--sub); text-decoration: underline; cursor: pointer; font-size: 12.5px; margin-left: 8px; }
+.terms { background: var(--bg); border-radius: 12px; padding: 14px 16px; font-size: 12.5px; color: var(--sub); max-height: 190px; overflow-y: auto; white-space: pre-line; margin-bottom: 10px; border: 1px solid var(--line); }
+.agree { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.agree input { margin-top: 6px; accent-color: var(--teal); width: 17px; height: 17px; }
+.submit { text-align: center; margin-top: 26px; }
+.submit .btn { min-width: 280px; }
+.status { color: #c0392b; font-size: 14px; margin-top: 12px; min-height: 1em; }
+.hp { position: absolute; left: -9999px; }
+
+/* footer */
+.footer { background: var(--ink); color: rgba(255,255,255,.7); padding: 44px 0 30px; font-size: 13px; }
+.footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.footer a { color: rgba(255,255,255,.85); }
+.footer .logo-name { color: #fff; }
+.footer .copy { width: 100%; border-top: 1px solid rgba(255,255,255,.12); margin-top: 22px; padding-top: 18px; font-size: 12px; }
+.sticky-cta { display: none; }
+
+@media (max-width: 860px) {
+  .nav a:not(.btn) { display: none; }
+  .hero { padding: 108px 0 60px; }
+  .hero-grid, .about { grid-template-columns: 1fr; gap: 30px; }
+  .hero h1 { font-size: 25px; }
+  .feats, .cases { grid-template-columns: 1fr; }
+  .flow { grid-template-columns: 1fr 1fr; }
+  section { padding: 64px 0; }
+  .sec-head h2 { font-size: 23px; }
+  .form-box { padding: 28px 20px; }
+  .grid2 { grid-template-columns: 1fr; }
+  .sticky-cta { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; }
+  .sticky-cta .btn { width: 100%; }
+  body { padding-bottom: 76px; }
+  .sticky-cta.hide { display: none; }
+}
+@media (max-width: 480px) { .flow { grid-template-columns: 1fr; } .stat b { font-size: 28px; } }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="AIコンサルBase トップ">
+      <span class="logo-mark">AI</span>
+      <span class="logo-name">AIコンサル<b>Base</b><small>AI CONSUL BASE</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#cases">案件を探す</a>
+      <a href="#features">特徴</a>
+      <a href="#flow">ご利用の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#register" class="btn sm">無料で登録</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">フリーランスのAIコンサルタント向け</span>
+        <h1><span class="nw">AIコンサルの案件だけを、</span><br><span class="nw"><em>毎日更新</em>でまとめて。</span></h1>
+        <p class="lead">生成AIの構想策定、導入PM・PMO、PoC、業務への定着支援。AIに関わるコンサル案件だけを集め、報酬の目安・働き方・必須スキルを案件ごとに掲載しています。</p>
+        <div class="hero-cta">
+          <a href="#register" class="btn">30秒で無料登録</a>
+          <a href="#cases" class="btn ghost">案件を見る</a>
+        </div>
+        <p class="note">登録・面談は無料です。副業（稼働20〜60%）の方もご相談ください。</p>
+      </div>
+      <div class="stats" aria-live="polite">
+        <div class="stat"><span>掲載中のAI案件</span><b id="st-count">—<small>件</small></b></div>
+        <div class="stat"><span>報酬の目安（上限の中央値・月額）</span><b id="st-median">—<small>万円</small></b></div>
+        <div class="stat"><span>リモート可の案件</span><b id="st-remote">—<small>%</small></b></div>
+        <div class="upd" id="st-updated">案件データを読み込んでいます</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">FEATURES</span>
+        <h2>AIコンサルBaseの特徴</h2>
+      </div>
+      <div class="feats">
+        <div class="feat">
+          <span class="num">01</span>
+          <h3>AIに関わる案件だけを掲載</h3>
+          <p>取引先から日々届く案件の中から、生成AI・AIエージェント・データ活用に関わるコンサル／PM案件だけを選んで掲載しています。掲載から30日を過ぎた案件や募集が終わった案件は自動で外します。</p>
+        </div>
+        <div class="feat">
+          <span class="num">02</span>
+          <h3>報酬の目安を最初から表示</h3>
+          <p>案件ごとに月額報酬の目安（上限）を表示します。面談で条件を聞いてから単価が分かる、という手間を減らします。最終的な報酬はご経験に応じて、契約前に書面でご提示します。</p>
+        </div>
+        <div class="feat">
+          <span class="num">03</span>
+          <h3>コンサル出身の代表が担当</h3>
+          <p>運営会社の代表はPwCコンサルティングの出身で、生成AIの導入支援を手がけています。経歴の強みを読み取り、案件の要件と照らし合わせてからご提案します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">CASES</span>
+        <h2>掲載中のAI案件</h2>
+        <p>企業名は面談の際にお伝えします。気になる案件があれば、そのままご相談ください。</p>
+      </div>
+      <div class="filters">
+        <div class="chips" id="f-cat" role="group" aria-label="カテゴリ"></div>
+        <div class="frow">
+          <label class="sr" for="f-remote">働き方</label>
+          <select id="f-remote">
+            <option value="">働き方：すべて</option>
+            <option value="フルリモート">フルリモート</option>
+            <option value="一部リモート">一部リモート</option>
+            <option value="出社中心">出社中心</option>
+          </select>
+          <label class="sr" for="f-pay">報酬</label>
+          <select id="f-pay">
+            <option value="0">報酬の目安：指定なし</option>
+            <option value="80">80万円以上</option>
+            <option value="100">100万円以上</option>
+            <option value="120">120万円以上</option>
+          </select>
+          <label class="sr" for="f-q">キーワード</label>
+          <input id="f-q" type="search" placeholder="キーワード（例：RAG、PMO、金融）">
+        </div>
+      </div>
+      <p class="count" id="count"></p>
+      <div class="cases" id="list"></div>
+      <div class="more"><button class="btn ghost" id="more" hidden>さらに表示する</button></div>
+      <p class="disclaim">※報酬は月額・稼働100%換算の上限目安です。ご経験・稼働率により変わります。掲載内容は取引先の情報をもとに要約しており、募集が終了している場合があります。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">FLOW</span>
+        <h2>ご登録から参画まで</h2>
+      </div>
+      <div class="flow">
+        <div class="step"><h3>無料登録</h3><p>このページのフォームから。ご経歴とご希望を30秒ほどで入力いただけます。</p></div>
+        <div class="step"><h3>オンライン面談</h3><p>30分ほど。ご経験の強み、稼働率・働き方・報酬のご希望を伺います。</p></div>
+        <div class="step"><h3>案件のご提案</h3><p>応募の前に、どの会社のどの案件かをお伝えし、ご了承いただいた場合だけ経歴をお出しします。</p></div>
+        <div class="step"><h3>面談・参画</h3><p>先方との面談を調整します。参画が決まったら、当社と業務委託契約を結びます。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg">
+    <div class="wrap about">
+      <div>
+        <h3>こんな方に<br>ご利用いただいています</h3>
+        <p>AIの専門家である必要はありません。コンサル・PMとしての経験を、AI案件で活かしたい方を歓迎します。</p>
+      </div>
+      <ul>
+        <li>コンサルファーム出身で、生成AIの構想・導入に関わりたい</li>
+        <li>事業会社でDX・AI推進を担当し、フリーランスとして独立した</li>
+        <li>PM・PMOの経験を、AIのPoCや導入プロジェクトで活かしたい</li>
+        <li>会社員のまま、週2〜3日の副業でAI案件に関わりたい</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">FAQ</span>
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq">
+        <details><summary>費用はかかりますか？</summary><p>登録・面談・案件のご紹介まで、費用は一切かかりません。</p></details>
+        <details><summary>AIの開発経験がなくても登録できますか？</summary><p>はい。構想策定・業務設計・PMOなど、開発をしないAI案件も多くあります。コンサル・PMのご経験を伺ったうえで、合う案件をご提案します。</p></details>
+        <details><summary>会社員（副業）でも大丈夫ですか？</summary><p>稼働20〜60%の案件や、平日夜・土日中心の案件もあります。会社の副業規定の範囲でご相談ください。</p></details>
+        <details><summary>掲載されている企業名は分かりますか？</summary><p>取引先との守秘義務のため、サイトでは伏せています。面談の際に、ご提案する案件の企業名と内容をお伝えします。</p></details>
+        <details><summary>経歴は勝手に企業へ送られますか？</summary><p>具体的な案件への応募は、事前にどの会社のどの案件かをお伝えし、ご了承いただいた場合だけ行います。詳しくは登録規約をご確認ください。</p></details>
+        <details><summary>契約の形や支払いはどうなりますか？</summary><p>案件ごとに当社と業務委託（準委任）契約を結んでいただきます。報酬額・精算幅・支払日などの条件は、契約前に書面でご提示します。</p></details>
+        <details><summary>登録した情報を削除できますか？</summary><p>はい。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">REGISTER</span>
+        <h2>無料登録（30秒）</h2>
+        <p>2営業日以内に、面談日程のご案内をお送りします。</p>
+      </div>
+      <form class="form-box" id="reg" novalidate>
+        <div class="picked" id="picked"></div>
+        <div class="grid2">
+          <div class="f"><label for="name">氏名<span class="req">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="f"><label for="email">メールアドレス<span class="req">必須</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="grid2">
+          <div class="f"><label for="tel">電話番号<span class="opt">任意</span></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="f"><label for="years">コンサル・PM経験年数<span class="req">必須</span></label>
+            <select id="years" name="years" required><option value="">選択してください</option><option>3年未満</option><option>3〜5年</option><option>5〜10年</option><option>10年以上</option></select></div>
+        </div>
+        <div class="f"><span class="lb">今の働き方<span class="req">必須</span></span>
+          <div class="opts" id="style">
+            <label><input type="radio" name="style" value="フリーランス・個人事業主" required>フリーランス・個人事業主</label>
+            <label><input type="radio" name="style" value="会社経営・法人">会社経営・法人</label>
+            <label><input type="radio" name="style" value="会社員（独立を検討中）">会社員（独立を検討中）</label>
+            <label><input type="radio" name="style" value="会社員（副業として参加）">会社員（副業として参加）</label>
+          </div></div>
+        <div class="f"><label for="career">直近の所属・経歴の概要<span class="req">必須</span></label><input id="career" name="career" type="text" required placeholder="例：外資系コンサル（マネージャー）→ 独立2年目"></div>
+        <div class="f"><span class="lb">AI関連の経験<span class="req">必須</span><small style="font-weight:400;color:var(--sub);margin-left:6px">（複数選択可）</small></span>
+          <div class="opts" id="ai">
+            <label><input type="checkbox" name="ai" value="生成AI活用の構想・戦略策定">構想・戦略策定</label>
+            <label><input type="checkbox" name="ai" value="業務分析・AIユースケース選定">業務分析・ユースケース選定</label>
+            <label><input type="checkbox" name="ai" value="PoC・プロトタイプ開発">PoC・プロトタイプ</label>
+            <label><input type="checkbox" name="ai" value="RAG・AIエージェント開発">RAG・AIエージェント開発</label>
+            <label><input type="checkbox" name="ai" value="AI導入後の業務設計・定着支援">導入後の定着支援</label>
+            <label><input type="checkbox" name="ai" value="AIガバナンス・リスク管理">AIガバナンス</label>
+            <label><input type="checkbox" name="ai" value="データ基盤・データ活用">データ基盤・データ活用</label>
+            <label><input type="checkbox" name="ai" value="生成AI研修・ワークショップ">研修・ワークショップ</label>
+            <label><input type="checkbox" name="ai" value="PM・PMO（AI案件）">PM・PMO（AI案件）</label>
+            <label><input type="checkbox" name="ai" value="__none">AI案件はこれから</label>
+          </div></div>
+        <div class="grid2">
+          <div class="f"><label for="start">稼働を始められる時期<span class="req">必須</span></label><input id="start" name="start" type="text" required placeholder="例：2027年2月から"></div>
+          <div class="f"><label for="rate">希望の稼働率<span class="req">必須</span></label>
+            <select id="rate" name="rate" required><option value="">選択してください</option><option>100%（週5日）</option><option>80%（週4日）</option><option>60%（週3日）</option><option>40%（週2日）</option><option>20%（週1日）</option><option>相談したい</option></select></div>
+        </div>
+        <div class="grid2">
+          <div class="f"><label for="place">働く場所の希望<span class="req">必須</span></label>
+            <select id="place" name="place" required><option value="">選択してください</option><option>フルリモートのみ</option><option>基本リモート（たまに出社は可）</option><option>週に数日の出社も可</option><option>出社中心でも可</option></select></div>
+          <div class="f"><label for="price">希望単価（月額・100%換算）<span class="opt">任意</span></label><input id="price" name="price" type="text" placeholder="例：120万円〜"></div>
+        </div>
+        <div class="f"><label for="url">経歴書・LinkedInなどのURL<span class="opt">任意</span></label><input id="url" name="url" type="url" placeholder="https://"><p class="hint">経歴書のファイルは、ご登録後のメールに返信する形でお送りいただけます。</p></div>
+        <div class="f"><label for="other">ご要望・ご質問<span class="opt">任意</span></label><textarea id="other" name="other" placeholder="他社経由で提案中・参画中の案件があれば、二重の提案を避けるためにお知らせください。"></textarea></div>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="f">
+          <span class="lb">登録規約・個人情報の取り扱い</span>
+          <div class="terms" id="terms" tabindex="0">【ご登録にあたって】
+1. 取得する情報：このフォームにご入力いただいた内容（氏名・連絡先・経歴・希望条件など）。
+2. 利用目的：案件のご紹介・ご提案、スキルシート（経歴の要約）の作成、面談・契約の調整、ご本人へのご連絡。
+3. 取引先への提出：（1）協力会社への登録：「こういう方がいます」とご紹介するため、個人が特定されない形のスキルシート（氏名はイニシャル、年齢、最寄りは路線まで、会社名はご希望に沿って「大手コンサル」などに伏せた形、連絡先なし）を、当社の協力会社（元請・協力会社）に都度のご連絡なしで提出することがあります。（2）案件への応募：具体的な案件にご提案する際は、事前にどの会社のどの案件かをお伝えし、ご了承いただいた場合だけ提出します。
+4. スキルシートの作成：作成の補助にAIツールを使う場合があります。その場合も、上記の目的以外には使いません。
+5. 管理・保管：閲覧できるのは当社の担当者に限ります。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。
+6. 登録の位置づけ：登録は案件のご紹介や報酬を約束するものではなく、費用もかかりません。実際にお仕事をお願いする際は、案件ごとに当社と業務委託契約を結びます。
+7. 守秘のお願い：ご紹介する案件の情報（会社名・内容・単価など）は、取引先との守秘義務の対象です。第三者に伝えないでください。
+8. 開示・訂正・削除のご請求、お問い合わせ：株式会社Ron Solutions 代表取締役 作本晟暢（a.sakumoto@ron-solutions.jp）
+当社の個人情報の取り扱い全般：<a href="/privacy/" target="_blank" rel="noopener">https://ron-solutions.jp/privacy/</a></div>
+          <label class="agree"><input type="checkbox" id="agree">登録規約と個人情報の取り扱いに同意する</label>
+        </div>
+        <div class="submit">
+          <button class="btn" type="submit" id="send">同意して無料登録する</button>
+          <p class="status" id="status" role="alert"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="logo-name">AIコンサル<b>Base</b><small>AI CONSUL BASE</small></div>
+      <p style="margin-top:10px">運営：<a href="https://ron-solutions.jp/">株式会社Ron Solutions</a></p>
+    </div>
+    <div>
+      <p><a href="#cases">案件を探す</a>　<a href="#register">無料登録</a>　<a href="/privacy/">個人情報の取り扱い</a></p>
+      <p>お問い合わせ：<a href="mailto:a.sakumoto@ron-solutions.jp">a.sakumoto@ron-solutions.jp</a></p>
+    </div>
+    <p class="copy">© Ron Solutions Inc.</p>
+  </div>
+</footer>
+<div class="sticky-cta"><a href="#register" class="btn">30秒で無料登録</a></div>
+
+<script>
+// ---------- 案件一覧：data/cases.json（work/tools/aiconsulbase/export_cases.py が毎日更新） ----------
+const PAGE = 12;
+const state = { all: [], cat: "", remote: "", pay: 0, q: "", shown: PAGE };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const isNew = (d) => d && (Date.now() - new Date(d + "T00:00:00+09:00")) / 864e5 <= 7;
+
+function stats(cs, updated) {
+  $("st-count").innerHTML = cs.length + "<small>件</small>";
+  const v = cs.map((c) => c.reward_value).filter(Boolean).sort((a, b) => a - b);
+  const med = v.length ? (v.length % 2 ? v[(v.length - 1) / 2] : Math.round((v[v.length / 2 - 1] + v[v.length / 2]) / 2)) : null;
+  $("st-median").innerHTML = (med ?? "—") + "<small>万円</small>";
+  const r = cs.length ? Math.round((cs.filter((c) => c.remote === "フルリモート" || c.remote === "一部リモート").length / cs.length) * 100) : null;
+  $("st-remote").innerHTML = (r ?? "—") + "<small>%</small>";
+  const u = new Date(updated);
+  $("st-updated").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日 更新`;
+}
+
+function chips(cs) {
+  const ORDER = ["AI戦略・構想", "業務改革・AI活用推進", "AI導入PM・PMO", "AIプロダクト・事業開発", "生成AI開発・PoC", "データ・AI基盤"];
+  const cats = ORDER.filter((x) => cs.some((c) => c.category === x));
+  const box = $("f-cat");
+  box.innerHTML = ["", ...cats].map((c) => `<button type="button" class="chip" data-cat="${esc(c)}" aria-pressed="${c === state.cat}">${c ? esc(c) : "すべて"}</button>`).join("");
+  box.onclick = (e) => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    state.cat = b.dataset.cat; state.shown = PAGE;
+    box.querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    render();
+  };
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return state.all.filter((c) =>
+    (!state.cat || c.category === state.cat) &&
+    (!state.remote || c.remote === state.remote) &&
+    (!state.pay || (c.reward_value || 0) >= state.pay) &&
+    (!q || [c.title, c.summary, c.industry, c.category, ...(c.must || []), ...(c.nice || [])].join(" ").toLowerCase().includes(q)));
+}
+
+function card(c) {
+  const where = [c.remote, c.area].filter(Boolean).join("・");
+  return `<article class="case">
+    <div class="case-top"><span class="tag cat">${esc(c.category)}</span>${c.industry ? `<span class="tag ind">${esc(c.industry)}</span>` : ""}${isNew(c.posted) ? '<span class="tag new">NEW</span>' : ""}</div>
+    <h3>${esc(c.title)}</h3>
+    <p class="sum">${esc(c.summary)}</p>
+    <dl class="meta">
+      <dt>報酬の目安</dt><dd class="pay">${esc(c.reward)}${c.reward_value ? "<small style='font-weight:400;color:var(--sub)'>／月</small>" : ""}</dd>
+      <dt>働き方</dt><dd>${esc(where || "要相談")}</dd>
+      ${c.utilization ? `<dt>稼働</dt><dd>${esc(c.utilization)}</dd>` : ""}
+      ${c.start ? `<dt>開始</dt><dd>${esc(c.start)}</dd>` : ""}
+    </dl>
+    ${c.must && c.must.length ? `<div class="skills">${c.must.map((m) => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
+    <div class="case-foot"><span>${esc(c.id)}</span><button type="button" class="btn sm" data-pick="${esc(c.id)}" data-title="${esc(c.title)}">この案件を相談する</button></div>
+  </article>`;
+}
+
+function render() {
+  const cs = filtered();
+  $("count").innerHTML = `<b>${cs.length}</b> 件の案件`;
+  $("list").innerHTML = cs.length ? cs.slice(0, state.shown).map(card).join("")
+    : '<div class="empty" style="grid-column:1/-1">条件に合う案件がありません。条件を変えるか、ご登録いただければ新着をご案内します。</div>';
+  $("more").hidden = cs.length <= state.shown;
+}
+
+$("more").onclick = () => { state.shown += PAGE; render(); };
+$("f-remote").onchange = (e) => { state.remote = e.target.value; state.shown = PAGE; render(); };
+$("f-pay").onchange = (e) => { state.pay = +e.target.value; state.shown = PAGE; render(); };
+$("f-q").oninput = (e) => { state.q = e.target.value; state.shown = PAGE; render(); };
+
+// 「この案件を相談する」：案件IDをフォームへ引き継ぐ
+const picked = [];
+function showPicked() {
+  const box = $("picked");
+  box.classList.toggle("on", picked.length > 0);
+  box.innerHTML = picked.length ? `相談する案件：${picked.map((p) => esc(p.id + " " + p.title)).join("、")}<button type="button" id="unpick">外す</button>` : "";
+  if (picked.length) $("unpick").onclick = () => { picked.length = 0; showPicked(); };
+}
+$("list").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-pick]"); if (!b) return;
+  if (!picked.some((p) => p.id === b.dataset.pick)) picked.push({ id: b.dataset.pick, title: b.dataset.title });
+  showPicked();
+  $("register").scrollIntoView({ behavior: "smooth" });
+  gtag("event", "case_pick", { case_id: b.dataset.pick });
+});
+
+fetch("data/cases.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((d) => { state.all = d.cases || []; stats(state.all, d.updated); chips(state.all); render(); })
+  .catch(() => { $("list").innerHTML = '<div class="empty" style="grid-column:1/-1">案件を読み込めませんでした。時間をおいて再度お試しください。</div>'; $("st-updated").textContent = ""; });
+
+// 登録フォームが見えている間は、下に固定した登録ボタンを隠す
+new IntersectionObserver((es) => document.querySelector(".sticky-cta").classList.toggle("hide", es[0].isIntersecting)).observe($("register"));
+
+// ---------- 登録：Googleフォーム（回答シートに記録）＋ FormSubmit（担当へメール通知） ----------
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
+const E = { agree: 476870540, name: 773448897, email: 485839672, tel: 1919001787, style: 468829719, career: 617288004, ai: 1930519083,
+  years: 985751192, start: 12129855, rate: 1963450844, place: 1549665155, price: 50254079, url: 1628530817, other: 1497823035, src: 1814378869 };
+const params = new URLSearchParams(location.search);
+const source = () => ["site", ...["utm_source", "utm_medium", "utm_campaign", "utm_term"].map((k) => params.get(k) && `${k}=${params.get(k)}`), params.get("gclid") && "Google広告", document.referrer && `ref=${new URL(document.referrer).hostname}`].filter(Boolean).join(" | ");
+
+$("reg").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target, st = $("status");
+  const ai = [...f.querySelectorAll('input[name="ai"]:checked')].map((x) => x.value);
+  const bad = [...f.querySelectorAll("[required]")].find((x) => x.type === "radio" ? !f.querySelector(`input[name="${x.name}"]:checked`) : !x.value.trim() || !x.checkValidity());
+  if (bad || !ai.length) { st.textContent = "必須の項目をご確認ください。" + (bad ? "（" + (bad.closest(".f").querySelector("label, .lb").firstChild.textContent.trim()) + "）" : "（AI関連の経験）"); (bad || f.querySelector('input[name="ai"]')).focus(); return; }
+  if (!$("agree").checked) { st.textContent = "登録規約と個人情報の取り扱いへの同意をお願いします。"; $("agree").focus(); return; }
+  if (f._honey.value) return;
+  const v = (k) => (f.elements[k]?.value || "").trim();
+  const other = [picked.length && "【相談したい案件】" + picked.map((p) => p.id + " " + p.title).join("、"), v("other")].filter(Boolean).join("\n");
+  const body = new URLSearchParams();
+  body.append(`entry.${E.agree}`, "上記に同意して登録する");
+  for (const k of ["name", "email", "tel", "career", "years", "start", "rate", "place", "price", "url"]) if (v(k)) body.append(`entry.${E[k]}`, v(k));
+  body.append(`entry.${E.style}`, f.querySelector('input[name="style"]:checked').value);
+  for (const a of ai) {
+    if (a === "__none") { body.append(`entry.${E.ai}`, "__other_option__"); body.append(`entry.${E.ai}.other_option_response`, "AI案件はこれから"); }
+    else body.append(`entry.${E.ai}`, a);
+  }
+  if (other) body.append(`entry.${E.other}`, other);
+  body.append(`entry.${E.src}`, source());
+  const btn = $("send"); btn.disabled = true; btn.textContent = "送信中…"; st.textContent = "";
+  try {
+    await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 応答は読めない（no-cors）。届いたかは回答シートで確認
+    const mail = { "氏名": v("name"), "メール": v("email"), "電話": v("tel"), "今の働き方": f.querySelector('input[name="style"]:checked').value, "経歴": v("career"), "AI経験": ai.map((a) => a === "__none" ? "AI案件はこれから" : a).join("、"),
+      "経験年数": v("years"), "開始": v("start"), "稼働率": v("rate"), "場所": v("place"), "希望単価": v("price"), "URL": v("url"), "要望": other, "流入": source(),
+      _subject: "【AIコンサルBase】新規登録（" + v("name") + "）", _template: "table", _replyto: v("email") };
+    // 担当へのメール通知。記録はGoogleフォーム側で済んでいるので、通知が遅い・失敗しても4秒で完了画面へ進む（回答シートは定時に見て通知する）
+    const ctl = new AbortController(); setTimeout(() => ctl.abort(), 4000);
+    await fetch("https://formsubmit.co/ajax/a.sakumoto@ron-solutions.jp", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(mail), signal: ctl.signal }).catch(() => {});
+    location.href = "done/";
+  } catch (err) {
+    btn.disabled = false; btn.textContent = "同意して無料登録する";
+    st.textContent = "送信できませんでした。お手数ですが、a.sakumoto@ron-solutions.jp までメールでご連絡ください。";
+  }
+});
+</script>
+</body>
+</html>
