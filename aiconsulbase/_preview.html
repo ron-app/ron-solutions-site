@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>AIコンサルBase デザイン（B案ベース・カード横スライド）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
+body { font-family: "Noto Sans JP", sans-serif; background: #888; }
+.lab { background: #222; color: #fff; font: 700 14px sans-serif; padding: 8px 16px; }
+.v { overflow: hidden; padding-bottom: 56px; --acc: #2b4cff; --acc-soft: #eef1ff; --hl: #c9d3ff; --bg: #fff; --ink: #0d1117; --sub: #4b5563; --card: #fff; --chip: #f3f4f6; }
+.v.navy { --acc: #1d3a8a; --acc-soft: #e8edf8; --hl: #d4def5; --bg: #f7f8fa; }
+.v { background: var(--bg); color: var(--ink); }
+header { display: flex; justify-content: space-between; align-items: center; padding: 22px 5vw; }
+.logo { font: 900 20px "Noto Sans JP", sans-serif; display: flex; align-items: center; gap: 10px; }
+.logo i { width: 30px; height: 30px; border-radius: 9px; background: var(--acc); position: relative; }
+.logo i::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; background: #fff; }
+nav { display: flex; gap: 26px; font-size: 14px; align-items: center; color: var(--sub); }
+nav b { background: var(--ink); color: #fff; padding: 10px 20px; border-radius: 999px; }
+.top { padding: 36px 5vw 0; }
+.tag { display: inline-block; font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; background: var(--acc-soft); color: var(--acc); }
+h1 { font: 900 clamp(38px, 5vw, 64px)/1.22 "Noto Sans JP", sans-serif; margin-top: 20px; letter-spacing: -.01em; }
+h1 u { text-decoration: none; background: linear-gradient(transparent 62%, var(--hl) 62%); }
+.row2 { display: flex; justify-content: space-between; gap: 32px; align-items: end; flex-wrap: wrap; margin-top: 22px; }
+.lead { font-size: 16.5px; line-height: 1.9; max-width: 32em; color: var(--sub); }
+.cta { display: flex; gap: 12px; }
+.cta b, .cta span { padding: 16px 28px; font-weight: 700; border-radius: 12px; }
+.cta b { background: var(--acc); color: #fff; }
+.cta span { background: var(--chip); }
+.shead { display: flex; justify-content: space-between; align-items: center; padding: 48px 5vw 14px; }
+.shead p { font-weight: 700; font-size: 17px; }
+.shead p small { font-weight: 400; color: var(--sub); font-size: 13px; margin-left: 10px; }
+.arrows { display: flex; gap: 8px; }
+.arrows button { width: 44px; height: 44px; border-radius: 50%; font-size: 18px; cursor: pointer; border: 1px solid #d1d5db; background: #fff; color: var(--ink); }
+.track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 5vw 18px; scroll-padding: 0 5vw; scrollbar-width: none; }
+.track::-webkit-scrollbar { display: none; }
+.card { flex: 0 0 300px; scroll-snap-align: start; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; min-height: 236px; background: var(--card); border: 1px solid #e5e7eb; box-shadow: 0 8px 24px rgba(13,17,23,.07); cursor: pointer; transition: transform .15s, box-shadow .15s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(13,17,23,.12); }
+.card .k { font-size: 12px; font-weight: 700; color: var(--acc); }
+.card h3 { font-size: 16.5px; line-height: 1.5; margin: 6px 0 auto; padding-bottom: 16px; }
+.card em { font: 800 34px "Inter", sans-serif; font-style: normal; letter-spacing: -.02em; }
+.card em i { font: 700 13px "Noto Sans JP", sans-serif; font-style: normal; margin-left: 3px; color: var(--sub); }
+.card .w { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.card .w span { font-size: 12.5px; padding: 3px 9px; border-radius: 6px; background: var(--chip); color: var(--sub); }
+</style>
+</head>
+<body>
+
+<div class="lab">B-1：白 × 鮮やかな青（前のB案の色そのまま）</div>
+<section class="v"></section>
+<div class="lab">B-2：うすいグレー × 深い紺（落ち着かせた版）</div>
+<section class="v navy"></section>
+
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const shell = `<header><div class="logo"><i></i>AIコンサルBase</div><nav><span>案件</span><span>進め方</span><span>運営</span><b>無料で登録</b></nav></header>
+  <div class="top"><span class="tag">月90万円以上のAI案件だけ</span>
+    <h1>AIコンサルの<u>高単価案件</u>を、<br>条件まで先に。</h1>
+    <div class="row2"><p class="lead">生成AIの構想策定・導入PM・定着支援。報酬・働き方・必須スキルを登録前に確認でき、面談はPwC出身の代表が担当します。</p><div class="cta"><b>案件を見る</b><span>無料で登録</span></div></div></div>
+  <div class="shead"><p>いま募集中の案件<small>横にスライドできます</small></p><div class="arrows"><button data-d="-1" aria-label="前へ">←</button><button data-d="1" aria-label="次へ">→</button></div></div>
+  <div class="track"></div>`;
+document.querySelectorAll(".v").forEach((v) => (v.innerHTML = shell));
+fetch("data/cases.json").then((r) => r.json()).then((d) => {
+  const top = d.cases.sort((a, b) => b.reward_value - a.reward_value).slice(0, 10);
+  const html = top.map((c) => `<article class="card"><span class="k">${esc(c.category)}</span><h3>${esc(c.title)}</h3><em>〜${c.reward_value}<i>万円／月</i></em><div class="w">${[c.remote, c.area, c.start && "開始 " + c.start].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join("")}</div></article>`).join("");
+  document.querySelectorAll(".track").forEach((t) => (t.innerHTML = html));
+});
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".arrows button"); if (!b) return;
+  b.closest(".v").querySelector(".track").scrollBy({ left: +b.dataset.d * 316, behavior: "smooth" });
+});
+}
+</script>
+</body>
+</html>

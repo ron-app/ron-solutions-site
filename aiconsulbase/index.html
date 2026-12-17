@@ -11,213 +11,269 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AIコンサルBase｜AIコンサルの案件を、条件まで全部見せる</title>
-<meta name="description" content="生成AIの構想策定・導入PM・PoC・業務への定着支援など、AIに関わるコンサル案件だけを毎朝更新で掲載。報酬の目安・働き方・開始時期・必須スキルを登録前に確認できます。登録・面談は無料。運営：株式会社Ron Solutions">
-<meta property="og:title" content="AIコンサルBase｜AIコンサルの案件を、条件まで全部見せる">
-<meta property="og:description" content="フリーランスのAIコンサルタント向け案件サイト。報酬の目安・働き方・必須スキルを登録前に確認できます。">
+<title>AIコンサルBase｜生成AI・DXのフリーコンサル案件紹介（月90万円以上）</title>
+<meta name="description" content="生成AIの構想策定・導入PM・PoC・業務への定着支援など、AIに関わる高単価のフリーコンサル案件だけをご紹介。掲載は報酬の目安が月90万円以上の案件のみ。登録・面談は無料。運営：株式会社Ron Solutions">
+<meta property="og:title" content="AIコンサルBase｜生成AI・DXのフリーコンサル案件紹介">
+<meta property="og:description" content="AIに関わる高単価のフリーコンサル案件だけをご紹介。報酬・働き方・必須スキルを登録前に確認できます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ron-solutions.jp/aiconsulbase/">
 <link rel="canonical" href="https://ron-solutions.jp/aiconsulbase/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101418'/%3E%3Crect x='10' y='40' width='44' height='12' fill='%23ffd84a'/%3E%3Ctext x='32' y='33' font-size='24' font-family='Arial' font-weight='800' fill='%23fff' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231446a0'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='800' fill='%23fff' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root { color-scheme: light; --ink: #101418; --sub: #57616d; --line: #e2e5e9; --soft: #f5f6f7; --yel: #ffd84a; --yel-d: #f2c200; --bg: #fff; }
+:root { --blue: #1446a0; --blue-d: #0d2f70; --blue-l: #e9f0fb; --or: #ff7a1a; --or-d: #ea6300; --ink: #1d2433; --sub: #5b6475; --line: #dde3ec; --soft: #f4f7fb; }
 * { box-sizing: border-box; min-width: 0; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 64px; }
-body { background: var(--bg); color: var(--ink); font: 16px/1.75 "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; letter-spacing: .02em; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { color: var(--ink); background: #fff; font: 16px/1.75 "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; letter-spacing: .02em; overflow-x: clip; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
-.num { font-family: "Manrope", "Noto Sans JP", sans-serif; font-feature-settings: "tnum"; letter-spacing: 0; }
-.in { max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); }
-.band { padding: clamp(48px, 7vw, 96px) 0; }
-h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.35; font-weight: 900; letter-spacing: .01em; }
-h2 + .lead { color: var(--sub); margin-top: 10px; max-width: 40em; }
-:focus-visible { outline: 3px solid var(--yel-d); outline-offset: 2px; }
+.num { font-family: "Inter", "Noto Sans JP", sans-serif; letter-spacing: -.01em; font-feature-settings: "tnum"; }
+.in { max-width: 1180px; margin: 0 auto; padding: 0 max(4vw, 16px); }
+.sec { padding: clamp(56px, 7vw, 88px) 0; }
+.sh { text-align: center; margin-bottom: clamp(28px, 4vw, 44px); }
+.sh small { display: block; color: var(--blue); font-weight: 700; font-size: 14px; }
+.sh h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 900; line-height: 1.45; margin-top: 4px; }
+.sh p { color: var(--sub); margin-top: 10px; }
+:focus-visible { outline: 3px solid #ffb36b; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 28px; border: 0; border-radius: 6px; font: 700 16px "Noto Sans JP", sans-serif; text-decoration: none; cursor: pointer; background: var(--or); color: #fff; box-shadow: 0 3px 0 var(--or-d); }
+.btn:hover { background: var(--or-d); }
+.btn:disabled { opacity: .6; cursor: default; }
+.btn.blue { background: var(--blue); box-shadow: 0 3px 0 var(--blue-d); }
+.btn.blue:hover { background: var(--blue-d); }
+.btn.ghost { background: #fff; color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
+.btn.ghost:hover { background: var(--blue-l); }
+
 /* header */
-header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); }
-header .in { height: 60px; display: flex; align-items: center; gap: 28px; }
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; font-size: 18px; white-space: nowrap; }
-.logo i { width: 26px; height: 26px; background: var(--ink); position: relative; flex: none; }
-.logo i::after { content: ""; position: absolute; left: 5px; right: 5px; bottom: 5px; height: 6px; background: var(--yel); }
-.logo b { font-family: "Manrope", sans-serif; font-weight: 800; }
-nav { display: flex; gap: 22px; font-size: 14px; margin-left: auto; align-items: center; }
-nav a { text-decoration: none; color: var(--sub); }
-nav a:hover { color: var(--ink); }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 26px; background: var(--ink); color: #fff; font: 700 15px "Noto Sans JP", sans-serif; text-decoration: none; border: 0; cursor: pointer; border-radius: 4px; }
-.btn:hover { background: #2a3038; }
-.btn.y { background: var(--yel); color: var(--ink); }
-.btn.y:hover { background: var(--yel-d); }
-.btn.line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
-.btn.line:hover { background: var(--soft); }
-nav .btn { min-height: 38px; padding: 0 16px; font-size: 13.5px; color: #fff; }
+header { position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 1px solid var(--line); }
+header .in { height: 64px; display: flex; align-items: center; gap: 24px; max-width: 1280px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo i { width: 34px; height: 34px; border-radius: 8px; background: var(--blue); color: #fff; font: 800 15px/34px "Inter", sans-serif; font-style: normal; text-align: center; }
+.logo span { display: flex; flex-direction: column; line-height: 1.2; }
+.logo b { font-size: 19px; font-weight: 900; }
+.logo small { font-size: 10.5px; color: var(--sub); }
+nav { display: flex; gap: 26px; margin-left: auto; align-items: center; font-size: 14.5px; font-weight: 500; }
+nav a { text-decoration: none; }
+nav a:hover { color: var(--blue); }
+nav .btn { min-height: 42px; padding: 0 20px; font-size: 14.5px; box-shadow: none; }
 
 /* hero */
-.hero .in { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: stretch; padding-top: clamp(36px, 6vw, 72px); padding-bottom: clamp(36px, 6vw, 72px); }
-.hero h1 { font-size: clamp(31px, 4.6vw, 52px); line-height: 1.22; font-weight: 900; letter-spacing: 0; }
-.hero h1 span { display: inline-block; }
-.hero p.lead { font-size: 17px; color: var(--sub); margin: 22px 0 30px; max-width: 30em; }
-.cta { display: flex; gap: 12px; flex-wrap: wrap; }
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; border-top: 1px solid var(--ink); }
-.facts div { padding: 14px 14px 0 0; }
-.facts dt { font-size: 13px; color: var(--sub); }
-.facts dd { font-weight: 700; font-size: 15px; }
-.slab { background: var(--yel); padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; }
-.slab .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; font-weight: 700; }
-.floor { font-size: 15px; margin: 8px 0 18px; }
-.floor b { font-size: 17px; }
-.top4 { list-style: none; border-top: 2px solid var(--ink); }
-.top4 button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(16,20,24,.2); }
-.top4 button:hover .t, .top4 button:focus-visible .t { text-decoration: underline; }
-.top4 .p { font-size: clamp(30px, 3.4vw, 40px); font-weight: 800; line-height: 1; white-space: nowrap; }
-.top4 .p small { font: 700 12px "Noto Sans JP", sans-serif; display: block; margin-top: 4px; }
-.top4 .t { font-weight: 700; font-size: 15px; line-height: 1.5; }
-.top4 .w { display: block; font-weight: 400; font-size: 13px; color: #3b4148; }
-.slab .all { margin-top: 18px; font-weight: 700; font-size: 14px; align-self: flex-start; }
+.hero { background: linear-gradient(118deg, #0d2f70 0%, #1446a0 48%, #2a6ad8 100%); color: #fff; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 12% 110%, rgba(255,255,255,.10) 0 22%, transparent 22.2%), radial-gradient(circle at 58% -30%, rgba(255,255,255,.07) 0 30%, transparent 30.2%); pointer-events: none; }
+.hero .in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: clamp(28px, 4vw, 56px); padding-top: clamp(36px, 5vw, 60px); padding-bottom: clamp(40px, 5vw, 64px); align-items: start; max-width: 1280px; }
+.kicker { display: inline-block; background: #fff; color: var(--blue); font-weight: 700; font-size: 14px; padding: 4px 14px; border-radius: 4px; }
+.hero h1 { font-weight: 900; line-height: 1.3; margin-top: 18px; font-size: clamp(30px, 4vw, 50px); letter-spacing: .01em; }
+.hero h1 .l { display: block; font-size: 1.28em; line-height: 1.2; margin-top: 4px; }
+.hero h1 .y { color: #ffd35a; }
+.hero .lead { margin-top: 18px; font-size: 16.5px; color: #dbe6fb; max-width: 34em; }
+.medals { display: flex; gap: clamp(10px, 2vw, 22px); margin-top: 30px; flex-wrap: wrap; }
+.medal { position: relative; width: 150px; height: 104px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.medal svg { position: absolute; top: 4px; height: 96px; width: 40px; color: #e7c66b; }
+.medal svg.l { left: 0; } .medal svg.r { right: 0; transform: scaleX(-1); }
+.medal span { font-size: 12.5px; font-weight: 700; color: #ffe8a3; line-height: 1.35; }
+.medal b { font-size: 30px; font-weight: 800; line-height: 1.1; }
+.medal b small { font: 700 13px "Noto Sans JP", sans-serif; margin-left: 1px; }
+.hero .fine { font-size: 12px; color: #aec3ea; margin-top: 10px; }
+.hero .see { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .see .btn.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.7); }
+.hero .see .btn.ghost:hover { background: rgba(255,255,255,.1); }
 
-/* board */
-.board { background: var(--soft); border-top: 1px solid var(--line); }
-.board-head { margin-bottom: 22px; }
-.tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
-.tools select, .tools input { height: 44px; border: 1px solid #c9ced4; background: #fff; border-radius: 4px; padding: 0 12px; font: 16px "Noto Sans JP", sans-serif; color: var(--ink); }
-.tools input { flex: 1 1 240px; }
-.tabs { display: flex; overflow-x: auto; border-bottom: 2px solid var(--ink); }
-.tabs button { all: unset; cursor: pointer; white-space: nowrap; padding: 10px 14px; font-size: 14px; color: var(--sub); }
-.tabs button[aria-pressed="true"] { background: var(--ink); color: #fff; font-weight: 700; }
-.tabs button:focus-visible { outline: 3px solid var(--yel-d); }
-.meta-line { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13.5px; color: var(--sub); padding: 12px 0; }
-.meta-line b { color: var(--ink); font-size: 16px; }
-.rows { background: #fff; border-top: 1px solid var(--line); }
-.row { border-bottom: 1px solid var(--line); }
-.row > button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 11em minmax(0, 1fr) 9em 11em 1.5em; gap: 18px; align-items: center; padding: 18px 20px; }
-.row > button:hover { background: #fffbe6; }
-.row > button:focus-visible { outline: 3px solid var(--yel-d); outline-offset: -3px; }
-.cat { font-size: 12.5px; color: var(--sub); line-height: 1.4; }
-.cat, .ttl, .pay, .way { display: block; }
-.cat em { display: block; font-style: normal; font-weight: 700; color: var(--ink); background: var(--yel); width: max-content; padding: 0 6px; font-size: 12px; margin-bottom: 4px; }
-.ttl { font-weight: 700; font-size: 16.5px; line-height: 1.5; }
-.ttl small, .pay small { display: block; font-weight: 400; font-size: 13px; color: var(--sub); margin-top: 2px; }
-.pay { text-align: right; font-size: 22px; font-weight: 800; line-height: 1.2; }
-.pay small { display: block; font: 400 12px "Noto Sans JP", sans-serif; color: var(--sub); }
-.pay.ask { font: 700 15px "Noto Sans JP", sans-serif; }
-.way { font-size: 13.5px; line-height: 1.55; }
-.way span { display: block; color: var(--sub); }
-.chev { width: 10px; height: 10px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); justify-self: center; }
-.row.open .chev { transform: rotate(-135deg); }
-.detail { display: none; padding: 4px 20px 24px calc(11em + 38px); }
-.row.open .detail { display: block; }
-.row.open > button { background: #fffbe6; }
-.detail p { max-width: 46em; }
-.detail dl { display: grid; grid-template-columns: 5em minmax(0, 1fr); gap: 8px 16px; margin: 16px 0 20px; font-size: 14.5px; max-width: 46em; }
-.detail dt { color: var(--sub); }
-.detail ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
-.detail li { border: 1px solid #c9ced4; padding: 1px 8px; font-size: 13.5px; border-radius: 3px; }
-.detail .act { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
-.detail .act span { font-size: 13px; color: var(--sub); }
-.more { text-align: center; margin-top: 24px; }
-.empty { background: #fff; padding: 40px 20px; text-align: center; color: var(--sub); border-bottom: 1px solid var(--line); }
-.note { font-size: 13px; color: var(--sub); margin-top: 16px; }
-
-/* split sections */
-.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
-.split > :first-child { position: sticky; top: 96px; }
-.how ol { list-style: none; border-top: 2px solid var(--ink); }
-.how li { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.how li b { font-size: 18px; line-height: 1.5; }
-.how li p { color: var(--sub); }
-
-/* flow */
-.flow { background: var(--ink); color: #fff; }
-.steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 36px; }
-.steps li { border-top: 2px solid var(--yel); padding: 16px 20px 0 0; }
-.steps .t { font-size: 13px; color: var(--yel); font-weight: 700; }
-.steps b { display: block; font-size: 18px; margin: 4px 0 6px; }
-.steps p { font-size: 14.5px; color: #c3c8ce; }
-
-.profile { border-top: 2px solid var(--ink); }
-.profile dl { display: grid; grid-template-columns: 8em minmax(0, 1fr); }
-.profile dt, .profile dd { padding: 14px 0; border-bottom: 1px solid var(--line); }
-.profile dt { color: var(--sub); font-size: 14px; }
-.who { font-size: 15.5px; color: var(--sub); margin-top: 18px; }
-.faq dl { border-top: 2px solid var(--ink); }
-.faq dt { font-weight: 700; font-size: 16.5px; padding-top: 20px; }
-.faq dd { color: var(--sub); padding: 6px 0 20px; border-bottom: 1px solid var(--line); }
-
-/* form */
-.reg { background: var(--soft); border-top: 1px solid var(--line); }
-.reg aside p { color: var(--sub); margin-top: 12px; }
-.reg aside ul { list-style: none; margin-top: 22px; border-top: 1px solid #d5d9de; }
-.reg aside li { padding: 10px 0; border-bottom: 1px solid #d5d9de; font-size: 14.5px; }
-form { background: #fff; padding: clamp(22px, 3vw, 40px); border-top: 6px solid var(--yel); }
-.picked { display: none; background: #fffbe6; border-left: 4px solid var(--yel-d); padding: 10px 14px; font-size: 14px; margin-bottom: 20px; }
+/* form card in hero */
+.card-form { background: #fff; color: var(--ink); border-radius: 10px; box-shadow: 0 18px 50px rgba(5,20,60,.35); overflow: hidden; }
+.card-form .head { background: var(--blue-l); padding: 16px 22px 14px; border-bottom: 1px solid var(--line); }
+.card-form .head p { font-weight: 900; font-size: 18px; color: var(--blue-d); }
+.card-form .head small { display: block; font-size: 12.5px; color: var(--sub); }
+.prog { display: flex; gap: 6px; margin-top: 10px; }
+.prog i { flex: 1; height: 5px; border-radius: 3px; background: #c9d6ec; }
+.prog i.on { background: var(--or); }
+form { padding: 18px 22px 22px; }
+.step[hidden] { display: none; }
+.picked { display: none; background: #fff6ec; border: 1px solid #ffd2a8; border-radius: 6px; padding: 8px 12px; font-size: 13.5px; margin-bottom: 14px; }
 .picked.on { display: block; }
-.picked button { all: unset; cursor: pointer; text-decoration: underline; color: var(--sub); margin-left: 8px; font-size: 13px; }
-.f { margin-bottom: 20px; }
-.f > label, .f > .lb { display: block; font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
-.f .r { font-weight: 400; font-size: 12px; color: #b4231f; margin-left: 6px; }
-.f .o { font-weight: 400; font-size: 12px; color: var(--sub); margin-left: 6px; }
-.f input[type=text], .f input[type=email], .f input[type=tel], .f input[type=url], .f select, .f textarea { width: 100%; min-height: 48px; border: 1px solid #c9ced4; border-radius: 4px; padding: 10px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: var(--ink); }
-.f textarea { min-height: 96px; resize: vertical; }
-.f input:focus, .f select:focus, .f textarea:focus { outline: 3px solid rgba(242,194,0,.55); border-color: var(--ink); }
-.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; }
-.opts { display: flex; flex-wrap: wrap; gap: 8px; }
-.opts label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; border: 1px solid #c9ced4; border-radius: 4px; padding: 6px 12px; font-size: 14.5px; cursor: pointer; }
-.opts input { accent-color: var(--ink); width: 17px; height: 17px; }
-.opts label:has(input:checked) { border-color: var(--ink); background: #fffbe6; box-shadow: inset 0 0 0 1px var(--ink); }
-.hint { font-size: 13px; color: var(--sub); margin-top: 5px; }
-details.terms { border: 1px solid var(--line); border-radius: 4px; padding: 0 14px; margin-bottom: 14px; }
-details.terms summary { cursor: pointer; padding: 12px 0; font-size: 14px; font-weight: 700; }
-details.terms div { font-size: 13px; color: var(--sub); white-space: pre-line; padding-bottom: 14px; max-height: 260px; overflow-y: auto; }
-.agree { display: flex; gap: 10px; align-items: flex-start; font-weight: 700; cursor: pointer; }
-.agree input { width: 20px; height: 20px; margin-top: 4px; accent-color: var(--ink); flex: none; }
-.send { margin-top: 24px; }
-.send .btn { width: 100%; min-height: 56px; font-size: 16px; }
-.status { color: #b4231f; font-size: 14px; margin-top: 10px; min-height: 1.4em; }
+.picked button { all: unset; cursor: pointer; text-decoration: underline; color: var(--sub); margin-left: 6px; font-size: 12.5px; }
+.f { margin-bottom: 14px; }
+.f > label, .f > .lb { display: block; font-weight: 700; font-size: 14px; margin-bottom: 5px; }
+.f .r { display: inline-block; background: #e5484d; color: #fff; font-size: 11px; font-weight: 700; padding: 0 6px; border-radius: 3px; margin-left: 6px; vertical-align: 1px; }
+.f .o { display: inline-block; background: #e3e7ee; color: var(--sub); font-size: 11px; font-weight: 700; padding: 0 6px; border-radius: 3px; margin-left: 6px; vertical-align: 1px; }
+.f input[type=text], .f input[type=email], .f input[type=tel], .f input[type=url], .f select, .f textarea { width: 100%; min-height: 46px; border: 1px solid #c5cdd9; border-radius: 6px; padding: 9px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fbfcfe; color: var(--ink); }
+.f textarea { min-height: 84px; resize: vertical; }
+.f input:focus, .f select:focus, .f textarea:focus { outline: 0; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(20,70,160,.18); background: #fff; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 12px; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opts label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid #c5cdd9; border-radius: 6px; padding: 4px 10px; font-size: 13.5px; cursor: pointer; background: #fbfcfe; }
+.opts input { accent-color: var(--blue); width: 16px; height: 16px; }
+.opts label:has(input:checked) { border-color: var(--blue); background: var(--blue-l); color: var(--blue-d); font-weight: 700; }
+.hint { font-size: 12.5px; color: var(--sub); margin-top: 4px; }
+details.more-f { margin-bottom: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+details.more-f summary { cursor: pointer; font-size: 14px; font-weight: 700; color: var(--blue); padding: 4px 0 10px; }
+details.terms { font-size: 13px; margin-bottom: 10px; }
+details.terms summary { cursor: pointer; color: var(--blue); text-decoration: underline; padding: 2px 0; }
+details.terms div { color: var(--sub); white-space: pre-line; max-height: 220px; overflow-y: auto; background: var(--soft); border-radius: 6px; padding: 10px 12px; margin-top: 6px; font-size: 12.5px; }
+.agree { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; font-weight: 700; cursor: pointer; }
+.agree input { width: 18px; height: 18px; margin-top: 4px; accent-color: var(--blue); flex: none; }
+.go { width: 100%; margin-top: 14px; min-height: 56px; font-size: 17px; }
+.back { all: unset; cursor: pointer; display: block; margin: 10px auto 0; font-size: 13.5px; color: var(--sub); text-decoration: underline; }
+.status { color: #d93036; font-size: 13.5px; margin-top: 8px; min-height: 1.3em; text-align: center; }
+.safe { text-align: center; font-size: 12px; color: var(--sub); margin-top: 4px; }
 .hp { position: absolute; left: -9999px; }
 
-footer { padding: 36px 0 44px; font-size: 13.5px; color: var(--sub); border-top: 1px solid var(--line); }
-footer .in { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+/* cases slider */
+.cases { background: #fff; }
+.slider-top { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 18px; }
+.slider-top .sh { text-align: left; margin: 0; }
+.arrows { display: flex; gap: 8px; flex: none; }
+.arrows button { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: #fff; cursor: pointer; display: grid; place-items: center; }
+.arrows button::before { content: ""; width: 9px; height: 9px; border-top: 2px solid var(--blue); border-right: 2px solid var(--blue); transform: rotate(45deg); margin-left: -3px; }
+.arrows button.prev::before { transform: rotate(-135deg); margin: 0 -3px 0 0; }
+.arrows button:hover { background: var(--blue-l); }
+.track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 2px 18px; scrollbar-width: thin; }
+.ccard { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 290px; scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 14px rgba(20,40,80,.06); transition: box-shadow .15s, transform .15s; }
+.ccard:hover, .ccard:focus-visible { box-shadow: 0 10px 26px rgba(20,40,80,.13); transform: translateY(-2px); }
+.ccard .cat { background: var(--blue); color: #fff; font-size: 12.5px; font-weight: 700; padding: 6px 14px; }
+.ccard .bd { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; }
+.ccard h3 { font-size: 15.5px; line-height: 1.55; font-weight: 700; min-height: 3.1em; }
+.ccard .pay { margin: 10px 0 10px; color: #e2531a; font-size: 28px; font-weight: 800; line-height: 1; }
+.ccard .pay small { font: 700 13px "Noto Sans JP", sans-serif; color: var(--ink); margin-left: 2px; }
+.ccard ul { list-style: none; font-size: 13px; color: var(--sub); border-top: 1px solid var(--line); padding-top: 8px; margin-top: auto; }
+.ccard li { padding: 1px 0 1px 1.2em; position: relative; }
+.ccard li::before { content: ""; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: #9fb3d6; }
+.center { text-align: center; margin-top: 18px; }
+
+/* board */
+.board { background: var(--soft); }
+.tools { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, auto); gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.tools select, .tools input { height: 46px; border: 1px solid #c5cdd9; border-radius: 6px; padding: 0 12px; font: 16px "Noto Sans JP", sans-serif; background: #fbfcfe; color: var(--ink); }
+.tabs { display: flex; gap: 6px; overflow-x: auto; margin: 16px 0 6px; padding-bottom: 4px; }
+.tabs button { all: unset; cursor: pointer; white-space: nowrap; padding: 7px 14px; font-size: 13.5px; border-radius: 999px; background: #fff; border: 1px solid var(--line); }
+.tabs button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 700; }
+.tabs button:focus-visible { outline: 3px solid #ffb36b; }
+.meta-line { font-size: 13px; color: var(--sub); padding: 6px 2px 10px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.meta-line b { color: var(--blue); font-size: 17px; }
+.rows { display: grid; gap: 10px; }
+.row { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.row > button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) 9em 12em 1.4em; gap: 18px; align-items: center; padding: 16px 20px; }
+.row > button:hover { background: #fafcff; }
+.row > button:focus-visible { outline: 3px solid #ffb36b; outline-offset: -3px; }
+.row .ttl { display: block; font-weight: 700; font-size: 16px; line-height: 1.5; }
+.row .ttl .cat { display: inline-block; font-size: 12px; font-weight: 700; color: var(--blue); background: var(--blue-l); padding: 0 8px; border-radius: 3px; margin-bottom: 4px; }
+.row .ttl .nw { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #e5484d; padding: 0 8px; border-radius: 3px; margin: 0 6px 4px 0; }
+.row .ttl small { display: block; font-weight: 400; font-size: 13px; color: var(--sub); }
+.row .pay { display: block; text-align: right; color: #e2531a; font-size: 24px; font-weight: 800; line-height: 1.15; }
+.row .pay small { display: block; font: 500 12px "Noto Sans JP", sans-serif; color: var(--sub); }
+.row .way { display: block; font-size: 13.5px; line-height: 1.6; color: var(--sub); }
+.row .way span { display: block; }
+.chev { width: 9px; height: 9px; border-right: 2px solid var(--blue); border-bottom: 2px solid var(--blue); transform: rotate(45deg); justify-self: center; }
+.row.open .chev { transform: rotate(-135deg); }
+.detail { display: none; padding: 2px 20px 20px; border-top: 1px solid var(--line); background: #fcfdff; }
+.row.open .detail { display: block; }
+.detail p { max-width: 50em; padding-top: 14px; }
+.detail dl { display: grid; grid-template-columns: 5em minmax(0, 1fr); gap: 8px 14px; margin: 14px 0 18px; font-size: 14.5px; max-width: 50em; }
+.detail dt { color: var(--sub); font-weight: 700; }
+.detail ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.detail li { background: var(--blue-l); color: var(--blue-d); padding: 1px 9px; font-size: 13px; border-radius: 4px; }
+.detail .act { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.detail .act span { font-size: 13px; color: var(--sub); }
+.empty { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 40px 20px; text-align: center; color: var(--sub); }
+.note { font-size: 12.5px; color: var(--sub); margin-top: 14px; }
+
+/* features */
+.feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.feat { border: 1px solid var(--line); border-radius: 10px; padding: 28px 24px; text-align: center; background: #fff; }
+.feat .ic { width: 72px; height: 72px; border-radius: 50%; background: var(--blue-l); display: grid; place-items: center; margin: 0 auto 14px; }
+.feat .ic svg { width: 36px; height: 36px; color: var(--blue); }
+.feat h3 { font-size: 18px; font-weight: 900; line-height: 1.5; }
+.feat p { font-size: 14.5px; color: var(--sub); margin-top: 8px; text-align: left; }
+
+/* flow */
+.flow { background: var(--soft); }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: s; }
+.steps li { background: #fff; border-radius: 10px; padding: 22px 18px; position: relative; border: 1px solid var(--line); }
+.steps li:not(:last-child)::after { content: ""; position: absolute; right: -13px; top: 50%; border: 9px solid transparent; border-left-color: #b8c6de; transform: translateY(-50%); z-index: 1; }
+.steps .no { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--blue); color: #fff; font: 800 15px "Inter", sans-serif; }
+.steps .t { display: inline-block; margin-left: 8px; font-size: 12.5px; font-weight: 700; color: var(--or-d); }
+.steps b { display: block; font-size: 17px; margin: 10px 0 4px; }
+.steps p { font-size: 14px; color: var(--sub); }
+
+/* about */
+.about { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 36px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: clamp(22px, 3vw, 36px); }
+.about .who { text-align: center; }
+.about .face { width: 140px; height: 140px; border-radius: 50%; margin: 0 auto 12px; background: var(--blue-l); display: grid; place-items: center; color: var(--blue); font: 900 40px "Noto Sans JP", sans-serif; }
+.about .who b { display: block; font-size: 19px; }
+.about .who small { color: var(--sub); font-size: 13.5px; }
+.about p.msg { font-size: 15.5px; }
+.about dl { display: grid; grid-template-columns: 7em minmax(0, 1fr); margin-top: 16px; font-size: 14.5px; border-top: 1px solid var(--line); }
+.about dt, .about dd { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.about dt { color: var(--sub); font-weight: 700; }
+
+/* faq */
+.faq { max-width: 860px; margin: 0 auto; display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.faq summary { cursor: pointer; list-style: none; padding: 16px 48px 16px 56px; font-weight: 700; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "Q"; position: absolute; left: 18px; top: 13px; width: 28px; height: 28px; border-radius: 50%; background: var(--blue); color: #fff; font: 800 14px/28px "Inter", sans-serif; text-align: center; }
+.faq summary::after { content: ""; position: absolute; right: 22px; top: 22px; width: 8px; height: 8px; border-right: 2px solid var(--blue); border-bottom: 2px solid var(--blue); transform: rotate(45deg); }
+.faq details[open] summary::after { transform: rotate(-135deg); top: 26px; }
+.faq details p { padding: 0 22px 18px 56px; color: var(--sub); font-size: 15px; }
+
+/* cta band */
+.cta-band { background: linear-gradient(118deg, #0d2f70, #1446a0 60%, #2a6ad8); color: #fff; text-align: center; }
+.cta-band h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 900; }
+.cta-band p { color: #dbe6fb; margin: 8px 0 24px; }
+.cta-band .btn { min-width: min(360px, 100%); min-height: 60px; font-size: 17px; }
+
+footer { background: #0b1e45; color: #aebbd6; font-size: 13.5px; padding: 34px 0 40px; }
+footer .in { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
 footer a { text-decoration: none; margin-right: 18px; }
-footer a:hover { color: var(--ink); }
+footer a:hover { color: #fff; }
 .dock { display: none; }
 
-@media (max-width: 960px) {
-  .hero .in, .split { grid-template-columns: minmax(0, 1fr); }
-  .split > :first-child { position: static; }
-  .row > button { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "cat pay" "ttl ttl" "way way"; gap: 6px 14px; padding: 16px; }
-  .cat { grid-area: cat; } .ttl { grid-area: ttl; } .pay { grid-area: pay; } .way { grid-area: way; } .chev { display: none; }
-  .way span { display: inline; } .way span::before { content: "／"; }
-  .detail { padding: 0 16px 20px; }
-  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 0; }
+@media (max-width: 1040px) {
+  .hero .in { grid-template-columns: minmax(0, 1fr); }
+  .card-form { max-width: 560px; }
+  .feats { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps li::after { display: none; }
+  .about { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   nav a:not(.btn) { display: none; }
-  .facts { grid-template-columns: minmax(0, 1fr); }
-  .facts div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding: 10px 0; }
-  .how li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .logo small { display: none; }
+  .hero h1 { font-size: 25px; }
+  .hero h1 .l { font-size: 1.22em; }
+  .kicker { font-size: 12.5px; }
+  .medal { width: 30%; min-width: 96px; height: 92px; }
+  .medal svg { height: 80px; width: 30px; }
+  .medal b { font-size: 23px; } .medal span { font-size: 11px; }
+  .tools { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .tools input { grid-column: 1 / -1; }
+  .row > button { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "ttl ttl" "way pay"; gap: 8px 12px; padding: 14px 16px; }
+  .row .ttl { grid-area: ttl; } .row .pay { grid-area: pay; } .row .way { grid-area: way; } .chev { display: none; }
+  .detail { padding: 0 16px 18px; }
   .two { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .ccard { flex-basis: 78vw; }
+  .slider-top .arrows { display: none; }
   .dock { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); border-top: 1px solid var(--line); }
   .dock .btn { width: 100%; }
   .dock.hide { display: none; }
-  body { padding-bottom: 72px; }
+  body { padding-bottom: 76px; }
 }
-@media (max-width: 480px) { .top4 button { grid-template-columns: 5.6em minmax(0, 1fr); } .top4 .p { font-size: 26px; } }
-@media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } .bars button { grid-template-columns: 8.5em minmax(0, 1fr) 2em; font-size: 13.5px; } }
 </style>
 </head>
 <body>
 
 <header>
   <div class="in">
-    <a class="logo" href="#top"><i aria-hidden="true"></i><span>AIコンサル<b>Base</b></span></a>
+    <a class="logo" href="#top"><i>AI</i><span><b>AIコンサルBase</b><small>AI・DXのフリーコンサル案件紹介</small></span></a>
     <nav>
-      <a href="#board">案件</a>
-      <a href="#how">進め方</a>
-      <a href="#about">運営</a>
-      <a href="#faq">質問</a>
-      <a class="btn" href="#register">登録する</a>
+      <a href="#cases">案件例</a>
+      <a href="#board">案件を探す</a>
+      <a href="#feat">特徴</a>
+      <a href="#flow">ご利用の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a class="btn" href="#register">無料登録</a>
     </nav>
   </div>
 </header>
@@ -226,35 +282,105 @@ footer a:hover { color: var(--ink); }
   <section class="hero">
     <div class="in">
       <div>
-        <h1><span>AIコンサルの案件を、</span><span>条件まで全部見せる。</span></h1>
-        <p class="lead">生成AIの構想策定、導入PM・PMO、PoC、業務への定着支援。AIに関わる案件だけを、報酬の目安・働き方・開始時期・必須スキルまで並べています。登録の前に、合う案件があるかを確かめてください。</p>
-        <div class="cta">
-          <a class="btn" href="#board">案件を見る</a>
-          <a class="btn line" href="#register">無料で登録する</a>
+        <span class="kicker">AIコンサルタント専門のフリーランス案件紹介</span>
+        <h1>生成AI・DXの<span class="l"><span class="y">高単価</span>コンサル案件を</span><span class="l">ご紹介します。</span></h1>
+        <p class="lead">構想策定、導入PM・PMO、PoC、業務への定着支援。AIに関わるコンサル案件だけを、報酬・働き方・必須スキルまで開示しています。</p>
+        <div class="medals" id="medals">
+          <div class="medal"><span>掲載案件は<br>すべて</span><b class="num">90<small>万円〜</small></b></div>
+          <div class="medal"><span>最高単価</span><b class="num" id="maxpay">—<small>万円</small></b></div>
+          <div class="medal"><span>登録・面談</span><b>無料</b></div>
         </div>
-        <dl class="facts">
-          <div><dt>費用</dt><dd>登録・面談とも無料</dd></div>
-          <div><dt>面談</dt><dd>オンラインで30分</dd></div>
-          <div><dt>企業名</dt><dd>面談でお伝えします</dd></div>
-        </dl>
+        <p class="fine">※報酬は月額・稼働100%換算の上限の目安。<span id="upd"></span></p>
+        <div class="see"><a class="btn ghost" href="#cases">案件例を見る</a></div>
       </div>
-      <div class="slab" aria-live="polite">
-        <div class="top"><span>報酬の高い案件</span><span id="upd" class="num"></span></div>
-        <p class="floor">掲載は、報酬の目安が<b class="num">月90万円以上</b>の案件だけです。</p>
-        <ol class="top4" id="top4"></ol>
-        <a class="all" href="#board">すべての案件を見る</a>
+
+      <div class="card-form" id="register">
+        <div class="head">
+          <p>無料で案件紹介を受ける</p>
+          <small id="steplabel">かんたん2ステップ・1分で完了</small>
+          <div class="prog"><i class="on"></i><i id="p2"></i></div>
+        </div>
+        <form id="reg" novalidate>
+          <div class="picked" id="picked"></div>
+          <div class="step" id="s1">
+            <div class="f"><label for="name">氏名<span class="r">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required placeholder="山田 太郎"></div>
+            <div class="f"><label for="email">メールアドレス<span class="r">必須</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="example@mail.com"></div>
+            <div class="f"><label for="tel">電話番号<span class="o">任意</span></label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="090-1234-5678"></div>
+            <div class="f"><label for="years">コンサル・PMの経験年数<span class="r">必須</span></label>
+              <select id="years" name="years" required><option value="">選択してください</option><option>3年未満</option><option>3〜5年</option><option>5〜10年</option><option>10年以上</option></select></div>
+            <button class="btn go" type="button" id="next">次へ進む（残り1ステップ）</button>
+            <p class="safe">登録・面談・ご紹介まで費用はかかりません</p>
+          </div>
+          <div class="step" id="s2" hidden>
+            <div class="f"><span class="lb">今の働き方<span class="r">必須</span></span>
+              <div class="opts">
+                <label><input type="radio" name="style" value="フリーランス・個人事業主" required>フリーランス</label>
+                <label><input type="radio" name="style" value="会社経営・法人">法人代表</label>
+                <label><input type="radio" name="style" value="会社員（独立を検討中）">会社員（独立検討中）</label>
+                <label><input type="radio" name="style" value="会社員（副業として参加）">会社員（副業）</label>
+              </div></div>
+            <div class="f"><label for="career">直近の所属と経歴<span class="r">必須</span></label><input id="career" name="career" type="text" required placeholder="例：外資系コンサル（マネージャー）→ 独立2年目"></div>
+            <div class="f"><span class="lb">AIに関わる経験<span class="r">必須</span></span>
+              <div class="opts">
+                <label><input type="checkbox" name="ai" value="生成AI活用の構想・戦略策定">構想・戦略策定</label>
+                <label><input type="checkbox" name="ai" value="業務分析・AIユースケース選定">ユースケース選定</label>
+                <label><input type="checkbox" name="ai" value="PoC・プロトタイプ開発">PoC</label>
+                <label><input type="checkbox" name="ai" value="RAG・AIエージェント開発">RAG・エージェント開発</label>
+                <label><input type="checkbox" name="ai" value="AI導入後の業務設計・定着支援">定着支援</label>
+                <label><input type="checkbox" name="ai" value="AIガバナンス・リスク管理">AIガバナンス</label>
+                <label><input type="checkbox" name="ai" value="データ基盤・データ活用">データ活用</label>
+                <label><input type="checkbox" name="ai" value="生成AI研修・ワークショップ">研修</label>
+                <label><input type="checkbox" name="ai" value="PM・PMO（AI案件）">AI案件のPM・PMO</label>
+                <label><input type="checkbox" name="ai" value="__none">これから</label>
+              </div></div>
+            <div class="two">
+              <div class="f"><label for="start">稼働開始の時期<span class="r">必須</span></label><input id="start" name="start" type="text" required placeholder="例：2027年2月"></div>
+              <div class="f"><label for="rate">希望の稼働率<span class="r">必須</span></label>
+                <select id="rate" name="rate" required><option value="">選択してください</option><option>100%（週5日）</option><option>80%（週4日）</option><option>60%（週3日）</option><option>40%（週2日）</option><option>20%（週1日）</option><option>相談したい</option></select></div>
+            </div>
+            <div class="f"><label for="place">働く場所<span class="r">必須</span></label>
+              <select id="place" name="place" required><option value="">選択してください</option><option>フルリモートのみ</option><option>基本リモート（たまに出社は可）</option><option>週に数日の出社も可</option><option>出社中心でも可</option></select></div>
+            <details class="more-f"><summary>任意項目（希望単価・経歴書URL・ご要望）</summary>
+              <div class="f"><label for="price">希望単価（月額・100%換算）</label><input id="price" name="price" type="text" placeholder="例：120万円〜"></div>
+              <div class="f"><label for="url">経歴書やLinkedInのURL</label><input id="url" name="url" type="url" placeholder="https://"><p class="hint">ファイルの経歴書は、面談のご案内メールへの返信で送れます。</p></div>
+              <div class="f"><label for="other">ご要望・ご質問</label><textarea id="other" name="other" placeholder="他社経由で提案中・参画中の案件があればお知らせください（二重の提案を避けるため）。"></textarea></div>
+            </details>
+            <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <details class="terms"><summary>登録規約・個人情報の取り扱い</summary><div>1. 取得する情報：このフォームにご入力いただいた内容（氏名・連絡先・経歴・希望条件など）。
+2. 利用目的：案件のご紹介・ご提案、スキルシート（経歴の要約）の作成、面談・契約の調整、ご本人へのご連絡。
+3. 取引先への提出：（1）協力会社への登録：「こういう方がいます」とご紹介するため、個人が特定されない形のスキルシート（氏名はイニシャル、年齢、最寄りは路線まで、会社名はご希望に沿って「大手コンサル」などに伏せた形、連絡先なし）を、当社の協力会社（元請・協力会社）に都度のご連絡なしで提出することがあります。（2）案件への応募：具体的な案件にご提案する際は、事前にどの会社のどの案件かをお伝えし、ご了承いただいた場合だけ提出します。
+4. スキルシートの作成：作成の補助にAIツールを使う場合があります。その場合も、上記の目的以外には使いません。
+5. 管理・保管：閲覧できるのは当社の担当者に限ります。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。
+6. 登録の位置づけ：登録は案件のご紹介や報酬を約束するものではなく、費用もかかりません。実際にお仕事をお願いする際は、案件ごとに当社と業務委託契約を結びます。
+7. 守秘のお願い：ご紹介する案件の情報（会社名・内容・単価など）は、取引先との守秘義務の対象です。第三者に伝えないでください。
+8. 開示・訂正・削除のご請求、お問い合わせ：株式会社Ron Solutions 代表取締役 作本晟暢（a.sakumoto@ron-solutions.jp）
+当社の個人情報の取り扱い全般：<a href="/privacy/" target="_blank" rel="noopener">https://ron-solutions.jp/privacy/</a></div></details>
+            <label class="agree"><input type="checkbox" id="agree">登録規約と個人情報の取り扱いに同意する</label>
+            <button class="btn go" type="submit" id="send">無料で登録する</button>
+            <button class="back" type="button" id="back">前のステップに戻る</button>
+          </div>
+          <p class="status" id="status" role="alert"></p>
+        </form>
       </div>
     </div>
   </section>
 
-  <section class="board band" id="board">
+  <section class="cases sec" id="cases">
     <div class="in">
-      <div class="board-head">
-        <h2>掲載中の案件</h2>
-        <p class="lead">行を押すと、業務内容と必須スキルが開きます。気になる案件は、そのまま相談できます。</p>
+      <div class="slider-top">
+        <div class="sh"><small>案件例</small><h2>いま募集中の高単価AI案件</h2></div>
+        <div class="arrows"><button type="button" class="prev" aria-label="前の案件"></button><button type="button" class="nxt" aria-label="次の案件"></button></div>
       </div>
+      <div class="track" id="track"></div>
+      <div class="center"><a class="btn blue" href="#board">すべての案件を見る</a></div>
+    </div>
+  </section>
+
+  <section class="board sec" id="board">
+    <div class="in">
+      <div class="sh"><small>案件を探す</small><h2>掲載中の案件一覧</h2><p>案件を押すと、業務内容と必須スキルが開きます。</p></div>
       <div class="tools">
-        <input id="q" type="search" placeholder="キーワードで探す（例：RAG、PMO、金融）" aria-label="キーワード">
+        <input id="q" type="search" placeholder="キーワード（例：RAG、PMO、金融）" aria-label="キーワード">
         <select id="remote-f" aria-label="働き方">
           <option value="">働き方：すべて</option>
           <option value="フルリモート">フルリモート</option>
@@ -267,171 +393,111 @@ footer a:hover { color: var(--ink); }
           <option value="120">120万円以上</option>
         </select>
         <select id="sort-f" aria-label="並び順">
-          <option value="new">新しい順</option>
           <option value="pay">報酬の高い順</option>
+          <option value="new">新着順</option>
         </select>
       </div>
       <div class="tabs" id="tabs" role="group" aria-label="領域"></div>
-      <div class="meta-line"><span>報酬は月額・稼働100%換算の上限の目安</span></div>
+      <div class="meta-line"><span>報酬は月額・稼働100%換算の上限の目安です</span></div>
       <div class="rows" id="rows"></div>
-      <div class="more"><button class="btn line" id="more" hidden>さらに表示する</button></div>
+      <div class="center"><button class="btn ghost" id="more" hidden>さらに表示する</button></div>
       <p class="note">掲載内容は取引先から受け取った情報を要約したものです。募集が終わっている場合があります。報酬はご経験・稼働率で変わり、契約前に書面でご提示します。</p>
     </div>
   </section>
 
-  <section class="band" id="how">
-    <div class="in split how">
-      <div>
-        <h2>AIコンサルBaseの進め方</h2>
-        <p class="lead">案件の条件は登録の前に出す。経歴は了承なしに出さない。この二つを守ります。</p>
-      </div>
-      <ol>
-        <li><b>条件を先に出します</b><p>報酬の目安、働き方、開始時期、必須スキルを一覧に載せています。面談で初めて単価が分かる、ということはありません。</p></li>
-        <li><b>AIに関わる案件だけを載せます</b><p>取引先から毎日届く案件から、生成AI・AIエージェント・データ活用に関わるコンサル・PM・開発の案件を選んでいます。受け取って30日を過ぎた案件と、募集が終わった案件は外します。</p></li>
-        <li><b>応募はそのつど確認します</b><p>応募の前に、どの会社のどの案件かをお伝えします。了承をいただいた案件にだけ、経歴をお出しします。</p></li>
-        <li><b>契約は当社と結びます</b><p>参画が決まったら、案件ごとに株式会社Ron Solutionsと業務委託（準委任）契約を結びます。報酬・精算幅・支払日は契約前に書面でご提示します。</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="flow band">
+  <section class="sec" id="feat">
     <div class="in">
-      <h2>登録から参画まで</h2>
+      <div class="sh"><small>特徴</small><h2>AIコンサルBaseの3つの特徴</h2></div>
+      <div class="feats">
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+          <h3>月90万円以上の<br>AI案件だけを掲載</h3><p>生成AI・AIエージェント・データ活用に関わるコンサル・PM案件のうち、報酬の目安が月90万円以上のものだけを載せています。</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>報酬も条件も<br>登録前に開示</h3><p>報酬の目安・働き方・開始時期・必須スキルを一覧で確認できます。面談で初めて単価が分かる、ということはありません。</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h3>コンサル出身の代表が<br>面談を担当</h3><p>PwCコンサルティング出身の代表が、経験の強みと案件の要件を照らし合わせてご提案します。応募は必ずご了承を得てからです。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow sec" id="flow">
+    <div class="in">
+      <div class="sh"><small>ご利用の流れ</small><h2>登録から参画まで</h2></div>
       <ol class="steps">
-        <li><span class="t">当日</span><b>登録</b><p>このページのフォームから。気になる案件があれば、番号を添えて送れます。</p></li>
-        <li><span class="t">2営業日以内</span><b>面談のご案内</b><p>担当から、面談の候補日をメールでお送りします。</p></li>
-        <li><span class="t">30分</span><b>オンライン面談</b><p>経験の強みと、稼働率・働き方・報酬のご希望を伺います。</p></li>
-        <li><span class="t">ご了承のあと</span><b>案件のご提案</b><p>企業名と内容をお伝えし、了承を得てから応募します。先方との面談も調整します。</p></li>
+        <li><span class="no">1</span><span class="t">1分</span><b>無料登録</b><p>このページのフォームから。気になる案件があれば一緒に送れます。</p></li>
+        <li><span class="no">2</span><span class="t">2営業日以内</span><b>面談のご案内</b><p>担当から面談の候補日をメールでお送りします。</p></li>
+        <li><span class="no">3</span><span class="t">オンライン30分</span><b>面談</b><p>経験の強みと、稼働率・働き方・報酬のご希望を伺います。</p></li>
+        <li><span class="no">4</span><span class="t">ご了承のあと</span><b>案件のご提案・参画</b><p>企業名と内容をお伝えし、了承を得てから応募。契約は当社と結びます。</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="band" id="about">
-    <div class="in split">
-      <div>
-        <h2>運営について</h2>
-        <p class="who">面談は、代表の作本が自ら担当します。コンサルティングの現場で求められることを分かったうえで、経歴と案件の要件を照らし合わせてご提案します。</p>
-      </div>
-      <div class="profile">
-        <dl>
-          <dt>運営会社</dt><dd>株式会社Ron Solutions（2026年4月設立）</dd>
-          <dt>代表</dt><dd>代表取締役　作本 晟暢</dd>
-          <dt>経歴</dt><dd>PwCコンサルティング合同会社でコンサルティング業務に従事したのち、当社を設立</dd>
-          <dt>事業</dt><dd>法人向けの生成AI導入・活用支援、IT・コンサル人材のご紹介</dd>
-          <dt>ウェブサイト</dt><dd><a href="https://ron-solutions.jp/">ron-solutions.jp</a></dd>
-        </dl>
+  <section class="sec" id="about">
+    <div class="in">
+      <div class="sh"><small>運営</small><h2>運営会社・担当</h2></div>
+      <div class="about">
+        <div class="who"><div class="face" aria-hidden="true">作本</div><b>作本 晟暢</b><small>株式会社Ron Solutions 代表取締役<br>PwCコンサルティング出身</small></div>
+        <div>
+          <p class="msg">コンサルの現場で何が求められるかを分かったうえで、経歴と案件の要件を照らし合わせてご提案します。条件が合わない案件を無理にすすめることはしません。</p>
+          <dl>
+            <dt>運営会社</dt><dd>株式会社Ron Solutions（2026年4月設立）</dd>
+            <dt>事業</dt><dd>法人向けの生成AI導入・活用支援、IT・コンサル人材のご紹介</dd>
+            <dt>ウェブサイト</dt><dd><a href="https://ron-solutions.jp/">ron-solutions.jp</a></dd>
+          </dl>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="faq" style="padding-top:0">
-    <div class="in split faq">
-      <div><h2>よくある質問</h2></div>
-      <dl>
-        <dt>費用はかかりますか？</dt><dd>登録・面談・案件のご紹介まで、費用は一切かかりません。</dd>
-        <dt>AIの開発経験がなくても登録できますか？</dt><dd>できます。構想策定・業務設計・PMOなど、開発をしないAI案件も多くあります。コンサル・PMのご経験を伺ったうえで、合う案件をご提案します。</dd>
-        <dt>会社員（副業）でも大丈夫ですか？</dt><dd>稼働率の条件は案件ごとに違います。面談でご希望の稼働を伺い、合う案件をお探しします。お勤め先の副業規定の範囲でご相談ください。</dd>
-        <dt>掲載されている企業名は分かりますか？</dt><dd>取引先との守秘義務のため、サイトでは伏せています。面談の際に、ご提案する案件の企業名と内容をお伝えします。</dd>
-        <dt>他のエージェント経由で提案中の案件があります。</dt><dd>同じ案件への二重の提案を避けるため、登録時か面談でお知らせください。内容を伏せたままでも構いません。</dd>
-        <dt>登録した情報を削除できますか？</dt><dd>はい。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。</dd>
-      </dl>
+  <section class="sec" id="faq" style="padding-top:0">
+    <div class="in">
+      <div class="sh"><small>FAQ</small><h2>よくある質問</h2></div>
+      <div class="faq">
+        <details><summary>費用はかかりますか？</summary><p>登録・面談・案件のご紹介まで、費用は一切かかりません。</p></details>
+        <details><summary>AIの開発経験がなくても登録できますか？</summary><p>できます。構想策定・業務設計・PMOなど、開発をしないAI案件も多くあります。コンサル・PMのご経験を伺ったうえで、合う案件をご提案します。</p></details>
+        <details><summary>会社員（副業）でも大丈夫ですか？</summary><p>稼働率の条件は案件ごとに違います。面談でご希望の稼働を伺い、合う案件をお探しします。お勤め先の副業規定の範囲でご相談ください。</p></details>
+        <details><summary>掲載されている企業名は分かりますか？</summary><p>取引先との守秘義務のため、サイトでは伏せています。面談の際に、ご提案する案件の企業名と内容をお伝えします。</p></details>
+        <details><summary>他のエージェント経由で提案中の案件があります。</summary><p>同じ案件への二重の提案を避けるため、登録時か面談でお知らせください。内容を伏せたままでも構いません。</p></details>
+        <details><summary>登録した情報を削除できますか？</summary><p>はい。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。</p></details>
+      </div>
     </div>
   </section>
 
-  <section class="reg band" id="register">
-    <div class="in split">
-      <aside>
-        <h2>無料で登録する</h2>
-        <p>入力は2分ほどです。2営業日以内に、面談の候補日をメールでお送りします。</p>
-        <ul>
-          <li>経歴書はあとからで大丈夫です</li>
-          <li>応募は、企業名をお伝えして了承を得てからです</li>
-          <li>不要になったら、いつでも削除できます</li>
-        </ul>
-      </aside>
-      <form id="reg" novalidate>
-        <div class="picked" id="picked"></div>
-        <div class="two">
-          <div class="f"><label for="name">氏名<span class="r">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required></div>
-          <div class="f"><label for="email">メールアドレス<span class="r">必須</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
-        </div>
-        <div class="two">
-          <div class="f"><label for="tel">電話番号<span class="o">任意</span></label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
-          <div class="f"><label for="years">コンサル・PMの経験<span class="r">必須</span></label>
-            <select id="years" name="years" required><option value="">選んでください</option><option>3年未満</option><option>3〜5年</option><option>5〜10年</option><option>10年以上</option></select></div>
-        </div>
-        <div class="f"><span class="lb">今の働き方<span class="r">必須</span></span>
-          <div class="opts">
-            <label><input type="radio" name="style" value="フリーランス・個人事業主" required>フリーランス・個人事業主</label>
-            <label><input type="radio" name="style" value="会社経営・法人">会社経営・法人</label>
-            <label><input type="radio" name="style" value="会社員（独立を検討中）">会社員（独立を検討中）</label>
-            <label><input type="radio" name="style" value="会社員（副業として参加）">会社員（副業）</label>
-          </div></div>
-        <div class="f"><label for="career">直近の所属と経歴<span class="r">必須</span></label><input id="career" name="career" type="text" required placeholder="例：外資系コンサル（マネージャー）→ 独立2年目"></div>
-        <div class="f"><span class="lb">AIに関わる経験<span class="r">必須</span><span class="o">複数選べます</span></span>
-          <div class="opts">
-            <label><input type="checkbox" name="ai" value="生成AI活用の構想・戦略策定">構想・戦略策定</label>
-            <label><input type="checkbox" name="ai" value="業務分析・AIユースケース選定">業務分析・ユースケース選定</label>
-            <label><input type="checkbox" name="ai" value="PoC・プロトタイプ開発">PoC</label>
-            <label><input type="checkbox" name="ai" value="RAG・AIエージェント開発">RAG・AIエージェント開発</label>
-            <label><input type="checkbox" name="ai" value="AI導入後の業務設計・定着支援">導入後の定着支援</label>
-            <label><input type="checkbox" name="ai" value="AIガバナンス・リスク管理">AIガバナンス</label>
-            <label><input type="checkbox" name="ai" value="データ基盤・データ活用">データ基盤・活用</label>
-            <label><input type="checkbox" name="ai" value="生成AI研修・ワークショップ">研修・ワークショップ</label>
-            <label><input type="checkbox" name="ai" value="PM・PMO（AI案件）">AI案件のPM・PMO</label>
-            <label><input type="checkbox" name="ai" value="__none">AI案件はこれから</label>
-          </div></div>
-        <div class="two">
-          <div class="f"><label for="start">稼働を始められる時期<span class="r">必須</span></label><input id="start" name="start" type="text" required placeholder="例：2027年2月から"></div>
-          <div class="f"><label for="rate">希望の稼働率<span class="r">必須</span></label>
-            <select id="rate" name="rate" required><option value="">選んでください</option><option>100%（週5日）</option><option>80%（週4日）</option><option>60%（週3日）</option><option>40%（週2日）</option><option>20%（週1日）</option><option>相談したい</option></select></div>
-        </div>
-        <div class="two">
-          <div class="f"><label for="place">働く場所<span class="r">必須</span></label>
-            <select id="place" name="place" required><option value="">選んでください</option><option>フルリモートのみ</option><option>基本リモート（たまに出社は可）</option><option>週に数日の出社も可</option><option>出社中心でも可</option></select></div>
-          <div class="f"><label for="price">希望単価（月額・100%換算）<span class="o">任意</span></label><input id="price" name="price" type="text" placeholder="例：120万円〜"></div>
-        </div>
-        <div class="f"><label for="url">経歴書やLinkedInのURL<span class="o">任意</span></label><input id="url" name="url" type="url" placeholder="https://"><p class="hint">ファイルの経歴書は、面談のご案内メールに返信する形で送れます。</p></div>
-        <div class="f"><label for="other">ご要望・ご質問<span class="o">任意</span></label><textarea id="other" name="other" placeholder="他社経由で提案中・参画中の案件があれば、二重の提案を避けるためにお知らせください。"></textarea></div>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <details class="terms"><summary>登録規約・個人情報の取り扱いを読む</summary><div>1. 取得する情報：このフォームにご入力いただいた内容（氏名・連絡先・経歴・希望条件など）。
-2. 利用目的：案件のご紹介・ご提案、スキルシート（経歴の要約）の作成、面談・契約の調整、ご本人へのご連絡。
-3. 取引先への提出：（1）協力会社への登録：「こういう方がいます」とご紹介するため、個人が特定されない形のスキルシート（氏名はイニシャル、年齢、最寄りは路線まで、会社名はご希望に沿って「大手コンサル」などに伏せた形、連絡先なし）を、当社の協力会社（元請・協力会社）に都度のご連絡なしで提出することがあります。（2）案件への応募：具体的な案件にご提案する際は、事前にどの会社のどの案件かをお伝えし、ご了承いただいた場合だけ提出します。
-4. スキルシートの作成：作成の補助にAIツールを使う場合があります。その場合も、上記の目的以外には使いません。
-5. 管理・保管：閲覧できるのは当社の担当者に限ります。ご依頼があれば速やかに削除します。最後のご連絡から2年が経った情報も削除します。
-6. 登録の位置づけ：登録は案件のご紹介や報酬を約束するものではなく、費用もかかりません。実際にお仕事をお願いする際は、案件ごとに当社と業務委託契約を結びます。
-7. 守秘のお願い：ご紹介する案件の情報（会社名・内容・単価など）は、取引先との守秘義務の対象です。第三者に伝えないでください。
-8. 開示・訂正・削除のご請求、お問い合わせ：株式会社Ron Solutions 代表取締役 作本晟暢（a.sakumoto@ron-solutions.jp）
-当社の個人情報の取り扱い全般：<a href="/privacy/" target="_blank" rel="noopener">https://ron-solutions.jp/privacy/</a></div></details>
-        <label class="agree"><input type="checkbox" id="agree">登録規約と個人情報の取り扱いに同意する</label>
-        <div class="send"><button class="btn" type="submit" id="send">同意して登録する</button><p class="status" id="status" role="alert"></p></div>
-      </form>
+  <section class="cta-band sec">
+    <div class="in">
+      <h2>まずは無料登録から</h2>
+      <p>1分で完了。2営業日以内に面談のご案内をお送りします。</p>
+      <a class="btn" href="#register">無料で案件紹介を受ける</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="in">
-    <div><a href="#board">案件</a><a href="#register">登録</a><a href="/privacy/">個人情報の取り扱い</a><a href="mailto:a.sakumoto@ron-solutions.jp">お問い合わせ</a></div>
+    <div><a href="#board">案件を探す</a><a href="#register">無料登録</a><a href="/privacy/">個人情報の取り扱い</a><a href="mailto:a.sakumoto@ron-solutions.jp">お問い合わせ</a></div>
     <div>AIコンサルBase　運営：<a href="https://ron-solutions.jp/" style="margin:0">株式会社Ron Solutions</a></div>
   </div>
 </footer>
-<div class="dock" id="dock"><a class="btn" href="#register">無料で登録する</a></div>
+<div class="dock" id="dock"><a class="btn" href="#register">無料で案件紹介を受ける</a></div>
 
 <script>
 {
 const ORDER = ["AI戦略・構想", "業務改革・AI活用推進", "AI導入PM・PMO", "AIプロダクト・事業開発", "生成AI開発・PoC", "データ・AI基盤"];
-const PAGE = 15;
-const st = { all: [], cat: "", remote: "", pay: 0, q: "", sort: "new", shown: PAGE, open: null };
+const PAGE = 10;
+const st = { all: [], cat: "", remote: "", pay: 0, q: "", sort: "pay", shown: PAGE, open: null };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const isNew = (d) => d && (Date.now() - new Date(d + "T00:00:00+09:00")) / 864e5 <= 7;
 
+// 月桂樹（勲章の左右の枝）
+const leaf = (() => { let s = '<path d="M30 92 Q6 60 22 6" fill="none" stroke="currentColor" stroke-width="1.6"/>'; for (let i = 0; i < 6; i++) { const t = i / 5, y = 84 - 70 * t, x = 30 - 22 * Math.sin(Math.PI * (0.15 + 0.55 * t)) * 1.0 + (t > .7 ? (t - .7) * 20 : 0); s += `<ellipse cx="${(x - 5).toFixed(1)}" cy="${y.toFixed(1)}" rx="3" ry="7.5" transform="rotate(${(-55 + 30 * t).toFixed(0)} ${(x - 5).toFixed(1)} ${y.toFixed(1)})"/><ellipse cx="${(x + 6).toFixed(1)}" cy="${(y - 4).toFixed(1)}" rx="2.6" ry="6.5" transform="rotate(${(40 - 20 * t).toFixed(0)} ${(x + 6).toFixed(1)} ${(y - 4).toFixed(1)})"/>`; } return `<svg viewBox="0 0 40 96" fill="currentColor" aria-hidden="true">${s}</svg>`; })();
+document.querySelectorAll(".medal").forEach((m) => { m.insertAdjacentHTML("afterbegin", leaf.replace("<svg", '<svg class="l"') + leaf.replace("<svg", '<svg class="r"')); });
+
 function summary(cs, updated) {
   const u = new Date(updated);
-  $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日更新`;
-  const top = [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0)).slice(0, 4);
-  $("top4").innerHTML = top.map((c) => `<li><button type="button" data-open="${esc(c.id)}"><span class="p num">〜${c.reward_value}<small>万円／月</small></span><span class="t">${esc(c.title)}<span class="w">${esc([c.remote, c.area].filter(Boolean).join("・"))}</span></span></button></li>`).join("");
+  $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日時点。`;
+  const top = [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0));
+  if (top[0]) $("maxpay").innerHTML = `${top[0].reward_value}<small>万円</small>`;
+  $("track").innerHTML = top.slice(0, 12).map((c) => `<button type="button" class="ccard" data-open="${esc(c.id)}"><span class="cat">${esc(c.category)}</span><span class="bd"><h3>${esc(c.title)}</h3><span class="pay num">〜${c.reward_value}<small>万円／月</small></span><ul>${[c.remote && c.remote + (c.area ? "・" + c.area : ""), c.start && "開始 " + c.start, c.industry && "業界 " + c.industry].filter(Boolean).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></span></button>`).join("");
   const cats = ORDER.filter((k) => cs.some((c) => c.category === k));
   $("tabs").innerHTML = ["", ...cats].map((k) => `<button type="button" data-cat="${esc(k)}" aria-pressed="${k === st.cat}">${k ? esc(k) : "すべて"}</button>`).join("");
 }
@@ -457,21 +523,19 @@ const tags = (a) => a?.length ? `<ul>${a.map((m) => `<li>${esc(m)}</li>`).join("
 function row(c) {
   const where = [c.remote, c.area].filter(Boolean).join("・") || "要相談";
   const open = st.open === c.id;
-  const pay = c.reward_value ? `<span class="pay num">〜${c.reward_value}<small>万円／月</small></span>` : `<span class="pay ask">${esc(c.reward)}<small>報酬は面談で</small></span>`;
   const dl = [["業界", esc(c.industry)], ["稼働", esc(c.utilization)], ["開始", esc(c.start)], ["必須", tags(c.must)], ["歓迎", tags(c.nice)]]
     .filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
   return `<div class="row${open ? " open" : ""}" data-id="${esc(c.id)}">
     <button type="button" aria-expanded="${open}">
-      <span class="cat">${isNew(c.posted) ? "<em>新着</em>" : ""}${esc(c.category)}</span>
-      <span class="ttl">${esc(c.title)}${c.industry ? `<small>${esc(c.industry)}</small>` : ""}</span>
-      ${pay}
+      <span class="ttl">${isNew(c.posted) ? '<span class="nw">NEW</span>' : ""}<span class="cat">${esc(c.category)}</span><br>${esc(c.title)}${c.industry ? `<small>${esc(c.industry)}</small>` : ""}</span>
+      <span class="pay num">〜${c.reward_value}<small>万円／月</small></span>
       <span class="way">${esc(where)}${c.start ? `<span>開始 ${esc(c.start)}</span>` : ""}</span>
       <span class="chev" aria-hidden="true"></span>
     </button>
     <div class="detail">
       <p>${esc(c.summary)}</p>
       ${dl ? `<dl>${dl}</dl>` : ""}
-      <div class="act"><button type="button" class="btn y" data-pick="${esc(c.id)}" data-title="${esc(c.title)}">この案件について相談する</button><span>案件番号 ${esc(c.id)}</span></div>
+      <div class="act"><button type="button" class="btn" data-pick="${esc(c.id)}" data-title="${esc(c.title)}">この案件について相談する</button><span>案件番号 ${esc(c.id)}</span></div>
     </div>
   </div>`;
 }
@@ -482,12 +546,14 @@ function render() {
   $("more").hidden = cs.length <= st.shown;
 }
 
-$("top4").addEventListener("click", (e) => {
+$("track").addEventListener("click", (e) => {
   const b = e.target.closest("[data-open]"); if (!b) return;
-  st.cat = ""; st.remote = ""; st.pay = 0; st.q = ""; st.sort = "pay"; $("sort-f").value = "pay"; $("q").value = ""; $("remote-f").value = ""; $("pay-f").value = "0";
-  st.open = b.dataset.open; st.shown = Math.max(PAGE, st.all.length); setCat("");
-  document.querySelector(`.row[data-id="${CSS.escape(b.dataset.open)}"]`)?.scrollIntoView();
+  st.remote = ""; st.pay = 0; st.q = ""; st.sort = "pay"; $("sort-f").value = "pay"; $("q").value = ""; $("remote-f").value = ""; $("pay-f").value = "0";
+  st.open = b.dataset.open; st.shown = st.all.length; setCat("");
+  document.querySelector(`.row[data-id="${CSS.escape(b.dataset.open)}"]`)?.scrollIntoView({ block: "start" });
 });
+document.querySelector(".arrows .prev").addEventListener("click", () => $("track").scrollBy({ left: -306, behavior: "smooth" }));
+document.querySelector(".arrows .nxt").addEventListener("click", () => $("track").scrollBy({ left: 306, behavior: "smooth" }));
 $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) setCat(b.dataset.cat); });
 $("q").addEventListener("input", (e) => { st.q = e.target.value; st.shown = PAGE; render(); });
 $("remote-f").addEventListener("change", (e) => { st.remote = e.target.value; st.shown = PAGE; render(); });
@@ -506,7 +572,7 @@ $("rows").addEventListener("click", (e) => {
   const p = e.target.closest("[data-pick]");
   if (p) {
     if (!picked.some((x) => x.id === p.dataset.pick)) picked.push({ id: p.dataset.pick, title: p.dataset.title });
-    showPicked(); $("register").scrollIntoView();
+    showPicked(); $("register").scrollIntoView(); $("name").focus({ preventScroll: true });
     gtag("event", "case_pick", { case_id: p.dataset.pick });
     return;
   }
@@ -528,23 +594,37 @@ fetch("data/cases.json", { cache: "no-cache" })
 const dockObs = new IntersectionObserver((es) => $("dock").classList.toggle("hide", es.some((x) => x.isIntersecting)));
 dockObs.observe($("register"));
 
-// ---------- 登録：Googleフォーム（回答シートに記録）＋ FormSubmit（担当へメール通知） ----------
+// ---------- 登録（2ステップ）：Googleフォーム（回答シートに記録）＋ FormSubmit（担当へメール通知） ----------
 const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
 const E = { agree: 476870540, name: 773448897, email: 485839672, tel: 1919001787, style: 468829719, career: 617288004, ai: 1930519083,
   years: 985751192, start: 12129855, rate: 1963450844, place: 1549665155, price: 50254079, url: 1628530817, other: 1497823035, src: 1814378869 };
 const params = new URLSearchParams(location.search);
 const source = () => ["site", ...["utm_source", "utm_medium", "utm_campaign", "utm_term"].map((k) => params.get(k) && `${k}=${params.get(k)}`), params.get("gclid") && "Google広告", document.referrer && `ref=${new URL(document.referrer).hostname}`].filter(Boolean).join(" | ");
+const f = $("reg"), stt = $("status");
 
-$("reg").addEventListener("submit", async (e) => {
+function firstBad(scope) {
+  return [...scope.querySelectorAll("[required]")].find((x) => x.type === "radio" ? !f.querySelector(`input[name="${x.name}"]:checked`) : !x.value.trim() || !x.checkValidity());
+}
+function complain(el, label) { stt.textContent = `「${label}」をご確認ください。`; el.focus(); }
+const labelOf = (el) => el.closest(".f").querySelector("label, .lb").firstChild.textContent.trim();
+
+$("next").addEventListener("click", () => {
+  const bad = firstBad($("s1"));
+  if (bad) return complain(bad, labelOf(bad));
+  stt.textContent = ""; $("s1").hidden = true; $("s2").hidden = false; $("p2").classList.add("on");
+  $("steplabel").textContent = "ステップ2／2：ご経験とご希望";
+  $("register").scrollIntoView({ block: "start" });
+  gtag("event", "signup_step2");
+});
+$("back").addEventListener("click", () => { $("s2").hidden = true; $("s1").hidden = false; $("p2").classList.remove("on"); $("steplabel").textContent = "かんたん2ステップ・1分で完了"; stt.textContent = ""; });
+
+f.addEventListener("submit", async (e) => {
   e.preventDefault();
-  const f = e.target, stt = $("status");
+  if ($("s2").hidden) { $("next").click(); return; }
   const ai = [...f.querySelectorAll('input[name="ai"]:checked')].map((x) => x.value);
-  const bad = [...f.querySelectorAll("[required]")].find((x) => x.type === "radio" ? !f.querySelector(`input[name="${x.name}"]:checked`) : !x.value.trim() || !x.checkValidity());
-  if (bad || !ai.length) {
-    const name = bad ? bad.closest(".f").querySelector("label, .lb").firstChild.textContent.trim() : "AIに関わる経験";
-    stt.textContent = `「${name}」をご確認ください。`;
-    (bad || f.querySelector('input[name="ai"]')).focus(); return;
-  }
+  const bad = firstBad(f);
+  if (bad) { if (bad.closest("#s1")) $("back").click(); return complain(bad, labelOf(bad)); }
+  if (!ai.length) return complain(f.querySelector('input[name="ai"]'), "AIに関わる経験");
   if (!$("agree").checked) { stt.textContent = "登録規約と個人情報の取り扱いへの同意をお願いします。"; $("agree").focus(); return; }
   if (f._honey.value) return;
   const v = (k) => (f.elements[k]?.value || "").trim();
@@ -571,7 +651,7 @@ $("reg").addEventListener("submit", async (e) => {
     await fetch("https://formsubmit.co/ajax/a.sakumoto@ron-solutions.jp", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(mail), signal: ctl.signal }).catch(() => {});
     location.href = "done/";
   } catch (err) {
-    btn.disabled = false; btn.textContent = "同意して登録する";
+    btn.disabled = false; btn.textContent = "無料で登録する";
     stt.textContent = "送信できませんでした。お手数ですが、a.sakumoto@ron-solutions.jp までメールでご連絡ください。";
   }
 });
