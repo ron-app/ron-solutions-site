@@ -71,9 +71,7 @@ button.btn:disabled { opacity: .6; cursor: default; }
     <span class="st" id="morest">面談の前に<i>1分</i></span>
     <h2>面談の前にお答えください</h2>
     <p>いただいた内容をもとに、面談で合う案件をご紹介します。</p>
-    <form id="extra" novalidate action="https://formsubmit.co/a.sakumoto@ron-solutions.jp" method="POST" enctype="multipart/form-data">
-      <input type="hidden" name="_subject" id="fs_subject"><input type="hidden" name="_next" id="fs_next"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
-      <input type="hidden" name="氏名" id="fs_name"><input type="hidden" name="email" id="fs_email"><input type="hidden" name="回答" id="fs_ans">
+    <form id="extra" novalidate>
       <div class="f"><label for="status">現在の状況</label><select id="status"><option value="">選択してください</option><option>フリーランスとして活動中</option><option>独立を予定・検討中</option><option>在職中（副業の案件を探している）</option></select></div>
       <div class="f"><span class="lb">得意な領域（複数選択可）</span><div class="opts"><label><input type="checkbox" name="area" value="生成AI・AI活用">生成AI・AI活用</label><label><input type="checkbox" name="area" value="構想策定・ITコンサル">構想策定・ITコンサル</label><label><input type="checkbox" name="area" value="PM・PMO">PM・PMO</label><label><input type="checkbox" name="area" value="SAP・基幹システム">SAP・基幹システム</label><label><input type="checkbox" name="area" value="セキュリティ・ガバナンス">セキュリティ・ガバナンス</label><label><input type="checkbox" name="area" value="戦略・M&A">戦略・M&amp;A</label><label><input type="checkbox" name="area" value="その他">その他</label></div></div>
       <div class="f"><label for="when">稼働を始められる時期と稼働率</label><input id="when" type="text" placeholder="例：1月から、週3〜4日"></div>
@@ -93,6 +91,12 @@ const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP
 const E = { agree: 1503122467, name: 693798002, email: 1365522247, tel: 1004742869, other: 1042496414, src: 1096063865 };
 const $ = (id) => document.getElementById(id);
 let me = {}; try { me = JSON.parse(sessionStorage.getItem("acb") || "{}"); } catch (e) {}
+const FS = "https://formsubmit.co/";
+// 担当へのメール通知（1回だけ）。FormSubmitは応答に20秒以上かかるため、登録フォームでは待たずにここから送る。ページを閉じても続くよう keepalive を付ける
+if (me.mail && !me.mailed) {
+  me.mailed = 1; try { sessionStorage.setItem("acb", JSON.stringify(me)); } catch (e) {}
+  fetch(FS + "ajax/a.sakumoto@ron-solutions.jp", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(me.mail) }).catch(() => {});
+}
 if (BOOK_URL) {
   $("book").hidden = false; $("booklink").href = BOOK_URL;
   $("lead").textContent = "続けて、面談の日程をお選びください。";
@@ -120,13 +124,16 @@ $("extra").addEventListener("submit", async (e) => {
   try {
     await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 文字の回答は回答シートへ
     gtag("event", "aiconsulbase_extra");
-    if (file) {  // 経歴書はメールで担当へ（FormSubmit。送信後はこのページへ戻る）
-      $("fs_subject").value = "【AIコンサルBase】職務経歴書（" + (me.name || "") + "）";
-      $("fs_next").value = location.origin + location.pathname + "?sent=1";
-      $("fs_name").value = me.name || ""; $("fs_email").value = me.email; $("fs_ans").value = ans;
-      for (const el of $("extra").querySelectorAll("select, input[type=checkbox], input[type=text]")) el.disabled = true;
-      $("extra").submit();
-    } else $("extra").innerHTML = THANKS;
+    if (file) {  // 経歴書はメールで担当へ（FormSubmit。20〜30秒かかるので、その間は案内を出して待ってもらう）
+      $("st2").textContent = "職務経歴書を送信しています。30秒ほどかかります。このままお待ちください。";
+      const fd = new FormData();
+      fd.append("_subject", "【AIコンサルBase】職務経歴書（" + (me.name || "") + "）"); fd.append("_captcha", "false"); fd.append("_template", "table");
+      fd.append("氏名", me.name || ""); fd.append("email", me.email); fd.append("回答", ans); fd.append("attachment", file, file.name);
+      const res = await fetch(FS + "a.sakumoto@ron-solutions.jp", { method: "POST", body: fd });
+      if (!res.ok) throw new Error(res.status);
+      gtag("event", "aiconsulbase_cv");
+    }
+    $("extra").innerHTML = THANKS;
   } catch (err) { btn.disabled = false; btn.textContent = "この内容を送る"; $("st2").textContent = "送信できませんでした。お手数ですが、info@ron-solutions.jp までメールでお送りください。"; }
 });
 }

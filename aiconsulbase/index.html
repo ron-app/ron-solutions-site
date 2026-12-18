@@ -445,10 +445,7 @@ f.addEventListener("submit", async (e) => {
     await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 応答は読めない（no-cors）。届いたかは回答シートで確認
     const mail = { "氏名": v("name"), "メール": v("email"), "電話": v("tel"), "相談したい案件": other, "流入": source(),
       _subject: "【AIコンサルBase】新規登録（" + v("name") + "）", _template: "table", _replyto: v("email") };
-    // 担当へのメール通知。記録はGoogleフォーム側で済んでいるので、通知が遅い・失敗しても4秒で完了画面へ進む（回答シートは30分おきに見てLINEへ通知する）
-    const ctl = new AbortController(); setTimeout(() => ctl.abort(), 4000);
-    await fetch("https://formsubmit.co/ajax/a.sakumoto@ron-solutions.jp", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(mail), signal: ctl.signal }).catch(() => {});
-    try { sessionStorage.setItem("acb", JSON.stringify({ name: v("name"), email: v("email"), tel: v("tel") })); } catch (e2) {}  // 完了ページの追加の質問を、同じ人の回答として記録するため
+    try { sessionStorage.setItem("acb", JSON.stringify({ name: v("name"), email: v("email"), tel: v("tel"), mail })); } catch (e2) {}  // 完了ページで使う：担当へのメール通知（FormSubmitは応答に20秒以上かかるので、ここで待たずに完了ページから送る）と、追加の質問の名寄せ
     location.href = "done/";
   } catch (err) {
     btn.disabled = false; btn.textContent = "無料で案件紹介を受ける";
