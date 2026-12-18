@@ -8,7 +8,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'GT-PJRRPZ7L');
-  gtag('event', 'aiconsulbase_signup');
+  if (!/[?&]sent=1/.test(location.search)) gtag('event', 'aiconsulbase_signup');  // 経歴書の送信から戻った時は数えない
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -42,6 +42,7 @@ button.btn:disabled { opacity: .6; cursor: default; }
 .blk .btn { margin-top: 20px; min-width: min(320px, 100%); }
 .f { margin-top: 18px; }
 .f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 6px; color: #1c1c1c; }
+.f input[type=file] { width: 100%; border: 1px dashed #b3b1aa; padding: 14px 12px; font: 14px "Noto Sans JP", sans-serif; background: #f7f6f3; }
 .f input[type=text], .f input[type=url], .f select { width: 100%; min-height: 48px; border: 1px solid #cfcdc6; border-radius: 0; padding: 10px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: #1c1c1c; }
 .opts { display: flex; flex-wrap: wrap; gap: 6px; }
 .opts label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid #cfcdc6; padding: 4px 11px; font-size: 13px; cursor: pointer; color: #1c1c1c; }
@@ -67,16 +68,18 @@ button.btn:disabled { opacity: .6; cursor: default; }
   </section>
 
   <section class="blk" id="more">
-    <span class="st" id="morest">面談の前に<i>任意・1分</i></span>
-    <h2>ご経験を少しだけ教えてください</h2>
-    <p>お答えいただくと、面談で合う案件をすぐにご紹介できます。空欄のままでも構いません。</p>
-    <form id="extra" novalidate>
+    <span class="st" id="morest">面談の前に<i>1分</i></span>
+    <h2>面談の前にお答えください</h2>
+    <p>いただいた内容をもとに、面談で合う案件をご紹介します。</p>
+    <form id="extra" novalidate action="https://formsubmit.co/a.sakumoto@ron-solutions.jp" method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" id="fs_subject"><input type="hidden" name="_next" id="fs_next"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
+      <input type="hidden" name="氏名" id="fs_name"><input type="hidden" name="email" id="fs_email"><input type="hidden" name="回答" id="fs_ans">
       <div class="f"><label for="status">現在の状況</label><select id="status"><option value="">選択してください</option><option>フリーランスとして活動中</option><option>独立を予定・検討中</option><option>在職中（副業の案件を探している）</option></select></div>
       <div class="f"><span class="lb">得意な領域（複数選択可）</span><div class="opts"><label><input type="checkbox" name="area" value="生成AI・AI活用">生成AI・AI活用</label><label><input type="checkbox" name="area" value="構想策定・ITコンサル">構想策定・ITコンサル</label><label><input type="checkbox" name="area" value="PM・PMO">PM・PMO</label><label><input type="checkbox" name="area" value="SAP・基幹システム">SAP・基幹システム</label><label><input type="checkbox" name="area" value="セキュリティ・ガバナンス">セキュリティ・ガバナンス</label><label><input type="checkbox" name="area" value="戦略・M&A">戦略・M&amp;A</label><label><input type="checkbox" name="area" value="その他">その他</label></div></div>
       <div class="f"><label for="when">稼働を始められる時期と稼働率</label><input id="when" type="text" placeholder="例：1月から、週3〜4日"></div>
-      <div class="f"><label for="cv">経歴が分かるページのURL（LinkedInなど）</label><input id="cv" type="url" placeholder="https://"></div>
+      <div class="f"><label for="cv">職務経歴書があれば添付してください</label><input id="cv" name="attachment" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx"><p class="note" style="margin-top:4px">PDF・Word・Excel・PowerPoint、10MBまで</p></div>
       <button class="btn" type="submit" id="send2">この内容を送る</button>
-      <p class="note" id="st2" role="status">経歴書をお持ちの方は、のちほどお送りするメールへの返信でお送りください。</p>
+      <p class="note" id="st2" role="status"></p>
     </form>
   </section>
 
@@ -96,24 +99,35 @@ if (BOOK_URL) {
   $("morest").firstChild.textContent = "STEP 2";
   $("booklink").addEventListener("click", () => gtag("event", "aiconsulbase_book_click"));
 }
-if (!me.email) $("more").hidden = true;  // 登録フォームを通らずに開いた時は、追加の質問を出さない（誰の回答か分からないため）
+const THANKS = '<p class="note" style="color:#1c1c1c;font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
+if (/[?&]sent=1/.test(location.search)) { $("extra").innerHTML = THANKS; $("more").querySelector("h2").hidden = true; $("more").querySelector("h2 + p").hidden = true; }
+else if (!me.email) $("more").hidden = true;  // 登録フォームを通らずに開いた時は、追加の質問を出さない（誰の回答か分からないため）
 $("extra").addEventListener("submit", async (e) => {
   e.preventDefault();
+  const file = $("cv").files[0];
+  if (file && file.size > 10 * 1024 * 1024) { $("st2").textContent = "ファイルは10MBまでです。"; return; }
   const areas = [...document.querySelectorAll('input[name="area"]:checked')].map((x) => x.value).join("・");
-  const parts = [["状況", $("status").value], ["得意領域", areas], ["稼働", $("when").value.trim()], ["経歴URL", $("cv").value.trim()]].filter((x) => x[1]);
-  if (!parts.length) { $("st2").textContent = "入力のある項目がありません。空欄のままでも、面談で伺いますので問題ありません。"; return; }
+  const parts = [["状況", $("status").value], ["得意領域", areas], ["稼働", $("when").value.trim()], ["経歴書", file ? "添付あり（" + file.name + "。メールで受信）" : ""]].filter((x) => x[1]);
+  if (!parts.length) { $("st2").textContent = "ご入力のうえ、送信してください。"; return; }
+  const ans = parts.map(([k, v]) => `${k}：${v}`).join(" ／ ");
   const body = new URLSearchParams();
   body.append(`entry.${E.agree}`, "上記に同意して登録する");
   body.append(`entry.${E.name}`, me.name || ""); body.append(`entry.${E.email}`, me.email);
   if (me.tel) body.append(`entry.${E.tel}`, me.tel);
-  body.append(`entry.${E.other}`, "【追加情報】" + parts.map(([k, v]) => `${k}：${v}`).join(" ／ "));
+  body.append(`entry.${E.other}`, "【追加情報】" + ans);
   body.append(`entry.${E.src}`, "追加情報（完了ページ）");
   const btn = $("send2"); btn.disabled = true; btn.textContent = "送信しています";
   try {
-    await fetch(FORM, { method: "POST", mode: "no-cors", body });
+    await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 文字の回答は回答シートへ
     gtag("event", "aiconsulbase_extra");
-    $("extra").innerHTML = '<p class="note" style="color:#1c1c1c;font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
-  } catch (err) { btn.disabled = false; btn.textContent = "この内容を送る"; $("st2").textContent = "送信できませんでした。面談で伺いますので、このままで問題ありません。"; }
+    if (file) {  // 経歴書はメールで担当へ（FormSubmit。送信後はこのページへ戻る）
+      $("fs_subject").value = "【AIコンサルBase】職務経歴書（" + (me.name || "") + "）";
+      $("fs_next").value = location.origin + location.pathname + "?sent=1";
+      $("fs_name").value = me.name || ""; $("fs_email").value = me.email; $("fs_ans").value = ans;
+      for (const el of $("extra").querySelectorAll("select, input[type=checkbox], input[type=text]")) el.disabled = true;
+      $("extra").submit();
+    } else $("extra").innerHTML = THANKS;
+  } catch (err) { btn.disabled = false; btn.textContent = "この内容を送る"; $("st2").textContent = "送信できませんでした。お手数ですが、info@ron-solutions.jp までメールでお送りください。"; }
 });
 }
 </script>
