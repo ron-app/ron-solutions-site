@@ -12,9 +12,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AIコンサルBase｜AI・ITコンサルに特化したフリーランス高単価案件紹介</title>
-<meta name="description" content="AI・ITコンサルに特化したフリーランス向けの案件紹介。生成AIの構想策定、PM・PMO、SAP、セキュリティなど、月90万円以上の高単価案件だけをご紹介します。登録は氏名とメールアドレスだけ、1分で完了。">
+<meta name="description" content="AI・ITコンサルに特化したフリーランス向けの案件紹介。生成AIの構想策定、PM・PMO、SAP、セキュリティなど、最大月245万円までの高単価案件をご紹介します。登録は氏名とメールアドレスだけ、30秒で完了。">
 <meta property="og:title" content="AIコンサルBase｜AI・ITコンサルに特化した高単価案件紹介">
-<meta property="og:description" content="AI・ITコンサルに特化。月90万円以上の高単価案件だけをご紹介します。登録は1分。">
+<meta property="og:description" content="AI・ITコンサルに特化。最大月245万円までの高単価案件をご紹介します。登録は30秒。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ron-solutions.jp/aiconsulbase/">
 <link rel="canonical" href="https://ron-solutions.jp/aiconsulbase/">
@@ -61,8 +61,8 @@ nav .btn:hover { opacity: 1; }
 
 .hero { position: relative; color: #fff; background: #1c1c1c url(../assets/hero.jpg) center 35%/cover no-repeat; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,20,20,.9) 0%, rgba(20,20,20,.78) 55%, rgba(20,20,20,.62) 100%); }
-.hero .in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 430px; gap: clamp(32px, 5vw, 72px); padding-top: clamp(48px, 7vw, 88px); padding-bottom: clamp(48px, 7vw, 88px); align-items: start; }
-.kicker { display: inline-flex; align-items: center; gap: 12px; font: 600 12px "Montserrat", sans-serif; letter-spacing: .28em; margin-top: 14px; }
+.hero .in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 430px; gap: clamp(32px, 5vw, 72px); padding-top: clamp(48px, 7vw, 88px); padding-bottom: clamp(48px, 7vw, 88px); align-items: stretch; }
+.kicker { display: inline-flex; align-items: center; gap: 12px; font: 600 12px "Montserrat", sans-serif; letter-spacing: .28em; }
 .kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
 .hero h1 { font-family: var(--serif-ja); font-weight: 600; line-height: 1.65; margin-top: 28px; font-size: clamp(26px, 3.5vw, 42px); letter-spacing: .06em; }
 .hero h1 span { display: block; }
@@ -72,7 +72,7 @@ nav .btn:hover { opacity: 1; }
 .hero .see a { display: inline-flex; gap: 14px; font-size: 14.5px; font-weight: 700; letter-spacing: .06em; color: #fff; text-decoration: none; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.7); }
 .hero .see a::after { content: "↓"; font-family: "Montserrat", sans-serif; }
 
-.card-form { background: #fff; color: var(--ink); border-top: 3px solid var(--orange); }
+.card-form { background: #fff; color: var(--ink); display: flex; flex-direction: column; justify-content: center; padding: 14px 0; }
 .card-form .head { padding: 26px 30px 0; }
 .card-form .head p { font-family: var(--serif-ja); font-weight: 600; font-size: 20px; letter-spacing: .06em; }
 .card-form .head small { display: block; font-size: 12.5px; color: var(--sub); margin-top: 2px; }
@@ -81,10 +81,7 @@ nav .btn:hover { opacity: 1; }
 .prog i.on { background: var(--ink); }
 form { padding: 20px 30px 30px; }
 .step[hidden] { display: none; }
-.picked { display: none; background: var(--paper); border-left: 2px solid var(--orange); padding: 8px 12px; font-size: 13px; margin-bottom: 16px; line-height: 1.7; }
-.picked.on { display: block; }
-.picked button { all: unset; cursor: pointer; text-decoration: underline; color: var(--sub); margin-left: 6px; font-size: 12.5px; }
-.f { margin-bottom: 16px; }
+.f { margin-bottom: 20px; }
 .f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 4px; }
 .f .r { color: var(--orange); font-size: 11.5px; font-weight: 700; margin-left: 8px; }
 .f .o { color: var(--sub); font-size: 11.5px; margin-left: 8px; }
@@ -126,9 +123,9 @@ details.terms div { color: var(--sub); white-space: pre-line; max-height: 220px;
 .rng { width: 100%; text-align: center; }
 .rng p { color: var(--ink); margin: 0; line-height: 1; font-size: 13px; }
 .rng p b { font-size: 46px; font-weight: 400; color: var(--orange); }
-.rng p i { font-style: normal; margin: 0 6px; font-size: 18px; color: var(--ink); }
+.rng p span { font-family: var(--serif-ja); font-weight: 600; font-size: 17px; margin-right: 8px; letter-spacing: .08em; }
 .rng p small { font-size: 12.5px; margin-left: 6px; color: var(--ink); font-weight: 500; }
-.rng svg { width: 100%; max-width: 250px; height: auto; margin-top: 12px; display: block; margin-left: auto; margin-right: auto; }
+.rng svg { width: 100%; max-width: 220px; height: auto; margin-top: 10px; display: block; margin-left: auto; margin-right: auto; }
 .rel { width: 100%; max-width: 290px; height: auto; }
 .fig text { font-family: "Noto Sans JP", sans-serif; stroke: none; fill: var(--ink); letter-spacing: .02em; }
 
@@ -174,16 +171,22 @@ footer a:hover { color: #fff; }
 .icn .a { stroke: var(--orange); }
 .ex-top { margin-top: 44px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.28); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .ex-top p { font-size: 13px; font-weight: 500; letter-spacing: .08em; }
-.arrows { display: flex; gap: 6px; }
-.arrows button { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; cursor: pointer; font: 500 15px "Montserrat", sans-serif; }
-.arrows button:hover { background: #fff; color: var(--ink); }
+.car { display: grid; grid-template-columns: 34px minmax(0, 1fr) 34px; align-items: center; margin: 0 -8px; }
+.chev { all: unset; box-sizing: border-box; cursor: pointer; color: #fff; height: 100%; display: grid; place-items: center; opacity: .85; transition: opacity .2s, transform .2s; }
+.chev svg { width: 18px; height: 36px; }
+.chev:hover { opacity: 1; }
+.chev.prev:hover { transform: translateX(-3px); }
+.chev.nxt:hover { transform: translateX(3px); }
+.chev.off { opacity: .22; cursor: default; transform: none; }
+@media (min-width: 1300px) { .car { margin: 0 -34px; } }
 .track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 14px 0 6px; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 0, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, #000 0, #000 78%, transparent 100%); }
 .track.end { -webkit-mask-image: none; mask-image: none; }
 .dots { display: flex; gap: 8px; margin-top: 12px; }
+.hero .fine { margin-top: 14px; }
 .dots i { width: 22px; height: 3px; background: rgba(255,255,255,.3); cursor: pointer; transition: background .2s; }
 .dots i.on { background: var(--orange); }
 .track::-webkit-scrollbar { display: none; }
-.ccard { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 270px; scroll-snap-align: start; background: #fff; color: var(--ink); padding: 18px 20px 16px; display: flex; flex-direction: column; }
+.ccard { box-sizing: border-box; flex: 0 0 270px; scroll-snap-align: start; background: #fff; color: var(--ink); padding: 18px 20px 16px; display: flex; flex-direction: column; }
 .ccard .cat { font-size: 11.5px; color: var(--sub); letter-spacing: .05em; }
 .ccard h3 { font-family: var(--serif-ja); font-size: 15.5px; line-height: 1.6; font-weight: 600; letter-spacing: .03em; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.2em; }
 .ccard .pay { margin-top: 8px; font-size: 30px; line-height: 1.1; color: var(--orange); }
@@ -261,11 +264,15 @@ footer .op { text-decoration: underline; margin: 0; }
       <div>
         <span class="kicker">FOR FREELANCE CONSULTANTS</span>
         <h1><span>AI・ITコンサルに特化して、</span><span>高単価案件をご紹介します。</span></h1>
-        <p class="lead">生成AIの構想策定・導入、PM・PMO、SAP、セキュリティ。フリーランスのコンサルタントの方へ、月90万円から245万円までの案件をご紹介しています。Big4やブティックファームとも直接お取引しています。</p>
-        <div class="ex-top"><p>ご紹介している案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
-        <div class="track" id="track"></div>
+        <p class="lead">生成AIの構想策定・導入、PM・PMO、SAP、セキュリティ。フリーランスのコンサルタントの方へ、最大月245万円までの案件をご紹介しています。Big4やブティックファームとも直接お取引しています。</p>
+        <div class="ex-top"><p>ご紹介している案件の例</p></div>
+        <div class="car">
+          <button type="button" class="chev prev off" aria-label="前の案件"><svg viewBox="0 0 20 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4L5 20l10 16"/></svg></button>
+          <div class="track" id="track"></div>
+          <button type="button" class="chev nxt" aria-label="次の案件"><svg viewBox="0 0 20 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4l10 16L5 36"/></svg></button>
+        </div>
         <div class="dots" id="dots" aria-hidden="true"></div>
-        <p class="fine">掲載しているのは一部で、これまでにご紹介した案件を含みます。報酬は月額・稼働100%換算の上限の目安です。<span id="upd"></span></p>
+        <p class="fine">掲載しているのは一部で、これまでにご紹介した案件を含みます。</p>
       </div>
 
       <div class="card-form" id="register">
@@ -274,7 +281,6 @@ footer .op { text-decoration: underline; margin: 0; }
           <small>入力は30秒。面談の日程はメールでご案内します。</small>
         </div>
         <form id="reg" novalidate>
-          <div class="picked" id="picked"></div>
           <div class="f"><label for="name">氏名<span class="r">必須</span></label><input id="name" name="name" type="text" autocomplete="name" required placeholder="山田 太郎"></div>
           <div class="f"><label for="email">メールアドレス<span class="r">必須</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="example@mail.com"></div>
           <div class="f"><label for="tel">電話番号<span class="o">任意</span></label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="090-1234-5678"></div>
@@ -304,9 +310,9 @@ footer .op { text-decoration: underline; margin: 0; }
           <div class="fig"><div class="dom"><span class="on">生成AI・AI活用</span><span>構想策定・ITコンサル</span><span>PM・PMO</span><span>SAP・基幹システム</span><span class="w">セキュリティ・ガバナンス</span></div></div>
           <h3>AI・ITコンサルに特化</h3><p>生成AIの構想策定・導入支援、PM・PMO、SAPなど基幹システムの導入、セキュリティ。コンサルタント・PM向けの案件だけを扱っています。</p></div>
         <div class="feat"><span class="st">POINT<b class="num">02</b></span>
-          <div class="fig"><div class="rng"><p><b class="num">90</b><i>〜</i><b class="num">245</b><small>万円／月</small></p>
-            <svg viewBox="0 0 240 30" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M10 8h220" stroke="#ff6b00" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="#ff6b00" stroke="none"/><circle cx="230" cy="8" r="4" fill="#ff6b00" stroke="none"/><path d="M52.6 5v6M95.2 5v6M137.7 5v6M180.3 5v6"/><g font-size="9.5" text-anchor="middle"><text x="10" y="26">90</text><text x="52.6" y="26">120</text><text x="95.2" y="26">150</text><text x="137.7" y="26">180</text><text x="180.3" y="26">210</text><text x="230" y="26">245</text></g></svg></div></div>
-          <h3>高単価案件のみを掲載</h3><p>掲載しているのは月90万円以上の案件だけです。上限は月245万円まであります。</p></div>
+          <div class="fig"><div class="rng"><p><span>最大</span><b class="num">245</b><small>万円／月</small></p>
+            <svg viewBox="0 0 240 46" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M10 45h220"/><path d="M34 45V34M78 45V27M122 45V20M166 45V12" stroke-width="16" stroke-linecap="butt" stroke="#d9d6cf"/><path d="M210 45V3" stroke-width="16" stroke-linecap="butt" stroke="#ff6b00"/></svg></div></div>
+          <h3>高単価案件のみを掲載</h3><p>高単価の案件だけを掲載しています。最大で月245万円までの案件をご紹介しています。</p></div>
         <div class="feat"><span class="st">POINT<b class="num">03</b></span>
           <div class="fig"><svg class="rel" viewBox="0 0 290 112" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 66V22h22v44M48 34h14v32M20 66h48"/><path d="M32 30h4M40 30h4M32 39h4M40 39h4M32 48h4M40 48h4M32 57h4M40 57h4M53 42h4M53 51h4"/><circle cx="145" cy="44" r="20"/><circle cx="145" cy="44" r="5" fill="#ff6b00" stroke="none"/><circle cx="246" cy="32" r="8"/><path d="M229 66c0-11 7-17 17-17s17 6 17 17"/><g stroke="#ff6b00"><path d="M80 44h36M86 39l-6 5 6 5M110 39l6 5-6 5"/><path d="M174 44h36M204 39l6 5-6 5"/></g><g font-size="10.5" text-anchor="middle"><text x="98" y="31" fill="#ff6b00" style="fill:#ff6b00">直接お取引</text><text x="192" y="31" style="fill:#ff6b00">ご紹介</text></g><g font-size="11" text-anchor="middle" font-weight="500"><text x="44" y="86">Big4・ブティック</text><text x="44" y="101">ファーム</text><text x="145" y="86">AIコンサルBase</text><text x="246" y="86">あなた</text></g></svg></div>
           <h3>Big4や非公開案件多数</h3><p>Big4やブティックファームと直接お取引しており、サイトに載せていない非公開案件も独自のルートで取り扱っております。</p></div>
@@ -365,17 +371,15 @@ footer .op { text-decoration: underline; margin: 0; }
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const track = $("track"), picked = [];
+const track = $("track");
 const step = () => (track.firstElementChild?.offsetWidth || 270) + 12;
 
 // 案件の例：高単価の順（過去にご紹介した案件を含む例＋募集中で月120万円以上のもの）。一覧は置かない（2026-12-18 本人「案件は例ぐらいでいい」）
 function cards(d) {
-  const u = new Date(d.updated);
-  $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日時点。`;
   const seen = new Set();
   const top = [...(d.examples || []), ...(d.cases || []).filter((c) => (c.reward_value || 0) >= 120)]
     .filter((c) => !seen.has(c.id) && seen.add(c.id)).sort((x, y) => (y.reward_value || 0) - (x.reward_value || 0)).slice(0, 20);
-  track.innerHTML = top.map((c) => `<button type="button" class="ccard" data-id="${esc(c.id)}" data-title="${esc(c.title)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
+  track.innerHTML = top.map((c) => `<div class="ccard"><span class="cat">${esc(c.category)}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></div>`).join("");
   $("dots").innerHTML = top.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
 }
 track.addEventListener("scroll", () => {
@@ -383,22 +387,12 @@ track.addEventListener("scroll", () => {
   const i = end ? track.children.length - 1 : Math.round(track.scrollLeft / step());
   [...$("dots").children].forEach((x, k) => x.classList.toggle("on", k === i));
   track.classList.toggle("end", end);
+  document.querySelector(".chev.prev").classList.toggle("off", track.scrollLeft < 4);
+  document.querySelector(".chev.nxt").classList.toggle("off", end);
 }, { passive: true });
 $("dots").addEventListener("click", (e) => { const k = [...$("dots").children].indexOf(e.target); if (k >= 0) track.scrollTo({ left: k * step(), behavior: "smooth" }); });
-document.querySelector(".arrows .prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
-document.querySelector(".arrows .nxt").addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
-
-function showPicked() {
-  const box = $("picked");
-  box.classList.toggle("on", picked.length > 0);
-  box.innerHTML = picked.length ? `相談する案件：${picked.map((p) => esc(p.title)).join("、")}<button type="button" id="unpick">取り消す</button>` : "";
-}
-$("picked").addEventListener("click", (e) => { if (e.target.id === "unpick") { picked.length = 0; showPicked(); } });
-track.addEventListener("click", (e) => {
-  const b = e.target.closest(".ccard"); if (!b) return;
-  if (!b.hasAttribute("data-ended") && !picked.some((x) => x.id === b.dataset.id)) { picked.push({ id: b.dataset.id, title: b.dataset.title }); gtag("event", "case_pick", { case_id: b.dataset.id }); }
-  showPicked(); $("register").scrollIntoView({ block: "center" }); $("name").focus({ preventScroll: true });
-});
+document.querySelector(".chev.prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+document.querySelector(".chev.nxt").addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
 
 fetch("data/cases.json", { cache: "no-cache" }).then((r) => r.json()).then(cards).catch(() => { document.querySelector(".ex-top").hidden = true; });
 
@@ -429,7 +423,7 @@ f.addEventListener("submit", async (e) => {
   if (bad) return complain(bad, labelOf(bad));
   if (f._honey.value) return;
   const v = (k) => (f.elements[k]?.value || "").trim();
-  const other = picked.length ? "【相談したい案件】" + picked.map((p) => p.id + " " + p.title).join("、") : "";
+  const other = "";
   const body = new URLSearchParams();
   body.append(`entry.${E.agree}`, "上記に同意して登録する");
   for (const k of ["name", "email", "tel"]) if (v(k)) body.append(`entry.${E[k]}`, v(k));
