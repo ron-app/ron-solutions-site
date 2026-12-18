@@ -448,6 +448,7 @@ f.addEventListener("submit", async (e) => {
     // 担当へのメール通知。記録はGoogleフォーム側で済んでいるので、通知が遅い・失敗しても4秒で完了画面へ進む（回答シートは30分おきに見てLINEへ通知する）
     const ctl = new AbortController(); setTimeout(() => ctl.abort(), 4000);
     await fetch("https://formsubmit.co/ajax/a.sakumoto@ron-solutions.jp", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(mail), signal: ctl.signal }).catch(() => {});
+    try { sessionStorage.setItem("acb", JSON.stringify({ name: v("name"), email: v("email"), tel: v("tel") })); } catch (e2) {}  // 完了ページの追加の質問を、同じ人の回答として記録するため
     location.href = "done/";
   } catch (err) {
     btn.disabled = false; btn.textContent = "無料で案件紹介を受ける";

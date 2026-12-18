@@ -31,8 +31,24 @@ li span { color: #5f5f5c; font-size: 13.5px; }
 li b { font-weight: 500; }
 .mark { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500; margin-bottom: 18px; }
 .mark::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff6b00; }
-a.btn { display: inline-flex; align-items: center; gap: 24px; min-height: 56px; padding: 0 24px; background: #1c1c1c; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: .06em; }
-a.btn::after { content: "→"; }
+a.btn, button.btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 0 24px; border: 0; background: #1c1c1c; color: #fff; text-decoration: none; font: 700 15px "Noto Sans JP", sans-serif; letter-spacing: .06em; cursor: pointer; }
+a.btn::after, button.btn::after { content: "→"; }
+button.btn:disabled { opacity: .6; cursor: default; }
+.blk { margin-top: 44px; border: 1px solid #1c1c1c; padding: 34px 28px 30px; position: relative; }
+.blk .st { position: absolute; top: -13px; left: 20px; background: #fff; padding: 0 12px; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; }
+.blk .st i { font-style: normal; color: #5f5f5c; font-weight: 400; margin-left: 8px; }
+.blk h2 { font-family: "Noto Serif JP", "Yu Mincho", serif; font-size: 20px; font-weight: 600; letter-spacing: .05em; line-height: 1.6; }
+.blk > p { margin-top: 8px; font-size: 14px; }
+.blk .btn { margin-top: 20px; min-width: min(320px, 100%); }
+.f { margin-top: 18px; }
+.f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 6px; color: #1c1c1c; }
+.f input[type=text], .f input[type=url], .f select { width: 100%; min-height: 48px; border: 1px solid #cfcdc6; border-radius: 0; padding: 10px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: #1c1c1c; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opts label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid #cfcdc6; padding: 4px 11px; font-size: 13px; cursor: pointer; color: #1c1c1c; }
+.opts input { accent-color: #1c1c1c; }
+.opts label:has(input:checked) { border-color: #1c1c1c; background: #1c1c1c; color: #fff; }
+.note { font-size: 13px; margin-top: 10px; }
+[hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -40,14 +56,66 @@ a.btn::after { content: "→"; }
 <main>
   <span class="mark">受け付けました</span>
   <h1>ご登録ありがとうございました</h1>
-  <p>2営業日以内に、ご登録のメールアドレスへ面談の日程調整のご連絡をお送りします。届かない時は、迷惑メールのフォルダもご確認ください。</p>
-  <ol>
-    <li><span>2営業日以内</span><b>面談のご案内（メール）</b></li>
-    <li><span>30分</span><b>オンライン面談</b></li>
-    <li><span>ご了承のあと</span><b>案件のご提案</b></li>
-  </ol>
-  <p>ご経験やご希望は面談で伺います。事前の準備は要りません。</p>
-  <p style="margin-top:28px"><a class="btn" href="../">トップに戻る</a></p>
+  <p id="lead">2営業日以内に、ご登録のメールアドレスへ面談の日程調整のご連絡をお送りします。届かない時は、迷惑メールのフォルダもご確認ください。</p>
+
+  <section class="blk" id="book" hidden>
+    <span class="st">STEP 1<i>1分</i></span>
+    <h2>面談の日程を選ぶ</h2>
+    <p>オンラインで30分です。ご都合のよい日時を選ぶと、その場で確定します。</p>
+    <a class="btn" id="booklink" target="_blank" rel="noopener">日程を選ぶ</a>
+    <p class="note">あとで選ぶ場合は、ご登録のメールアドレスにお送りするご案内からもお選びいただけます。</p>
+  </section>
+
+  <section class="blk" id="more">
+    <span class="st" id="morest">面談の前に<i>任意・1分</i></span>
+    <h2>ご経験を少しだけ教えてください</h2>
+    <p>お答えいただくと、面談で合う案件をすぐにご紹介できます。空欄のままでも構いません。</p>
+    <form id="extra" novalidate>
+      <div class="f"><label for="status">現在の状況</label><select id="status"><option value="">選択してください</option><option>フリーランスとして活動中</option><option>独立を予定・検討中</option><option>在職中（副業の案件を探している）</option></select></div>
+      <div class="f"><span class="lb">得意な領域（複数選択可）</span><div class="opts"><label><input type="checkbox" name="area" value="生成AI・AI活用">生成AI・AI活用</label><label><input type="checkbox" name="area" value="構想策定・ITコンサル">構想策定・ITコンサル</label><label><input type="checkbox" name="area" value="PM・PMO">PM・PMO</label><label><input type="checkbox" name="area" value="SAP・基幹システム">SAP・基幹システム</label><label><input type="checkbox" name="area" value="セキュリティ・ガバナンス">セキュリティ・ガバナンス</label><label><input type="checkbox" name="area" value="戦略・M&A">戦略・M&amp;A</label><label><input type="checkbox" name="area" value="その他">その他</label></div></div>
+      <div class="f"><label for="when">稼働を始められる時期と稼働率</label><input id="when" type="text" placeholder="例：1月から、週3〜4日"></div>
+      <div class="f"><label for="cv">経歴が分かるページのURL（LinkedInなど）</label><input id="cv" type="url" placeholder="https://"></div>
+      <button class="btn" type="submit" id="send2">この内容を送る</button>
+      <p class="note" id="st2" role="status">経歴書をお持ちの方は、のちほどお送りするメールへの返信でお送りください。</p>
+    </form>
+  </section>
+
+  <p style="margin-top:36px"><a href="../" style="color:#5f5f5c;font-size:14px">トップに戻る</a></p>
 </main>
+<script>
+{
+// 面談の予約ページ（TimeRex）。URLを入れると「STEP 1 面談の日程を選ぶ」が出る。空の間はメールでのご案内だけを表示する
+const BOOK_URL = "";
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
+const E = { agree: 1503122467, name: 693798002, email: 1365522247, tel: 1004742869, other: 1042496414, src: 1096063865 };
+const $ = (id) => document.getElementById(id);
+let me = {}; try { me = JSON.parse(sessionStorage.getItem("acb") || "{}"); } catch (e) {}
+if (BOOK_URL) {
+  $("book").hidden = false; $("booklink").href = BOOK_URL;
+  $("lead").textContent = "続けて、面談の日程をお選びください。";
+  $("morest").firstChild.textContent = "STEP 2";
+  $("booklink").addEventListener("click", () => gtag("event", "aiconsulbase_book_click"));
+}
+if (!me.email) $("more").hidden = true;  // 登録フォームを通らずに開いた時は、追加の質問を出さない（誰の回答か分からないため）
+$("extra").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const areas = [...document.querySelectorAll('input[name="area"]:checked')].map((x) => x.value).join("・");
+  const parts = [["状況", $("status").value], ["得意領域", areas], ["稼働", $("when").value.trim()], ["経歴URL", $("cv").value.trim()]].filter((x) => x[1]);
+  if (!parts.length) { $("st2").textContent = "入力のある項目がありません。空欄のままでも、面談で伺いますので問題ありません。"; return; }
+  const body = new URLSearchParams();
+  body.append(`entry.${E.agree}`, "上記に同意して登録する");
+  body.append(`entry.${E.name}`, me.name || ""); body.append(`entry.${E.email}`, me.email);
+  if (me.tel) body.append(`entry.${E.tel}`, me.tel);
+  body.append(`entry.${E.other}`, "【追加情報】" + parts.map(([k, v]) => `${k}：${v}`).join(" ／ "));
+  body.append(`entry.${E.src}`, "追加情報（完了ページ）");
+  const btn = $("send2"); btn.disabled = true; btn.textContent = "送信しています";
+  try {
+    await fetch(FORM, { method: "POST", mode: "no-cors", body });
+    gtag("event", "aiconsulbase_extra");
+    $("extra").innerHTML = '<p class="note" style="color:#1c1c1c;font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
+  } catch (err) { btn.disabled = false; btn.textContent = "この内容を送る"; $("st2").textContent = "送信できませんでした。面談で伺いますので、このままで問題ありません。"; }
+});
+}
+</script>
 </body>
 </html>
