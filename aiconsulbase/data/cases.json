@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-18T13:52:11+09:00",
- "count": 64,
+ "updated": "2026-12-19T06:30:12+09:00",
+ "count": 61,
  "cases": [
+  {
+   "id": "AB-1269",
+   "title": "AI・DX企業における経営戦略実行支援（PMO）",
+   "category": "AI戦略・構想",
+   "industry": "AI・DX企業",
+   "summary": "経営層直下の経営戦略の実行と事業推進を支援。経営企画、事業戦略の立案・推進経験を活かし、企業のDX推進を支援。",
+   "must": [
+    "経営企画、事業企画、事業戦略、コンサルティング等の経験5年以上",
+    "経営層や意思決定者との直接的なコミュニケーション経験"
+   ],
+   "nice": [
+    "戦略/総合コンサルティングファームでの業務経験",
+    "事業会社における経営企画、社長室、CEO室、COO室の経験",
+    "経営KPIの設計、モニタリング経験"
+   ],
+   "reward": "〜148万円",
+   "reward_value": 148,
+   "remote": "出社中心",
+   "area": "東京都内",
+   "utilization": "",
+   "start": "2027年1月1日",
+   "posted": "2026-12-18"
+  },
   {
    "id": "AB-1233",
    "title": "鉄道業界向けビジネス拡大支援",
@@ -1253,85 +1276,6 @@
    "utilization": "",
    "start": "12月〜長期",
    "posted": "2026-11-19"
-  },
-  {
-   "id": "AB-335",
-   "title": "証券取引システム開発支援(PM)",
-   "category": "PM・PMO",
-   "industry": "金融機関",
-   "summary": "証券取引システムの開発プロジェクトにおけるPMとして、要件定義や進捗管理、顧客折衝などを行う。出社が可能な候補者を希望。",
-   "must": [
-    "JAVA等のオープン系言語でのエンジニア経験3年以上",
-    "要件定義・テスト計画・運用設計のドキュメント化経験",
-    "PM/PL/PO/PMO等の経験",
-    "証券取引システムの知見",
-    "出社が可能なこと"
-   ],
-   "nice": [],
-   "reward": "〜155万円",
-   "reward_value": 155,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "即日~長期",
-   "posted": "2026-11-18"
-  },
-  {
-   "id": "AB-280",
-   "title": "RAG・AIエージェントの開発エンジニア",
-   "category": "生成AI開発・PoC",
-   "industry": "",
-   "summary": "LLMを活用したRAGパイプラインやAIエージェントを設計・実装する。",
-   "must": [
-    "Python（FastAPI等）での開発",
-    "RAGまたはAIエージェントの実装経験",
-    "Azure／GCPでの開発・運用"
-   ],
-   "nice": [],
-   "reward": "〜115万円",
-   "reward_value": 115,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "随時",
-   "posted": "2026-11-18"
-  },
-  {
-   "id": "AB-240",
-   "title": "Microsoft 365/Azure販売支援業務の運用・改善支援",
-   "category": "ITコンサル・構想策定",
-   "industry": "",
-   "summary": "Microsoft 365およびAzureの販売支援業務の運用および業務改善を支援するプロジェクトに参画。",
-   "must": [],
-   "nice": [],
-   "reward": "〜95万円",
-   "reward_value": 95,
-   "remote": "要相談",
-   "area": "東京都内",
-   "utilization": "1",
-   "start": "即日〜",
-   "posted": "2026-11-18"
-  },
-  {
-   "id": "AB-281",
-   "title": "生成AIベンダーのBizDev・AIコンサル・PM",
-   "category": "AI導入PM・PMO",
-   "industry": "",
-   "summary": "RAG製品を持つ生成AIベンダーで、大企業向けの生成AI導入をBizDev・コンサル・PMの立場で推進する。",
-   "must": [
-    "SIerのPM、またはコンサルファーム出身（IT・DXコンサル）",
-    "大企業でのAzure生成AI環境の構築支援",
-    "工数見積もり",
-    "要件定義での顧客折衝"
-   ],
-   "nice": [],
-   "reward": "〜90万円",
-   "reward_value": 90,
-   "remote": "フルリモート",
-   "area": "",
-   "utilization": "",
-   "start": "随時",
-   "posted": "2026-11-18"
   }
  ],
  "examples": [
