@@ -199,9 +199,14 @@ footer a:hover { color: #fff; }
 .arrows { display: flex; gap: 6px; }
 .arrows button { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; cursor: pointer; font: 500 15px "Montserrat", sans-serif; }
 .arrows button:hover { background: #fff; color: var(--ink); }
-.track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 14px 0 6px; scrollbar-width: none; }
+.track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 14px 0 6px; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 0, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, #000 0, #000 78%, transparent 100%); }
+.track.end { -webkit-mask-image: none; mask-image: none; }
+.dots { display: flex; gap: 8px; margin-top: 12px; }
+.dots i { width: 22px; height: 3px; background: rgba(255,255,255,.3); cursor: pointer; transition: background .2s; }
+.dots i.on { background: var(--orange); }
+.ccard .cat em { font-style: normal; margin-left: 8px; padding: 0 6px; border: 1px solid var(--line); font-size: 10.5px; }
 .track::-webkit-scrollbar { display: none; }
-.ccard { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 300px; scroll-snap-align: start; background: #fff; color: var(--ink); padding: 18px 20px 16px; display: flex; flex-direction: column; }
+.ccard { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 270px; scroll-snap-align: start; background: #fff; color: var(--ink); padding: 18px 20px 16px; display: flex; flex-direction: column; }
 .ccard .cat { font-size: 11.5px; color: var(--sub); letter-spacing: .05em; }
 .ccard h3 { font-family: var(--serif-ja); font-size: 15.5px; line-height: 1.6; font-weight: 600; letter-spacing: .03em; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.2em; }
 .ccard .pay { margin-top: 8px; font-size: 30px; line-height: 1.1; color: var(--orange); }
@@ -273,9 +278,10 @@ footer .op { text-decoration: underline; margin: 0; }
         <span class="kicker">FOR FREELANCE CONSULTANTS</span>
         <h1><span>AI・ITコンサルに特化して、</span><span>高単価案件をご紹介します。</span></h1>
         <p class="lead">生成AIの構想策定・導入、PM・PMO、SAP、セキュリティ。フリーランスのコンサルタントの方へ、月90万円以上の案件だけをご紹介しています。</p>
-        <div class="ex-top"><p>ご紹介している案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
+        <div class="ex-top"><p>ご紹介案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
         <div class="track" id="track"></div>
-        <p class="fine">報酬は月額・稼働100%換算の上限の目安です。<span id="upd"></span></p>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <p class="fine">報酬は月額・稼働100%換算の上限の目安です。募集を終了した案件を含みます。<span id="upd"></span></p>
       </div>
 
       <div class="card-form" id="register">
@@ -341,7 +347,7 @@ footer .op { text-decoration: underline; margin: 0; }
       <div class="feats">
         <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><circle class="a" cx="24" cy="24" r="2.2" fill="#ff6b00"/><path d="M24 3v6M24 39v6M3 24h6M39 24h6"/></svg><h3>AI・ITコンサルに特化</h3><p>生成AIの構想策定・導入支援、PM・PMO、SAPなど基幹システムの導入、セキュリティ。コンサルタント・PM向けの案件だけを扱っています。</p></div>
         <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36"/><path d="M11 40V28M21 40V21M31 40V14"/><path class="a" d="M9 18l10-8 8 5 13-10"/><path class="a" d="M34 5h6v6"/></svg><h3>高単価案件のみを掲載</h3><p>掲載しているのは報酬の上限の目安が月90万円以上の案件だけです。月90万円から、上限200万円までの案件をご紹介しています。</p></div>
-        <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="20" width="34" height="22" rx="1.5"/><path d="M15 20v-6a9 9 0 0 1 18 0v6"/><circle class="a" cx="24" cy="29.5" r="2.6"/><path class="a" d="M24 32v5"/></svg><h3>Big4との直契約・非公開案件</h3><p>Big4との直契約の案件や、サイトに載せていない非公開の案件も、独自のルートで獲得・担当しています。非公開の案件は面談でご案内します。</p></div>
+        <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="20" width="34" height="22" rx="1.5"/><path d="M15 20v-6a9 9 0 0 1 18 0v6"/><circle class="a" cx="24" cy="29.5" r="2.6"/><path class="a" d="M24 32v5"/></svg><h3>Big4との直接のお取引</h3><p>Big4のコンサルティングファームと直接お取引しています。サイトに載せていない非公開の案件も独自のルートで扱っており、面談でご案内します。</p></div>
       </div>
     </div>
   </section>
@@ -399,11 +405,12 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const isNew = (d) => d && (Date.now() - new Date(d + "T00:00:00+09:00")) / 864e5 <= 7;
 
 
-function summary(cs, updated) {
+function summary(cs, updated, examples) {
   const u = new Date(updated);
   $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日時点。`;
-  const top = [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0));
-  $("track").innerHTML = top.slice(0, 10).map((c) => `<button type="button" class="ccard" data-open="${esc(c.id)}"><span class="cat">${esc(c.category)}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
+  const top = examples?.length ? examples : [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0));
+  $("track").innerHTML = top.slice(0, 10).map((c) => `<button type="button" class="ccard" data-open="${esc(c.id)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}${c.ended ? "<em>募集終了</em>" : ""}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
+  $("dots").innerHTML = top.slice(0, 10).map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
   const cats = ORDER.filter((k) => cs.some((c) => c.category === k));
   $("tabs").innerHTML = ["", ...cats].map((k) => `<button type="button" data-cat="${esc(k)}" aria-pressed="${k === st.cat}">${k ? esc(k) : "すべて"}</button>`).join("");
 }
@@ -454,12 +461,22 @@ function render() {
 
 $("track").addEventListener("click", (e) => {
   const b = e.target.closest("[data-open]"); if (!b) return;
+  if (b.hasAttribute("data-ended")) { $("register").scrollIntoView(); $("name").focus({ preventScroll: true }); return; }
   st.remote = ""; st.pay = 0; st.q = ""; st.sort = "pay"; $("sort-f").value = "pay"; $("q").value = ""; $("remote-f").value = ""; $("pay-f").value = "0";
   st.open = b.dataset.open; st.shown = st.all.length; setCat("");
   document.querySelector(`.row[data-id="${CSS.escape(b.dataset.open)}"]`)?.scrollIntoView({ block: "start" });
 });
-document.querySelector(".arrows .prev").addEventListener("click", () => $("track").scrollBy({ left: -312, behavior: "smooth" }));
-document.querySelector(".arrows .nxt").addEventListener("click", () => $("track").scrollBy({ left: 312, behavior: "smooth" }));
+const track = $("track");
+const step = () => (track.firstElementChild?.offsetWidth || 300) + 12;
+track.addEventListener("scroll", () => {
+  const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+  const i = end ? track.children.length - 1 : Math.round(track.scrollLeft / step());
+  [...$("dots").children].forEach((d, k) => d.classList.toggle("on", k === i));
+  track.classList.toggle("end", end);
+}, { passive: true });
+$("dots").addEventListener("click", (e) => { const k = [...$("dots").children].indexOf(e.target); if (k >= 0) track.scrollTo({ left: k * step(), behavior: "smooth" }); });
+document.querySelector(".arrows .prev").addEventListener("click", () => $("track").scrollBy({ left: -step(), behavior: "smooth" }));
+document.querySelector(".arrows .nxt").addEventListener("click", () => $("track").scrollBy({ left: step(), behavior: "smooth" }));
 $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) setCat(b.dataset.cat); });
 $("q").addEventListener("input", (e) => { st.q = e.target.value; st.shown = PAGE; render(); });
 $("remote-f").addEventListener("change", (e) => { st.remote = e.target.value; st.shown = PAGE; render(); });
@@ -493,7 +510,7 @@ fetch("data/cases.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((d) => {
     st.all = (d.cases || []).sort((a, b) => (b.posted || "").localeCompare(a.posted || ""));
-    summary(st.all, d.updated); render();
+    summary(st.all, d.updated, d.examples); render();
   })
   .catch(() => { $("rows").innerHTML = '<div class="empty">案件を読み込めませんでした。時間をおいて、もう一度お試しください。</div>'; });
 
