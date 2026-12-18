@@ -111,44 +111,6 @@ details.terms div { color: var(--sub); white-space: pre-line; max-height: 220px;
 .safe { font-size: 12px; color: var(--sub); margin-top: 8px; }
 .hp { position: absolute; left: -9999px; }
 
-.tools { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, auto); gap: 10px; }
-.tools select, .tools input { height: 48px; border: 1px solid #cfcdc6; border-radius: 0; padding: 0 12px; font: 15px "Noto Sans JP", sans-serif; background: #fff; color: var(--ink); }
-.tabs { display: flex; gap: 26px; overflow-x: auto; margin: 26px 0 0; }
-.tabs button { all: unset; cursor: pointer; white-space: nowrap; padding: 6px 0 10px; font-size: 13.5px; color: var(--sub); border-bottom: 2px solid transparent; }
-.tabs button:hover { color: var(--ink); }
-.tabs button[aria-pressed="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
-.meta-line { font-size: 12.5px; color: var(--sub); padding: 10px 0; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.row { border-top: 1px solid var(--line); }
-.rows { border-bottom: 1px solid var(--line); }
-.row > button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) 13em 8em 1.6em; gap: 24px; align-items: center; padding: 22px 6px; transition: background .2s; }
-.row > button:hover { background: #fbfaf8; }
-.row .ttl { display: block; font-family: var(--serif-ja); font-weight: 600; font-size: 17px; line-height: 1.6; letter-spacing: .04em; }
-.row .ttl .cat { display: block; font: 500 12px "Noto Sans JP", sans-serif; color: var(--sub); letter-spacing: .05em; margin-bottom: 3px; }
-.row .ttl .nw { font: 600 10.5px "Montserrat", sans-serif; letter-spacing: .2em; color: var(--orange); margin-left: 12px; }
-.row .ttl small { display: none; }
-.row .pay { display: block; text-align: right; font-size: 30px; line-height: 1.1; white-space: nowrap; }
-.row .pay small { font: 500 12px "Noto Sans JP", sans-serif; color: var(--sub); margin-left: 4px; letter-spacing: .04em; }
-.row .pay i { font: 400 15px "Noto Sans JP", sans-serif; color: var(--sub); margin-right: 2px; }
-.row .way { display: block; font-size: 13px; line-height: 1.75; color: var(--sub); }
-.row .way span { display: block; }
-.chev { font: 400 20px "Montserrat", sans-serif; line-height: 1; text-align: center; color: var(--sub); }
-.chev::before { content: "+"; }
-.row.open .chev::before { content: "−"; }
-.detail { display: none; padding: 0 6px 30px; }
-.row.open .detail { display: block; }
-.detail p { max-width: 46em; font-size: 14.5px; }
-.detail dl { display: grid; grid-template-columns: 5em minmax(0, 1fr); margin: 18px 0 24px; font-size: 14px; max-width: 46em; border-top: 1px solid var(--line); }
-.detail dt, .detail dd { padding: 10px 0; border-bottom: 1px solid var(--line); }
-.detail dt { color: var(--sub); }
-.detail ul { list-style: none; }
-.detail li { padding-left: 1.4em; text-indent: -1.4em; line-height: 1.8; }
-.detail li::before { content: "— "; color: var(--sub); }
-.detail .act { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
-.detail .act span { font-size: 12.5px; color: var(--sub); }
-.empty { padding: 44px 6px; color: var(--sub); border-top: 1px solid var(--line); }
-.center { margin-top: 28px; }
-.note { font-size: 12.5px; color: var(--sub); margin-top: 18px; max-width: 62em; }
-
 .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
 .feat { padding: 32px 30px 6px 0; }
 .feat + .feat { padding-left: 30px; border-left: 1px solid var(--line); }
@@ -156,14 +118,16 @@ details.terms div { color: var(--sub); white-space: pre-line; max-height: 220px;
 .feat h3 { font-family: var(--serif-ja); font-size: 18px; font-weight: 600; line-height: 1.7; letter-spacing: .05em; }
 .feat p { font-size: 14px; color: var(--sub); margin-top: 10px; }
 
-.steps { list-style: none; }
-.steps li { display: grid; grid-template-columns: 110px 250px minmax(0, 1fr); gap: 30px; padding: 30px 0; border-top: 1px solid var(--line); align-items: baseline; }
-.steps li:first-child { border-top-color: var(--ink); }
-.steps li:last-child { border-bottom: 1px solid var(--line); }
-.steps .no { font-family: var(--serif-en); font-size: 44px; line-height: 1; }
-.steps b { font-family: var(--serif-ja); font-weight: 600; font-size: 19px; letter-spacing: .05em; }
-.steps .t { display: block; font-size: 12.5px; color: var(--sub); font-family: "Noto Sans JP", sans-serif; font-weight: 400; margin-top: 2px; }
-.steps p { font-size: 14.5px; color: var(--sub); }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px; margin-top: 14px; }
+.steps li { position: relative; border: 1px solid var(--ink); padding: 34px 22px 26px; text-align: center; background: #fff; }
+.steps li:not(:last-child)::after { content: ""; position: absolute; right: -24px; top: 50%; margin-top: -8px; border: 8px solid transparent; border-left: 11px solid var(--ink); }
+.steps .st { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: #fff; padding: 0 12px; font: 600 11.5px "Montserrat", sans-serif; letter-spacing: .2em; white-space: nowrap; }
+.steps .st b { font-size: 24px; margin-left: 6px; letter-spacing: 0; vertical-align: -3px; }
+.steps .pic { width: 96px; height: 76px; margin: 0 auto 10px; display: block; }
+.steps .pic .a { stroke: var(--orange); }
+.steps li > b { display: block; font-family: var(--serif-ja); font-weight: 600; font-size: 17px; letter-spacing: .05em; }
+.steps small { display: inline-block; font-size: 12px; color: var(--orange); font-weight: 700; margin-top: 2px; }
+.steps p { font-size: 13.5px; color: var(--sub); margin-top: 8px; line-height: 1.8; text-align: left; }
 
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
 .about p.msg { font-size: 15px; margin-bottom: 1.4em; }
@@ -217,9 +181,26 @@ footer a:hover { color: #fff; }
 .ccard li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ccard li b { font-weight: 400; color: var(--sub); margin-right: 8px; }
 .terms-note { font-size: 12px; color: var(--sub); margin-top: 10px; line-height: 1.7; }
-.steps li { grid-template-columns: 110px 60px 250px minmax(0, 1fr); align-items: center; }
-.steps .icn { margin: 0; width: 40px; height: 40px; }
 footer .op { text-decoration: underline; margin: 0; }
+
+.volume { text-align: center; padding: clamp(56px, 7vw, 92px) 0; }
+.volume .vol-s { font-family: var(--serif-ja); font-size: clamp(16px, 2vw, 20px); letter-spacing: .08em; }
+.volume h2 { font-family: var(--serif-ja); font-weight: 600; font-size: clamp(22px, 3.2vw, 34px); letter-spacing: .06em; line-height: 1.5; }
+.volume h2 b { font-size: 2.1em; color: var(--orange); margin: 0 6px; vertical-align: -4px; }
+.volume .vol-n { font-size: 12.5px; color: var(--sub); margin-top: 10px; }
+.corp { background: var(--paper); border-top: 1px solid var(--line); padding: 30px 0; }
+.corp .in { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.corp p { font-family: var(--serif-ja); font-weight: 600; font-size: 16px; letter-spacing: .05em; }
+.corp a { font-size: 14px; font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 4px; }
+.corp a span { font-family: "Montserrat", sans-serif; margin-left: 12px; }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.hero .in > div { animation: rise .9s ease both; }
+.hero .in > .card-form { animation-delay: .15s; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .reveal, .hero .in > div { animation: none; opacity: 1; transform: none; transition: none; } }
+.dots { flex-wrap: wrap; }
+.dots i { width: 16px; }
 
 .dock { display: none; }
 
@@ -229,8 +210,8 @@ footer .op { text-decoration: underline; margin: 0; }
   .feats { grid-template-columns: minmax(0, 1fr); }
   .feat, .feat + .feat { padding: 26px 0 22px; border-left: 0; border-bottom: 1px solid var(--line); }
   .about { grid-template-columns: minmax(0, 1fr); }
-  .steps li { grid-template-columns: 60px 44px minmax(0, 1fr); gap: 6px 16px; }
-  .steps p { grid-column: 3; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 30px; }
+  .steps li:nth-child(2)::after { display: none; }
   .ccard { flex-basis: 78vw; }
 }
 @media (max-width: 760px) {
@@ -240,14 +221,10 @@ footer .op { text-decoration: underline; margin: 0; }
   header .in { height: 60px; }
   .hero h1 { font-size: 24px; letter-spacing: .04em; }
   .card-form .head { padding: 22px 20px 0; } form { padding: 18px 20px 26px; }
-  .tools { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .tools input { grid-column: 1 / -1; }
-  .tabs { gap: 20px; }
-  .row > button { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "ttl ttl" "way pay"; gap: 10px 12px; padding: 20px 2px; align-items: end; }
-  .row .ttl { grid-area: ttl; font-size: 16px; } .row .pay { grid-area: pay; font-size: 26px; } .row .way { grid-area: way; } .chev { display: none; }
-  .detail { padding: 0 2px 26px; }
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .steps li::after { display: none !important; }
+  .corp .in { flex-direction: column; align-items: flex-start; }
   .two { grid-template-columns: minmax(0, 1fr); }
-  .steps .no { font-size: 34px; }
   .about dl { grid-template-columns: 6.5em minmax(0, 1fr); }
   .dock { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); border-top: 1px solid var(--line); }
   .dock .btn { width: 100%; }
@@ -262,10 +239,10 @@ footer .op { text-decoration: underline; margin: 0; }
   <div class="in">
     <a class="logo" href="#top"><b>AIコンサルBase</b></a>
     <nav>
-      <a href="#board">案件一覧</a>
       <a href="#feat">特徴</a>
       <a href="#flow">ご利用の流れ</a>
       <a href="#faq">よくある質問</a>
+      <a href="https://ron-solutions.jp/#contact">企業の方へ</a>
       <a class="btn" href="#register">無料で登録する</a>
     </nav>
   </div>
@@ -281,13 +258,13 @@ footer .op { text-decoration: underline; margin: 0; }
         <div class="ex-top"><p>ご紹介案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
         <div class="track" id="track"></div>
         <div class="dots" id="dots" aria-hidden="true"></div>
-        <p class="fine">報酬は月額・稼働100%換算の上限の目安です。募集を終了した案件を含みます。<span id="upd"></span></p>
+        <p class="fine">掲載しているのは一部です。ほかの案件は面談でご案内します。報酬は月額・稼働100%換算の上限の目安で、募集を終了した案件を含みます。<span id="upd"></span></p>
       </div>
 
       <div class="card-form" id="register">
         <div class="head">
           <p>無料で案件紹介を受ける</p>
-          <small>入力は1分。面談の日程はメールでご案内します。</small>
+          <small>入力は30秒。面談の日程はメールでご案内します。</small>
         </div>
         <form id="reg" novalidate>
           <div class="picked" id="picked"></div>
@@ -312,32 +289,11 @@ footer .op { text-decoration: underline; margin: 0; }
     </div>
   </section>
 
-  <section class="sec" id="board">
+  <section class="sec volume">
     <div class="in">
-      <div class="sh"><small>CASES</small><h2>募集中の高単価案件</h2><p>行を押すと、業務内容と必須スキルが開きます。</p></div>
-      <div class="tools">
-        <input id="q" type="search" placeholder="キーワード（例：RAG、PMO、金融）" aria-label="キーワード">
-        <select id="remote-f" aria-label="働き方">
-          <option value="">働き方：すべて</option>
-          <option value="フルリモート">フルリモート</option>
-          <option value="一部リモート">一部リモート</option>
-          <option value="出社中心">出社中心</option>
-        </select>
-        <select id="pay-f" aria-label="報酬の目安">
-          <option value="0">報酬：指定なし</option>
-          <option value="100">100万円以上</option>
-          <option value="120">120万円以上</option>
-        </select>
-        <select id="sort-f" aria-label="並び順">
-          <option value="pay">報酬の高い順</option>
-          <option value="new">新着順</option>
-        </select>
-      </div>
-      <div class="tabs" id="tabs" role="group" aria-label="領域"></div>
-      <div class="meta-line"><span>報酬は月額・稼働100%換算の上限の目安です</span></div>
-      <div class="rows" id="rows"></div>
-      <div class="center"><button class="btn ghost" id="more" hidden>さらに表示する</button></div>
-      <p class="note">掲載内容は取引先から受け取った情報を要約したものです。募集が終わっている場合があります。報酬はご経験・稼働率で変わり、契約前に書面でご提示します。</p>
+      <p class="vol-s">AI・IT領域で</p>
+      <h2>毎月<b class="num">300</b>件以上の新着案件を取り扱い</h2>
+      <p class="vol-n">コンサルタント・PM・エンジニア向けの案件の合計です（2026年11月の実績：455件）。</p>
     </div>
   </section>
 
@@ -356,10 +312,10 @@ footer .op { text-decoration: underline; margin: 0; }
     <div class="in">
       <div class="sh"><small>FLOW</small><h2>登録から参画まで</h2></div>
       <ol class="steps">
-        <li><span class="no">01</span><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="5" width="28" height="38" rx="1.5"/><path d="M16 15h16M16 23h16"/><path class="a" d="M16 32l4 4 9-9"/></svg><b>無料登録<span class="t">1分</span></b><p>氏名とメールアドレスを入力するだけです。気になる案件があれば一緒に送れます。</p></li>
-        <li><span class="no">02</span><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="1.5"/><path d="M5 13l19 14 19-14"/><circle class="a" cx="39" cy="11" r="4.5" fill="#fff"/></svg><b>面談日程のご案内<span class="t">2営業日以内</span></b><p>ご登録のメールアドレスに、面談の日程調整のご連絡をお送りします。</p></li>
-        <li><span class="no">03</span><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h26v18H18l-7 6v-6H6z"/><path class="a" d="M36 18h6v16h-4v5l-6-5H22v-3"/></svg><b>面談<span class="t">オンライン30分</span></b><p>ご経験と、稼働率・働き方・報酬のご希望を伺います。事前の準備は要りません。</p></li>
-        <li><span class="no">04</span><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 42h32"/><path d="M14 42V12l20 7-20 7"/><path class="a" d="M26 34l4 4 8-9"/></svg><b>案件のご提案・参画<span class="t">ご了承のあと</span></b><p>企業名と内容をお伝えし、了承を得てから応募します。</p></li>
+        <li><span class="st">STEP<b class="num">01</b></span><svg class="pic" viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="6" width="36" height="52" rx="2"/><path d="M30 18h20M30 27h20M30 36h12"/><circle class="a" cx="56" cy="50" r="10" fill="#fff"/><path class="a" d="M51 50l4 4 7-8"/></svg><b>無料登録</b><small>30秒</small><p>氏名とメールアドレスを入力するだけです。</p></li>
+        <li><span class="st">STEP<b class="num">02</b></span><svg class="pic" viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="14" width="60" height="40" rx="2"/><path d="M10 18l30 21 30-21"/><rect class="a" x="50" y="4" width="22" height="20" rx="2" fill="#fff"/><path class="a" d="M50 10h22M56 2v5M66 2v5M56 16h3M63 16h3"/></svg><b>面談日程のご案内</b><small>2営業日以内</small><p>ご登録のメールアドレスに、日程調整のご連絡をお送りします。</p></li>
+        <li><span class="st">STEP<b class="num">03</b></span><svg class="pic" viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="20" r="7"/><path d="M10 50c0-9 6-15 14-15s14 6 14 15"/><circle cx="57" cy="24" r="6"/><path d="M45 50c0-8 5-13 12-13s12 5 12 13"/><path class="a" d="M34 8h16v10h-6l-4 4v-4h-6z" fill="#fff"/></svg><b>面談</b><small>オンライン30分</small><p>ご経験と、稼働率・働き方・報酬のご希望を伺います。</p></li>
+        <li><span class="st">STEP<b class="num">04</b></span><svg class="pic" viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 26l12-6 14 6 8-4 10 4 12-6 12 6v20l-12 6"/><path d="M18 20v26M32 26l10 8 8-4"/><path d="M22 46l8 6 6-3 6 5 6-3 6 4"/><circle class="a" cx="62" cy="14" r="9" fill="#fff"/><path class="a" d="M58 14l3 3 6-6"/></svg><b>案件のご提案・参画</b><small>ご了承のあと</small><p>内容をお伝えし、了承を得てから応募します。</p></li>
       </ol>
     </div>
   </section>
@@ -381,15 +337,19 @@ footer .op { text-decoration: underline; margin: 0; }
 
   <section class="cta-band sec">
     <div class="in">
-      <div><h2>まずは無料登録から</h2><p>入力は氏名とメールアドレスだけ。面談の日程はメールでご案内します。</p></div>
+      <div><h2>まずは無料登録から</h2><p>入力は30秒。氏名とメールアドレスだけで登録できます。</p></div>
       <a class="btn" href="#register">無料で案件紹介を受ける</a>
     </div>
+  </section>
+
+  <section class="corp">
+    <div class="in"><p>フリーコンサルタントをお探しの企業様へ</p><a href="https://ron-solutions.jp/#contact">ご相談・お問い合わせはこちら<span>→</span></a></div>
   </section>
 </main>
 
 <footer>
   <div class="in">
-    <div><a href="#board">案件一覧</a><a href="#register">無料登録</a><a href="/privacy/">個人情報の取り扱い</a><a href="mailto:info@ron-solutions.jp">お問い合わせ</a></div>
+    <div><a href="#register">無料登録</a><a href="/privacy/">個人情報の取り扱い</a><a href="mailto:info@ron-solutions.jp">お問い合わせ</a></div>
     <div><a class="op" href="https://ron-solutions.jp/">AIコンサルBase運営会社</a></div>
   </div>
 </footer>
@@ -397,125 +357,51 @@ footer .op { text-decoration: underline; margin: 0; }
 
 <script>
 {
-const ORDER = ["AI戦略・構想", "業務改革・AI活用推進", "AI導入PM・PMO", "AIプロダクト・事業開発", "生成AI開発・PoC", "データ・AI基盤", "ITコンサル・構想策定", "PM・PMO", "SAP・基幹システム", "セキュリティ・ガバナンス"];
-const PAGE = 10;
-const st = { all: [], cat: "", remote: "", pay: 0, q: "", sort: "pay", shown: PAGE, open: null };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const isNew = (d) => d && (Date.now() - new Date(d + "T00:00:00+09:00")) / 864e5 <= 7;
+const track = $("track"), picked = [];
+const step = () => (track.firstElementChild?.offsetWidth || 270) + 12;
 
-
-function summary(cs, updated, examples) {
-  const u = new Date(updated);
+// 案件の例：高単価の順（募集終了を含む例＋募集中で月120万円以上のもの）。一覧は置かない（2026-12-18 本人「案件は例ぐらいでいい」）
+function cards(d) {
+  const u = new Date(d.updated);
   $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日時点。`;
-  const top = examples?.length ? examples : [...cs].sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0));
-  $("track").innerHTML = top.slice(0, 10).map((c) => `<button type="button" class="ccard" data-open="${esc(c.id)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}${c.ended ? "<em>募集終了</em>" : ""}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
-  $("dots").innerHTML = top.slice(0, 10).map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
-  const cats = ORDER.filter((k) => cs.some((c) => c.category === k));
-  $("tabs").innerHTML = ["", ...cats].map((k) => `<button type="button" data-cat="${esc(k)}" aria-pressed="${k === st.cat}">${k ? esc(k) : "すべて"}</button>`).join("");
+  const seen = new Set();
+  const top = [...(d.examples || []), ...(d.cases || []).filter((c) => (c.reward_value || 0) >= 120)]
+    .filter((c) => !seen.has(c.id) && seen.add(c.id)).sort((x, y) => (y.reward_value || 0) - (x.reward_value || 0)).slice(0, 20);
+  track.innerHTML = top.map((c) => `<button type="button" class="ccard" data-id="${esc(c.id)}" data-title="${esc(c.title)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}${c.ended ? "<em>募集終了</em>" : ""}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
+  $("dots").innerHTML = top.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
 }
-
-function setCat(k) {
-  st.cat = k; st.shown = PAGE;
-  $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === k));
-  render();
-}
-
-function list() {
-  const q = st.q.trim().toLowerCase();
-  const out = st.all.filter((c) =>
-    (!st.cat || c.category === st.cat) && (!st.remote || c.remote === st.remote) &&
-    (!st.pay || (c.reward_value || 0) >= st.pay) &&
-    (!q || [c.title, c.summary, c.industry, c.category, ...(c.must || []), ...(c.nice || [])].join(" ").toLowerCase().includes(q)));
-  if (st.sort === "pay") out.sort((a, b) => (b.reward_value || 0) - (a.reward_value || 0));
-  return out;
-}
-
-const tags = (a) => a?.length ? `<ul>${a.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : "";
-
-function row(c) {
-  const where = [c.remote, c.area].filter(Boolean).join("・") || "要相談";
-  const open = st.open === c.id;
-  const dl = [["業界", esc(c.industry)], ["稼働", esc(c.utilization)], ["開始", esc(c.start)], ["必須", tags(c.must)], ["歓迎", tags(c.nice)]]
-    .filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
-  return `<div class="row${open ? " open" : ""}" data-id="${esc(c.id)}">
-    <button type="button" aria-expanded="${open}">
-      <span class="ttl"><span class="cat">${esc(c.category)}${c.industry ? "　" + esc(c.industry) : ""}${isNew(c.posted) ? '<span class="nw">NEW</span>' : ""}</span>${esc(c.title)}</span>
-      <span class="way">${esc(where)}${c.start ? `<span>開始 ${esc(c.start)}</span>` : ""}</span>
-      <span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span>
-      <span class="chev" aria-hidden="true"></span>
-    </button>
-    <div class="detail">
-      <p>${esc(c.summary)}</p>
-      ${dl ? `<dl>${dl}</dl>` : ""}
-      <div class="act"><button type="button" class="btn" data-pick="${esc(c.id)}" data-title="${esc(c.title)}">この案件について相談する</button><span>案件番号 ${esc(c.id)}</span></div>
-    </div>
-  </div>`;
-}
-
-function render() {
-  const cs = list();
-  $("rows").innerHTML = cs.length ? cs.slice(0, st.shown).map(row).join("") : '<div class="empty">条件に合う案件がありません。条件を変えるか、ご登録いただければ新しい案件が届いた時にご案内します。</div>';
-  $("more").hidden = cs.length <= st.shown;
-}
-
-$("track").addEventListener("click", (e) => {
-  const b = e.target.closest("[data-open]"); if (!b) return;
-  if (b.hasAttribute("data-ended")) { $("register").scrollIntoView(); $("name").focus({ preventScroll: true }); return; }
-  st.remote = ""; st.pay = 0; st.q = ""; st.sort = "pay"; $("sort-f").value = "pay"; $("q").value = ""; $("remote-f").value = ""; $("pay-f").value = "0";
-  st.open = b.dataset.open; st.shown = st.all.length; setCat("");
-  document.querySelector(`.row[data-id="${CSS.escape(b.dataset.open)}"]`)?.scrollIntoView({ block: "start" });
-});
-const track = $("track");
-const step = () => (track.firstElementChild?.offsetWidth || 300) + 12;
 track.addEventListener("scroll", () => {
   const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
   const i = end ? track.children.length - 1 : Math.round(track.scrollLeft / step());
-  [...$("dots").children].forEach((d, k) => d.classList.toggle("on", k === i));
+  [...$("dots").children].forEach((x, k) => x.classList.toggle("on", k === i));
   track.classList.toggle("end", end);
 }, { passive: true });
 $("dots").addEventListener("click", (e) => { const k = [...$("dots").children].indexOf(e.target); if (k >= 0) track.scrollTo({ left: k * step(), behavior: "smooth" }); });
-document.querySelector(".arrows .prev").addEventListener("click", () => $("track").scrollBy({ left: -step(), behavior: "smooth" }));
-document.querySelector(".arrows .nxt").addEventListener("click", () => $("track").scrollBy({ left: step(), behavior: "smooth" }));
-$("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) setCat(b.dataset.cat); });
-$("q").addEventListener("input", (e) => { st.q = e.target.value; st.shown = PAGE; render(); });
-$("remote-f").addEventListener("change", (e) => { st.remote = e.target.value; st.shown = PAGE; render(); });
-$("pay-f").addEventListener("change", (e) => { st.pay = +e.target.value; st.shown = PAGE; render(); });
-$("sort-f").addEventListener("change", (e) => { st.sort = e.target.value; render(); });
-$("more").addEventListener("click", () => { st.shown += PAGE; render(); });
+document.querySelector(".arrows .prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+document.querySelector(".arrows .nxt").addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
 
-const picked = [];
 function showPicked() {
   const box = $("picked");
   box.classList.toggle("on", picked.length > 0);
-  box.innerHTML = picked.length ? `相談する案件：${picked.map((p) => esc(p.id + " " + p.title)).join("、")}<button type="button" id="unpick">取り消す</button>` : "";
+  box.innerHTML = picked.length ? `相談する案件：${picked.map((p) => esc(p.title)).join("、")}<button type="button" id="unpick">取り消す</button>` : "";
 }
 $("picked").addEventListener("click", (e) => { if (e.target.id === "unpick") { picked.length = 0; showPicked(); } });
-$("rows").addEventListener("click", (e) => {
-  const p = e.target.closest("[data-pick]");
-  if (p) {
-    if (!picked.some((x) => x.id === p.dataset.pick)) picked.push({ id: p.dataset.pick, title: p.dataset.title });
-    showPicked(); $("register").scrollIntoView(); $("name").focus({ preventScroll: true });
-    gtag("event", "case_pick", { case_id: p.dataset.pick });
-    return;
-  }
-  const r = e.target.closest(".row > button");
-  if (!r) return;
-  const id = r.parentElement.dataset.id;
-  st.open = st.open === id ? null : id;
-  render();
+track.addEventListener("click", (e) => {
+  const b = e.target.closest(".ccard"); if (!b) return;
+  if (!b.hasAttribute("data-ended") && !picked.some((x) => x.id === b.dataset.id)) { picked.push({ id: b.dataset.id, title: b.dataset.title }); gtag("event", "case_pick", { case_id: b.dataset.id }); }
+  showPicked(); $("register").scrollIntoView({ block: "center" }); $("name").focus({ preventScroll: true });
 });
 
-fetch("data/cases.json", { cache: "no-cache" })
-  .then((r) => r.json())
-  .then((d) => {
-    st.all = (d.cases || []).sort((a, b) => (b.posted || "").localeCompare(a.posted || ""));
-    summary(st.all, d.updated, d.examples); render();
-  })
-  .catch(() => { $("rows").innerHTML = '<div class="empty">案件を読み込めませんでした。時間をおいて、もう一度お試しください。</div>'; });
+fetch("data/cases.json", { cache: "no-cache" }).then((r) => r.json()).then(cards).catch(() => { document.querySelector(".ex-top").hidden = true; });
 
 const dockObs = new IntersectionObserver((es) => $("dock").classList.toggle("hide", es.some((x) => x.isIntersecting)));
 dockObs.observe($("register"));
+
+// 画面に入った時に下からふわっと出す
+const rv = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("visible"); rv.unobserve(x.target); } }), { threshold: .15 });
+document.querySelectorAll(".sh, .feat, .steps li, .faq details, .volume .in, .cta-band .in > *, .corp .in").forEach((el, i) => { el.classList.add("reveal"); el.style.transitionDelay = (el.matches(".feat, .steps li") ? ([...el.parentElement.children].indexOf(el) * .12) : 0) + "s"; rv.observe(el); });
 
 // ---------- 登録（2ステップ）：Googleフォーム（回答シートに記録）＋ FormSubmit（担当へメール通知） ----------
 const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
