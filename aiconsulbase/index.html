@@ -111,17 +111,31 @@ details.terms div { color: var(--sub); white-space: pre-line; max-height: 220px;
 .safe { font-size: 12px; color: var(--sub); margin-top: 8px; }
 .hp { position: absolute; left: -9999px; }
 
-.feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
-.feat { padding: 32px 30px 6px 0; }
-.feat + .feat { padding-left: 30px; border-left: 1px solid var(--line); }
-.feat .n { font-family: var(--serif-en); font-size: 38px; line-height: 1; color: var(--orange); margin-bottom: 18px; }
-.feat h3 { font-family: var(--serif-ja); font-size: 18px; font-weight: 600; line-height: 1.7; letter-spacing: .05em; }
+.feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; margin-top: 14px; }
+.feat { position: relative; border: 1px solid var(--ink); background: #fff; padding: 36px 26px 28px; }
+.feat .st { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: #fff; padding: 0 12px; font: 600 11.5px "Montserrat", sans-serif; letter-spacing: .2em; white-space: nowrap; }
+.feat .st b { font-size: 24px; margin-left: 6px; letter-spacing: 0; vertical-align: -3px; }
+.feat .fig { height: 138px; display: grid; place-items: center; border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 22px; }
+.feat h3 { font-family: var(--serif-ja); font-size: 19px; font-weight: 600; line-height: 1.6; letter-spacing: .05em; text-align: center; }
 .feat p { font-size: 14px; color: var(--sub); margin-top: 10px; }
+.dom { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-top: 1px solid var(--ink); font-size: 12.5px; font-weight: 500; line-height: 1.5; }
+.dom span { padding: 9px 4px; text-align: center; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.dom span:nth-child(odd):not(.w) { border-right: 1px solid var(--line); }
+.dom .w { grid-column: 1 / -1; border-bottom-color: var(--ink); }
+.dom .on::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); margin-right: 7px; vertical-align: 2px; }
+.rng { width: 100%; text-align: center; }
+.rng p { color: var(--ink); margin: 0; line-height: 1; font-size: 13px; }
+.rng p b { font-size: 46px; font-weight: 400; color: var(--orange); }
+.rng p i { font-style: normal; margin: 0 6px; font-size: 18px; color: var(--ink); }
+.rng p small { font-size: 12.5px; margin-left: 6px; color: var(--ink); font-weight: 500; }
+.rng svg { width: 100%; max-width: 250px; height: auto; margin-top: 12px; display: block; margin-left: auto; margin-right: auto; }
+.rel { width: 100%; max-width: 290px; height: auto; }
+.fig text { font-family: "Noto Sans JP", sans-serif; stroke: none; fill: var(--ink); letter-spacing: .02em; }
 
 .steps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px; margin-top: 14px; }
 .steps li { position: relative; border: 1px solid var(--ink); padding: 34px 22px 26px; text-align: center; background: #fff; }
 .steps li:not(:last-child)::after { content: ""; position: absolute; right: -24px; top: 50%; margin-top: -8px; border: 8px solid transparent; border-left: 11px solid var(--ink); }
-.steps .st { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: #fff; padding: 0 12px; font: 600 11.5px "Montserrat", sans-serif; letter-spacing: .2em; white-space: nowrap; }
+.steps .st { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: linear-gradient(var(--paper) 50%, #fff 50%); padding: 0 12px; font: 600 11.5px "Montserrat", sans-serif; letter-spacing: .2em; white-space: nowrap; }
 .steps .st b { font-size: 24px; margin-left: 6px; letter-spacing: 0; vertical-align: -3px; }
 .steps .pic { width: 96px; height: 76px; margin: 0 auto 10px; display: block; }
 .steps .pic .a { stroke: var(--orange); }
@@ -168,7 +182,6 @@ footer a:hover { color: #fff; }
 .dots { display: flex; gap: 8px; margin-top: 12px; }
 .dots i { width: 22px; height: 3px; background: rgba(255,255,255,.3); cursor: pointer; transition: background .2s; }
 .dots i.on { background: var(--orange); }
-.ccard .cat em { font-style: normal; margin-left: 8px; padding: 0 6px; border: 1px solid var(--line); font-size: 10.5px; }
 .track::-webkit-scrollbar { display: none; }
 .ccard { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 270px; scroll-snap-align: start; background: #fff; color: var(--ink); padding: 18px 20px 16px; display: flex; flex-direction: column; }
 .ccard .cat { font-size: 11.5px; color: var(--sub); letter-spacing: .05em; }
@@ -183,11 +196,6 @@ footer a:hover { color: #fff; }
 .terms-note { font-size: 12px; color: var(--sub); margin-top: 10px; line-height: 1.7; }
 footer .op { text-decoration: underline; margin: 0; }
 
-.volume { text-align: center; padding: clamp(56px, 7vw, 92px) 0; }
-.volume .vol-s { font-family: var(--serif-ja); font-size: clamp(16px, 2vw, 20px); letter-spacing: .08em; }
-.volume h2 { font-family: var(--serif-ja); font-weight: 600; font-size: clamp(22px, 3.2vw, 34px); letter-spacing: .06em; line-height: 1.5; }
-.volume h2 b { font-size: 2.1em; color: var(--orange); margin: 0 6px; vertical-align: -4px; }
-.volume .vol-n { font-size: 12.5px; color: var(--sub); margin-top: 10px; }
 .corp { background: var(--paper); border-top: 1px solid var(--line); padding: 30px 0; }
 .corp .in { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
 .corp p { font-family: var(--serif-ja); font-weight: 600; font-size: 16px; letter-spacing: .05em; }
@@ -207,8 +215,7 @@ footer .op { text-decoration: underline; margin: 0; }
 @media (max-width: 1040px) {
   .hero .in { grid-template-columns: minmax(0, 1fr); }
   .card-form { max-width: 560px; }
-  .feats { grid-template-columns: minmax(0, 1fr); }
-  .feat, .feat + .feat { padding: 26px 0 22px; border-left: 0; border-bottom: 1px solid var(--line); }
+  .feats { grid-template-columns: minmax(0, 1fr); gap: 38px; max-width: 520px; margin-left: auto; margin-right: auto; }
   .about { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 30px; }
   .steps li:nth-child(2)::after { display: none; }
@@ -254,11 +261,11 @@ footer .op { text-decoration: underline; margin: 0; }
       <div>
         <span class="kicker">FOR FREELANCE CONSULTANTS</span>
         <h1><span>AI・ITコンサルに特化して、</span><span>高単価案件をご紹介します。</span></h1>
-        <p class="lead">生成AIの構想策定・導入、PM・PMO、SAP、セキュリティ。フリーランスのコンサルタントの方へ、月90万円以上の案件だけをご紹介しています。</p>
-        <div class="ex-top"><p>ご紹介案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
+        <p class="lead">生成AIの構想策定・導入、PM・PMO、SAP、セキュリティ。フリーランスのコンサルタントの方へ、月90万円から245万円までの案件をご紹介しています。Big4やブティックファームとも直接お取引しています。</p>
+        <div class="ex-top"><p>ご紹介している案件の例</p><div class="arrows"><button type="button" class="prev" aria-label="前の案件">←</button><button type="button" class="nxt" aria-label="次の案件">→</button></div></div>
         <div class="track" id="track"></div>
         <div class="dots" id="dots" aria-hidden="true"></div>
-        <p class="fine">掲載しているのは一部です。ほかの案件は面談でご案内します。報酬は月額・稼働100%換算の上限の目安で、募集を終了した案件を含みます。<span id="upd"></span></p>
+        <p class="fine">掲載しているのは一部で、これまでにご紹介した案件を含みます。報酬は月額・稼働100%換算の上限の目安です。<span id="upd"></span></p>
       </div>
 
       <div class="card-form" id="register">
@@ -289,26 +296,25 @@ footer .op { text-decoration: underline; margin: 0; }
     </div>
   </section>
 
-  <section class="sec volume">
-    <div class="in">
-      <p class="vol-s">AI・IT領域で</p>
-      <h2>毎月<b class="num">300</b>件以上の新着案件を取り扱い</h2>
-      <p class="vol-n">コンサルタント・PM・エンジニア向けの案件の合計です（2026年11月の実績：455件）。</p>
-    </div>
-  </section>
-
-  <section class="sec alt" id="feat">
+  <section class="sec" id="feat">
     <div class="in">
       <div class="sh"><small>FEATURES</small><h2>AIコンサルBaseの特徴</h2></div>
       <div class="feats">
-        <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><circle class="a" cx="24" cy="24" r="2.2" fill="#ff6b00"/><path d="M24 3v6M24 39v6M3 24h6M39 24h6"/></svg><h3>AI・ITコンサルに特化</h3><p>生成AIの構想策定・導入支援、PM・PMO、SAPなど基幹システムの導入、セキュリティ。コンサルタント・PM向けの案件だけを扱っています。</p></div>
-        <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36"/><path d="M11 40V28M21 40V21M31 40V14"/><path class="a" d="M9 18l10-8 8 5 13-10"/><path class="a" d="M34 5h6v6"/></svg><h3>高単価案件のみを掲載</h3><p>掲載しているのは報酬の上限の目安が月90万円以上の案件だけです。月90万円から、上限200万円までの案件をご紹介しています。</p></div>
-        <div class="feat"><svg class="icn" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="20" width="34" height="22" rx="1.5"/><path d="M15 20v-6a9 9 0 0 1 18 0v6"/><circle class="a" cx="24" cy="29.5" r="2.6"/><path class="a" d="M24 32v5"/></svg><h3>Big4との直接のお取引</h3><p>Big4のコンサルティングファームと直接お取引しています。サイトに載せていない非公開の案件も独自のルートで扱っており、面談でご案内します。</p></div>
+        <div class="feat"><span class="st">POINT<b class="num">01</b></span>
+          <div class="fig"><div class="dom"><span class="on">生成AI・AI活用</span><span>構想策定・ITコンサル</span><span>PM・PMO</span><span>SAP・基幹システム</span><span class="w">セキュリティ・ガバナンス</span></div></div>
+          <h3>AI・ITコンサルに特化</h3><p>生成AIの構想策定・導入支援、PM・PMO、SAPなど基幹システムの導入、セキュリティ。コンサルタント・PM向けの案件だけを扱っています。</p></div>
+        <div class="feat"><span class="st">POINT<b class="num">02</b></span>
+          <div class="fig"><div class="rng"><p><b class="num">90</b><i>〜</i><b class="num">245</b><small>万円／月</small></p>
+            <svg viewBox="0 0 240 30" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M10 8h220" stroke="#ff6b00" stroke-width="2.5"/><circle cx="10" cy="8" r="4" fill="#ff6b00" stroke="none"/><circle cx="230" cy="8" r="4" fill="#ff6b00" stroke="none"/><path d="M52.6 5v6M95.2 5v6M137.7 5v6M180.3 5v6"/><g font-size="9.5" text-anchor="middle"><text x="10" y="26">90</text><text x="52.6" y="26">120</text><text x="95.2" y="26">150</text><text x="137.7" y="26">180</text><text x="180.3" y="26">210</text><text x="230" y="26">245</text></g></svg></div></div>
+          <h3>高単価案件のみを掲載</h3><p>掲載しているのは月90万円以上の案件だけです。上限は月245万円まであります。</p></div>
+        <div class="feat"><span class="st">POINT<b class="num">03</b></span>
+          <div class="fig"><svg class="rel" viewBox="0 0 290 112" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 66V22h22v44M48 34h14v32M20 66h48"/><path d="M32 30h4M40 30h4M32 39h4M40 39h4M32 48h4M40 48h4M32 57h4M40 57h4M53 42h4M53 51h4"/><circle cx="145" cy="44" r="20"/><circle cx="145" cy="44" r="5" fill="#ff6b00" stroke="none"/><circle cx="246" cy="32" r="8"/><path d="M229 66c0-11 7-17 17-17s17 6 17 17"/><g stroke="#ff6b00"><path d="M80 44h36M86 39l-6 5 6 5M110 39l6 5-6 5"/><path d="M174 44h36M204 39l6 5-6 5"/></g><g font-size="10.5" text-anchor="middle"><text x="98" y="31" fill="#ff6b00" style="fill:#ff6b00">直接お取引</text><text x="192" y="31" style="fill:#ff6b00">ご紹介</text></g><g font-size="11" text-anchor="middle" font-weight="500"><text x="44" y="86">Big4・ブティック</text><text x="44" y="101">ファーム</text><text x="145" y="86">AIコンサルBase</text><text x="246" y="86">あなた</text></g></svg></div>
+          <h3>Big4や非公開案件多数</h3><p>Big4やブティックファームと直接お取引しており、サイトに載せていない非公開案件も独自のルートで取り扱っております。</p></div>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="flow">
+  <section class="sec alt" id="flow">
     <div class="in">
       <div class="sh"><small>FLOW</small><h2>登録から参画まで</h2></div>
       <ol class="steps">
@@ -327,8 +333,8 @@ footer .op { text-decoration: underline; margin: 0; }
         <details><summary>AIの開発経験がなくても登録できますか？</summary><p>できます。構想策定・業務設計・PM・PMOなど、開発をしない案件も多くあります。</p></details>
         <details><summary>在職中（独立を検討中・副業）でも登録できますか？</summary><p>登録できます。稼働の条件は案件ごとに違うため、面談でご希望を伺ったうえで、合う案件をお探しします。</p></details>
         <details><summary>どのような案件が多いですか？</summary><p>生成AIの構想策定・導入支援、システム導入のPM・PMO、SAPなど基幹システムの導入、セキュリティなど、コンサルタント・PM向けの案件が中心です。</p></details>
-        <details><summary>サイトに載っていない案件はありますか？</summary><p>あります。非公開の案件は、面談でご経験を伺ったうえでご案内します。</p></details>
-        <details><summary>週2〜3日やリモートの案件はありますか？</summary><p>稼働率や出社の条件は案件ごとに違います。一覧で働き方を確認できるほか、面談でご希望を伺って合う案件をお探しします。</p></details>
+        <details><summary>サイトに載っていない案件はありますか？</summary><p>あります。Big4やブティックファームと直接お取引しており、サイトに載せていない非公開案件も独自のルートで取り扱っております。</p></details>
+        <details><summary>週2〜3日やリモートの案件はありますか？</summary><p>稼働率や出社の条件は案件ごとに違います。面談でご希望を伺って、合う案件をお探しします。</p></details>
         <details><summary>法人として契約できますか？</summary><p>できます。個人事業主の方も、法人の方もご登録いただけます。</p></details>
         <details><summary>必ず案件を紹介してもらえますか？</summary><p>ご経験やご希望の条件によっては、すぐにご紹介できない場合があります。その場合も、合う案件が出た時点でご連絡します。</p></details>
       </div>
@@ -362,14 +368,14 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const track = $("track"), picked = [];
 const step = () => (track.firstElementChild?.offsetWidth || 270) + 12;
 
-// 案件の例：高単価の順（募集終了を含む例＋募集中で月120万円以上のもの）。一覧は置かない（2026-12-18 本人「案件は例ぐらいでいい」）
+// 案件の例：高単価の順（過去にご紹介した案件を含む例＋募集中で月120万円以上のもの）。一覧は置かない（2026-12-18 本人「案件は例ぐらいでいい」）
 function cards(d) {
   const u = new Date(d.updated);
   $("upd").textContent = isNaN(u) ? "" : `${u.getMonth() + 1}月${u.getDate()}日時点。`;
   const seen = new Set();
   const top = [...(d.examples || []), ...(d.cases || []).filter((c) => (c.reward_value || 0) >= 120)]
     .filter((c) => !seen.has(c.id) && seen.add(c.id)).sort((x, y) => (y.reward_value || 0) - (x.reward_value || 0)).slice(0, 20);
-  track.innerHTML = top.map((c) => `<button type="button" class="ccard" data-id="${esc(c.id)}" data-title="${esc(c.title)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}${c.ended ? "<em>募集終了</em>" : ""}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
+  track.innerHTML = top.map((c) => `<button type="button" class="ccard" data-id="${esc(c.id)}" data-title="${esc(c.title)}"${c.ended ? " data-ended" : ""}><span class="cat">${esc(c.category)}</span><h3>${esc(c.title)}</h3><span class="pay num"><i>〜</i>${c.reward_value}<small>万円／月</small></span><span class="sum">${esc(c.summary)}</span><ul>${[["働き方", [c.remote, c.area].filter(Boolean).join("・")], ["開始", c.ended ? "" : c.start], ["必須", (c.must || [])[0]]].filter((x) => x[1]).map(([k, v]) => `<li><b>${k}</b>${esc(v)}</li>`).join("")}</ul></button>`).join("");
   $("dots").innerHTML = top.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("");
 }
 track.addEventListener("scroll", () => {
@@ -401,7 +407,7 @@ dockObs.observe($("register"));
 
 // 画面に入った時に下からふわっと出す
 const rv = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("visible"); rv.unobserve(x.target); } }), { threshold: .15 });
-document.querySelectorAll(".sh, .feat, .steps li, .faq details, .volume .in, .cta-band .in > *, .corp .in").forEach((el, i) => { el.classList.add("reveal"); el.style.transitionDelay = (el.matches(".feat, .steps li") ? ([...el.parentElement.children].indexOf(el) * .12) : 0) + "s"; rv.observe(el); });
+document.querySelectorAll(".sh, .feat, .steps li, .faq details, .cta-band .in > *, .corp .in").forEach((el, i) => { el.classList.add("reveal"); el.style.transitionDelay = (el.matches(".feat, .steps li") ? ([...el.parentElement.children].indexOf(el) * .12) : 0) + "s"; rv.observe(el); });
 
 // ---------- 登録（2ステップ）：Googleフォーム（回答シートに記録）＋ FormSubmit（担当へメール通知） ----------
 const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
