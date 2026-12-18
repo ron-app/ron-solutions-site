@@ -72,16 +72,23 @@ nav .btn:hover { opacity: 1; }
 .hero .see a { display: inline-flex; gap: 14px; font-size: 14.5px; font-weight: 700; letter-spacing: .06em; color: #fff; text-decoration: none; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.7); }
 .hero .see a::after { content: "↓"; font-family: "Montserrat", sans-serif; }
 
-.card-form { background: #fff; color: var(--ink); display: flex; flex-direction: column; justify-content: center; padding: 14px 0; }
-.card-form .head { padding: 26px 30px 0; }
+.card-form { background: #fff; color: var(--ink); display: flex; flex-direction: column; }
+.after { margin-top: auto; padding: 0 30px 24px; }
+.after p { font: 600 11px "Montserrat", "Noto Sans JP", sans-serif; letter-spacing: .2em; padding-top: 16px; border-top: 1px solid var(--ink); }
+.after ol { list-style: none; margin-top: 10px; }
+.after li { display: flex; align-items: baseline; gap: 14px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; font-weight: 500; }
+.after li:last-child { border-bottom: 0; padding-bottom: 0; }
+.after li b { font-family: var(--serif-en); font-weight: 400; font-size: 17px; color: var(--orange); }
+.after li span { margin-left: auto; font-size: 12px; color: var(--sub); font-weight: 400; }
+.card-form .head { padding: 24px 30px 0; }
 .card-form .head p { font-family: var(--serif-ja); font-weight: 600; font-size: 20px; letter-spacing: .06em; }
 .card-form .head small { display: block; font-size: 12.5px; color: var(--sub); margin-top: 2px; }
 .prog { display: flex; gap: 4px; margin-top: 14px; }
 .prog i { flex: 1; height: 2px; background: var(--line); }
 .prog i.on { background: var(--ink); }
-form { padding: 20px 30px 30px; }
+form { padding: 18px 30px 12px; }
 .step[hidden] { display: none; }
-.f { margin-bottom: 20px; }
+.f { margin-bottom: 13px; }
 .f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 4px; }
 .f .r { color: var(--orange); font-size: 11.5px; font-weight: 700; margin-left: 8px; }
 .f .o { color: var(--sub); font-size: 11.5px; margin-left: 8px; }
@@ -230,7 +237,7 @@ footer .op { text-decoration: underline; margin: 0; }
   .logo small { display: none; }
   header .in { height: 60px; }
   .hero h1 { font-size: 24px; letter-spacing: .04em; }
-  .card-form .head { padding: 22px 20px 0; } form { padding: 18px 20px 26px; }
+  .card-form .head { padding: 22px 20px 0; } form { padding: 18px 20px 20px; } .after { padding: 0 20px 24px; }
   .steps { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .steps li::after { display: none !important; }
   .corp .in { flex-direction: column; align-items: flex-start; }
@@ -298,6 +305,7 @@ footer .op { text-decoration: underline; margin: 0; }
 8. 開示・訂正・削除のご請求、お問い合わせ：株式会社Ron Solutions 代表取締役 作本晟暢（a.sakumoto@ron-solutions.jp）
 当社の個人情報の取り扱い全般：<a href="/privacy/" target="_blank" rel="noopener">https://ron-solutions.jp/privacy/</a></div></details>
         </form>
+        <div class="after"><p>ご登録後の流れ</p><ol><li><b>01</b>面談日程のご案内<span>2営業日以内にメールで</span></li><li><b>02</b>面談<span>オンライン30分</span></li><li><b>03</b>案件のご提案<span>ご了承のあとに応募</span></li></ol></div>
       </div>
     </div>
   </section>
