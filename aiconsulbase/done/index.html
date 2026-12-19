@@ -91,6 +91,21 @@ const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP
 const E = { agree: 1503122467, name: 693798002, email: 1365522247, tel: 1004742869, other: 1042496414, src: 1096063865 };
 const $ = (id) => document.getElementById(id);
 let me = {}; try { me = JSON.parse(sessionStorage.getItem("acb") || "{}"); } catch (e) {}
+// 行動の記録（登録ページと同じ記録先・同じセッション番号。2026-12-20）
+const LOGF = "https://docs.google.com/forms/d/e/1FAIpQLSffq-CBNRdFKXQqPhIkOaDqqGPLqyriYtrwppTG_tSHiRwmVA/formResponse";
+const LE = { sid: 502189007, ev: 549122963, detail: 2031713416, sec: 1412573981, scroll: 363275645, src: 85982330, dev: 613588815 };
+const t0 = Date.now();
+let logOff = !/(^|\.)ron-solutions\.jp$/.test(location.hostname) || navigator.webdriver; try { logOff = logOff || !!localStorage.getItem("acb_internal"); } catch (e) {}
+let sid = ""; try { sid = sessionStorage.getItem("acbsid") || ""; } catch (e) {}
+function log(ev, detail = "") {
+  if (logOff || !sid) return;
+  const b = new URLSearchParams();
+  b.append(`entry.${LE.sid}`, sid); b.append(`entry.${LE.ev}`, ev); b.append(`entry.${LE.detail}`, String(detail).slice(0, 200));
+  b.append(`entry.${LE.sec}`, String(Math.round((Date.now() - t0) / 1000))); b.append(`entry.${LE.src}`, "完了ページ"); b.append(`entry.${LE.dev}`, `${innerWidth}x${innerHeight}`);
+  try { if (navigator.sendBeacon && navigator.sendBeacon(LOGF, b)) return; } catch (e) {}
+  fetch(LOGF, { method: "POST", mode: "no-cors", body: b, keepalive: true }).catch(() => {});
+}
+if (!/[?&]sent=1/.test(location.search)) log("done", "完了ページを表示");
 const FS = "https://formsubmit.co/";
 // 担当へのメール通知（1回だけ）。FormSubmitは応答に20秒以上かかるため、登録フォームでは待たずにここから送る。ページを閉じても続くよう keepalive を付ける
 if (me.mail && !me.mailed) {
@@ -123,7 +138,7 @@ $("extra").addEventListener("submit", async (e) => {
   const btn = $("send2"); btn.disabled = true; btn.textContent = "送信しています";
   try {
     await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 文字の回答は回答シートへ
-    gtag("event", "aiconsulbase_extra");
+    gtag("event", "aiconsulbase_extra"); log("extra", "追加の質問に回答" + (file ? "（経歴書あり）" : ""));
     if (file) {  // 経歴書はメールで担当へ（FormSubmit。20〜30秒かかるので、その間は案内を出して待ってもらう）
       $("st2").textContent = "職務経歴書を送信しています。30秒ほどかかります。このままお待ちください。";
       const fd = new FormData();
