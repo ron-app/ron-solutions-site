@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag：ITコンサルBaseの登録完了ページ。この表示を登録完了として数える -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GT-PJRRPZ7L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'GT-PJRRPZ7L');
+  if (!/[?&]sent=1/.test(location.search)) gtag('event', 'itconsulbase_signup');  // 経歴書の送信から戻った時は数えない
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>ご登録ありがとうございました｜ITコンサルBase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 15px/1.95 "Noto Sans JP", sans-serif; letter-spacing: .03em; color: #1c1c1c; background: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+header { border-bottom: 1px solid #e2e0da; padding: 0 28px; height: 72px; display: flex; align-items: center; }
+.logo { font-family: "Noto Serif JP", "Yu Mincho", serif; font-weight: 700; font-size: 20px; letter-spacing: .04em; text-decoration: none; color: inherit; }
+main { flex: 1; max-width: 760px; margin: 0 auto; padding: clamp(48px, 8vw, 110px) 28px; width: 100%; }
+h1 { font-family: "Noto Serif JP", "Yu Mincho", serif; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.6; font-weight: 600; letter-spacing: .06em; }
+p { color: #5f5f5c; margin-top: 18px; }
+ol { list-style: none; margin: 36px 0; border-top: 1px solid #1c1c1c; }
+li { display: grid; grid-template-columns: 8em 1fr; gap: 16px; padding: 18px 4px; border-bottom: 1px solid #e2e0da; }
+li span { color: #5f5f5c; font-size: 13.5px; }
+li b { font-weight: 500; }
+.mark { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500; margin-bottom: 18px; }
+.mark::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff6b00; }
+a.btn, button.btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 0 24px; border: 0; background: #1c1c1c; color: #fff; text-decoration: none; font: 700 15px "Noto Sans JP", sans-serif; letter-spacing: .06em; cursor: pointer; }
+a.btn::after, button.btn::after { content: "→"; }
+button.btn:disabled { opacity: .6; cursor: default; }
+.blk { margin-top: 44px; border: 1px solid #1c1c1c; padding: 34px 28px 30px; position: relative; }
+.blk .st { position: absolute; top: -13px; left: 20px; background: #fff; padding: 0 12px; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; }
+.blk .st i { font-style: normal; color: #5f5f5c; font-weight: 400; margin-left: 8px; }
+.blk h2 { font-family: "Noto Serif JP", "Yu Mincho", serif; font-size: 20px; font-weight: 600; letter-spacing: .05em; line-height: 1.6; }
+.blk > p { margin-top: 8px; font-size: 14px; }
+.blk .btn { margin-top: 20px; min-width: min(320px, 100%); }
+.f { margin-top: 18px; }
+.f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 6px; color: #1c1c1c; }
+.f input[type=file] { width: 100%; border: 1px dashed #b3b1aa; padding: 14px 12px; font: 14px "Noto Sans JP", sans-serif; background: #f7f6f3; }
+.f input[type=text], .f input[type=url], .f select { width: 100%; min-height: 48px; border: 1px solid #cfcdc6; border-radius: 0; padding: 10px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: #1c1c1c; }
+.opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.opts label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid #cfcdc6; padding: 4px 11px; font-size: 13px; cursor: pointer; color: #1c1c1c; }
+.opts input { accent-color: #1c1c1c; }
+.opts label:has(input:checked) { border-color: #1c1c1c; background: #1c1c1c; color: #fff; }
+.note { font-size: 13px; margin-top: 10px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header><a class="logo" href="../">ITコンサルBase</a></header>
+<main>
+  <span class="mark">受け付けました</span>
+  <h1>ご登録ありがとうございました</h1>
+  <p id="lead">2営業日以内に、ご登録のメールアドレスへ面談の日程調整のご連絡をお送りします。届かない時は、迷惑メールのフォルダもご確認ください。</p>
+
+  <section class="blk" id="book" hidden>
+    <span class="st">STEP 1<i>1分</i></span>
+    <h2>面談の日程を選ぶ</h2>
+    <p>オンラインで30分です。ご都合のよい日時を選ぶと、その場で確定します。</p>
+    <a class="btn" id="booklink" target="_blank" rel="noopener">日程を選ぶ</a>
+    <p class="note">あとで選ぶ場合は、ご登録のメールアドレスにお送りするご案内からもお選びいただけます。</p>
+  </section>
+
+  <section class="blk" id="more">
+    <span class="st" id="morest">面談の前に<i>1分</i></span>
+    <h2>面談の前にお答えください</h2>
+    <p>いただいた内容をもとに、面談で合う案件をご紹介します。</p>
+    <form id="extra" novalidate>
+      <div class="f"><label for="status">現在の状況</label><select id="status"><option value="">選択してください</option><option>フリーランスとして活動中</option><option>独立を予定・検討中</option><option>在職中（副業の案件を探している）</option></select></div>
+      <div class="f"><span class="lb">得意な領域（複数選択可）</span><div class="opts"><label><input type="checkbox" name="area" value="構想策定・ITコンサル">構想策定・ITコンサル</label><label><input type="checkbox" name="area" value="PM・PMO">PM・PMO</label><label><input type="checkbox" name="area" value="SAP・基幹システム">SAP・基幹システム</label><label><input type="checkbox" name="area" value="セキュリティ・ガバナンス">セキュリティ・ガバナンス</label><label><input type="checkbox" name="area" value="生成AI・AI活用">生成AI・AI活用</label><label><input type="checkbox" name="area" value="戦略・M&A">戦略・M&amp;A</label><label><input type="checkbox" name="area" value="その他">その他</label></div></div>
+      <div class="f"><label for="when">稼働を始められる時期と稼働率</label><input id="when" type="text" placeholder="例：1月から、週3〜4日"></div>
+      <div class="f"><label for="cv">職務経歴書があれば添付してください</label><input id="cv" name="attachment" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx"><p class="note" style="margin-top:4px">PDF・Word・Excel・PowerPoint、10MBまで</p></div>
+      <button class="btn" type="submit" id="send2">この内容を送る</button>
+      <p class="note" id="st2" role="status"></p>
+    </form>
+  </section>
+
+  <p style="margin-top:36px"><a href="../" style="color:#5f5f5c;font-size:14px">トップに戻る</a></p>
+</main>
+<script>
+{
+// 面談の予約ページ（TimeRex）。URLを入れると「STEP 1 面談の日程を選ぶ」が出る。空の間はメールでのご案内だけを表示する
+const BOOK_URL = "";
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
+const E = { agree: 1503122467, name: 693798002, email: 1365522247, tel: 1004742869, other: 1042496414, src: 1096063865 };
+const $ = (id) => document.getElementById(id);
+let me = {}; try { me = JSON.parse(sessionStorage.getItem("acb") || "{}"); } catch (e) {}
+// 行動の記録（登録ページと同じ記録先・同じセッション番号。2026-12-20）
+const LOGF = "https://docs.google.com/forms/d/e/1FAIpQLSffq-CBNRdFKXQqPhIkOaDqqGPLqyriYtrwppTG_tSHiRwmVA/formResponse";
+const LE = { sid: 502189007, ev: 549122963, detail: 2031713416, sec: 1412573981, scroll: 363275645, src: 85982330, dev: 613588815 };
+const t0 = Date.now();
+let logOff = !/(^|\.)ron-solutions\.jp$/.test(location.hostname) || navigator.webdriver; try { logOff = logOff || !!localStorage.getItem("acb_internal"); } catch (e) {}
+let sid = ""; try { sid = sessionStorage.getItem("acbsid") || ""; } catch (e) {}
+function log(ev, detail = "") {
+  if (logOff || !sid) return;
+  const b = new URLSearchParams();
+  b.append(`entry.${LE.sid}`, sid); b.append(`entry.${LE.ev}`, ev); b.append(`entry.${LE.detail}`, String(detail).slice(0, 200));
+  b.append(`entry.${LE.sec}`, String(Math.round((Date.now() - t0) / 1000))); b.append(`entry.${LE.src}`, "完了ページ");  // 集計（behavior.py）がこの文字で完了ページの行を見分ける b.append(`entry.${LE.dev}`, `${innerWidth}x${innerHeight}`);
+  try { if (navigator.sendBeacon && navigator.sendBeacon(LOGF, b)) return; } catch (e) {}
+  fetch(LOGF, { method: "POST", mode: "no-cors", body: b, keepalive: true }).catch(() => {});
+}
+if (!/[?&]sent=1/.test(location.search)) log("done", "完了ページを表示");
+const FS = "https://formsubmit.co/";
+// 担当へのメール通知（1回だけ）。FormSubmitは応答に20秒以上かかるため、登録フォームでは待たずにここから送る。ページを閉じても続くよう keepalive を付ける
+if (me.mail && !me.mailed) {
+  me.mailed = 1; try { sessionStorage.setItem("acb", JSON.stringify(me)); } catch (e) {}
+  fetch(FS + "ajax/a.sakumoto@ron-solutions.jp", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(me.mail) }).catch(() => {});
+}
+if (BOOK_URL) {
+  $("book").hidden = false; $("booklink").href = BOOK_URL;
+  $("lead").textContent = "続けて、面談の日程をお選びください。";
+  $("morest").firstChild.textContent = "STEP 2";
+  $("booklink").addEventListener("click", () => gtag("event", "itconsulbase_book_click"));
+}
+const THANKS = '<p class="note" style="color:#1c1c1c;font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
+if (/[?&]sent=1/.test(location.search)) { $("extra").innerHTML = THANKS; $("more").querySelector("h2").hidden = true; $("more").querySelector("h2 + p").hidden = true; }
+else if (!me.email) $("more").hidden = true;  // 登録フォームを通らずに開いた時は、追加の質問を出さない（誰の回答か分からないため）
+$("extra").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const file = $("cv").files[0];
+  if (file && file.size > 10 * 1024 * 1024) { $("st2").textContent = "ファイルは10MBまでです。"; return; }
+  const areas = [...document.querySelectorAll('input[name="area"]:checked')].map((x) => x.value).join("・");
+  const parts = [["状況", $("status").value], ["得意領域", areas], ["稼働", $("when").value.trim()], ["経歴書", file ? "添付あり（" + file.name + "。メールで受信）" : ""]].filter((x) => x[1]);
+  if (!parts.length) { $("st2").textContent = "ご入力のうえ、送信してください。"; return; }
+  const ans = parts.map(([k, v]) => `${k}：${v}`).join(" ／ ");
+  const body = new URLSearchParams();
+  body.append(`entry.${E.agree}`, "上記に同意して登録する");
+  body.append(`entry.${E.name}`, me.name || ""); body.append(`entry.${E.email}`, me.email);
+  if (me.tel) body.append(`entry.${E.tel}`, me.tel);
+  body.append(`entry.${E.other}`, "【追加情報】" + ans);
+  body.append(`entry.${E.src}`, "追加情報（完了ページ・ITコンサルBase）");
+  const btn = $("send2"); btn.disabled = true; btn.textContent = "送信しています";
+  try {
+    await fetch(FORM, { method: "POST", mode: "no-cors", body });  // 文字の回答は回答シートへ
+    gtag("event", "itconsulbase_extra"); log("extra", "追加の質問に回答" + (file ? "（経歴書あり）" : ""));
+    if (file) {  // 経歴書はメールで担当へ（FormSubmit。20〜30秒かかるので、その間は案内を出して待ってもらう）
+      $("st2").textContent = "職務経歴書を送信しています。30秒ほどかかります。このままお待ちください。";
+      const fd = new FormData();
+      fd.append("_subject", "【ITコンサルBase】職務経歴書（" + (me.name || "") + "）"); fd.append("_captcha", "false"); fd.append("_template", "table");
+      fd.append("氏名", me.name || ""); fd.append("email", me.email); fd.append("回答", ans); fd.append("attachment", file, file.name);
+      const res = await fetch(FS + "a.sakumoto@ron-solutions.jp", { method: "POST", body: fd });
+      if (!res.ok) throw new Error(res.status);
+      gtag("event", "itconsulbase_cv");
+    }
+    $("extra").innerHTML = THANKS;
+  } catch (err) { btn.disabled = false; btn.textContent = "この内容を送る"; $("st2").textContent = "送信できませんでした。お手数ですが、info@ron-solutions.jp までメールでお送りください。"; }
+});
+}
+</script>
+</body>
+</html>
