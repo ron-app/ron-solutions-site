@@ -16,55 +16,62 @@
 <title>ご登録ありがとうございました｜AIコンサルBase</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
 <style>
+:root { --navy: #14234f; --act: #2358d1; --sub: #58617a; --line: #d3dcec; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font: 15px/1.95 "Noto Sans JP", sans-serif; letter-spacing: .03em; color: #1c1c1c; background: #fff; min-height: 100vh; display: flex; flex-direction: column; }
-header { border-bottom: 1px solid #e2e0da; padding: 0 28px; height: 72px; display: flex; align-items: center; }
-.logo { font-family: "Noto Serif JP", "Yu Mincho", serif; font-weight: 700; font-size: 20px; letter-spacing: .04em; text-decoration: none; color: inherit; }
-main { flex: 1; max-width: 760px; margin: 0 auto; padding: clamp(48px, 8vw, 110px) 28px; width: 100%; }
-h1 { font-family: "Noto Serif JP", "Yu Mincho", serif; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.6; font-weight: 600; letter-spacing: .06em; }
-p { color: #5f5f5c; margin-top: 18px; }
-ol { list-style: none; margin: 36px 0; border-top: 1px solid #1c1c1c; }
-li { display: grid; grid-template-columns: 8em 1fr; gap: 16px; padding: 18px 4px; border-bottom: 1px solid #e2e0da; }
-li span { color: #5f5f5c; font-size: 13.5px; }
-li b { font-weight: 500; }
-.mark { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500; margin-bottom: 18px; }
-.mark::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff6b00; }
-a.btn, button.btn { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 0 24px; border: 0; background: #1c1c1c; color: #fff; text-decoration: none; font: 700 15px "Noto Sans JP", sans-serif; letter-spacing: .06em; cursor: pointer; }
-a.btn::after, button.btn::after { content: "→"; }
-button.btn:disabled { opacity: .6; cursor: default; }
-.blk { margin-top: 44px; border: 1px solid #1c1c1c; padding: 34px 28px 30px; position: relative; }
-.blk .st { position: absolute; top: -13px; left: 20px; background: #fff; padding: 0 12px; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; }
-.blk .st i { font-style: normal; color: #5f5f5c; font-weight: 400; margin-left: 8px; }
-.blk h2 { font-family: "Noto Serif JP", "Yu Mincho", serif; font-size: 20px; font-weight: 600; letter-spacing: .05em; line-height: 1.6; }
-.blk > p { margin-top: 8px; font-size: 14px; }
-.blk .btn { margin-top: 20px; min-width: min(320px, 100%); }
-.f { margin-top: 18px; }
-.f > label, .f > .lb { display: block; font-weight: 500; font-size: 13.5px; margin-bottom: 6px; color: #1c1c1c; }
-.f input[type=file] { width: 100%; border: 1px dashed #b3b1aa; padding: 14px 12px; font: 14px "Noto Sans JP", sans-serif; background: #f7f6f3; }
-.f input[type=text], .f input[type=url], .f select { width: 100%; min-height: 48px; border: 1px solid #cfcdc6; border-radius: 0; padding: 10px 12px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: #1c1c1c; }
-.opts { display: flex; flex-wrap: wrap; gap: 6px; }
-.opts label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid #cfcdc6; padding: 4px 11px; font-size: 13px; cursor: pointer; color: #1c1c1c; }
-.opts input { accent-color: #1c1c1c; }
-.opts label:has(input:checked) { border-color: #1c1c1c; background: #1c1c1c; color: #fff; }
-.note { font-size: 13px; margin-top: 10px; }
+body { font: 15px/1.85 "Noto Sans JP", sans-serif; letter-spacing: .02em; color: var(--navy); background: #e4ebf7; min-height: 100vh; word-break: auto-phrase; }
+.in { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+header { background: #fff; } header .in { max-width: 1344px; height: 72px; display: flex; align-items: center; }
+.logo { font-weight: 700; font-size: 21px; line-height: 1; letter-spacing: .02em; text-decoration: none; color: var(--navy); }
+.logo i { font: 600 1.12em/1 Montserrat, sans-serif; letter-spacing: -.01em; } .logo i:last-child { color: var(--act); margin-left: 2px; }
+.top { background: linear-gradient(100deg, rgba(13,31,84,.95), rgba(19,46,120,.86) 46%, rgba(30,76,176,.42)), url(../../assets/hero.jpg) center 30%/cover #10235c; color: #fff; padding: 56px 0 128px; }
+.mark { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; }
+.mark svg { width: 26px; height: 26px; }
+h1 { font-size: clamp(23px, 3.6vw, 38px); line-height: 1.5; font-weight: 700; letter-spacing: .02em; margin-top: 10px; }
+#lead { margin-top: 10px; color: rgba(255,255,255,.9); }
+main.in { margin-top: -88px; padding-bottom: 72px; }
+.blk { background: #fff; padding: 32px 36px 36px; box-shadow: 0 10px 34px rgba(12,22,54,.16); }
+.blk + .blk { margin-top: 24px; }
+.blk .st { display: inline-block; background: var(--navy); color: #fff; padding: 3px 12px; font-size: 12.5px; font-weight: 700; line-height: 1.6; letter-spacing: .06em; }
+.blk .st i { font-style: normal; font-weight: 500; margin-left: 8px; }
+.blk h2 { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 10px; }
+.blk > p { margin-top: 4px; font-size: 14.5px; color: var(--sub); }
+.btn { display: flex; align-items: center; justify-content: center; gap: 12px; width: min(440px, 100%); min-height: 60px; margin: 22px auto 0; padding: 0 24px; border: 0; border-radius: 2px; background: var(--navy); color: #fff; text-decoration: none; font: 700 16px "Noto Sans JP", sans-serif; cursor: pointer; transition: transform .2s; }
+.btn::after { content: ""; width: 8px; height: 8px; border: solid; border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.btn:not(:disabled):hover { transform: translateY(-2px); }
+.btn:disabled { opacity: .6; cursor: default; }
+.btn:focus-visible, a:focus-visible, .opts label:has(:focus-visible) { outline: 3px solid var(--act); outline-offset: 2px; }
+.f { margin-top: 22px; }
+.f > label, .f > .lb { display: block; font-weight: 700; font-size: 14.5px; margin-bottom: 8px; }
+.f input[type=text], .f select, .f input[type=file] { width: 100%; min-height: 52px; border: 1px solid #b9c4d9; border-radius: 3px; padding: 10px 14px; font: 16px "Noto Sans JP", sans-serif; background: #fff; color: var(--navy); }
+.f input[type=file] { border-style: dashed; background: #f3f6fb; font-size: 14px; padding: 12px; }
+.f input[type=file]::file-selector-button { border: 1px solid var(--navy); border-radius: 2px; background: #fff; color: var(--navy); font: 700 13px "Noto Sans JP", sans-serif; padding: 5px 14px; margin-right: 12px; cursor: pointer; }
+.opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+.opts label { display: flex; align-items: center; gap: 9px; min-height: 48px; border: 1px solid var(--line); border-radius: 3px; background: #f3f6fb; padding: 4px 12px; font-size: 13.5px; font-weight: 700; line-height: 1.4; cursor: pointer; }
+.opts input { width: 16px; height: 16px; flex: none; accent-color: var(--navy); }
+.opts label:has(input:checked) { border-color: var(--navy); background: var(--navy); color: #fff; }
+.note { font-size: 13px; margin-top: 10px; color: var(--sub); }
+.blk > .note { text-align: center; margin-top: 12px; font-size: 13px; }
+.back { text-align: center; margin-top: 30px; } .back a { color: var(--navy); font-size: 14px; }
 [hidden] { display: none !important; }
+@media (max-width: 600px) { .in { padding: 0 16px; } header .in { height: 60px; } .logo { font-size: 19px; } .top { padding: 32px 0 116px; } #lead { font-size: 14px; } .blk { padding: 24px 18px 26px; } .blk h2 { font-size: 20px; } .opts { grid-template-columns: 1fr 1fr; } .opts label { font-size: 12.5px; padding: 4px 9px; gap: 7px; } }
 </style>
 </head>
 <body>
-<header><a class="logo" href="../">AIコンサルBase</a></header>
-<main>
-  <span class="mark">受け付けました</span>
+<header><div class="in"><a class="logo" href="../" aria-label="AIコンサルBase"><i>AI</i>コンサル<i>Base</i></a></div></header>
+<div class="top"><div class="in">
+  <span class="mark"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="13" r="11.5"/><path d="M8 13.4l3.4 3.4L18.2 10"/></svg>登録が完了しました</span>
   <h1>ご登録ありがとうございました</h1>
   <p id="lead">2営業日以内に、ご登録のメールアドレスへ面談の日程調整のご連絡をお送りします。届かない時は、迷惑メールのフォルダもご確認ください。</p>
-
+</div></div>
+<main class="in">
   <section class="blk" id="book" hidden>
     <span class="st">STEP 1<i>1分</i></span>
     <h2>面談の日程を選ぶ</h2>
-    <p>オンラインで30分です。ご都合のよい日時を選ぶと、その場で確定します。</p>
+    <p>オンラインで30分です。ご都合のよい日時をここからお選びください（予約ページが開きます）。</p>
     <a class="btn" id="booklink" target="_blank" rel="noopener">日程を選ぶ</a>
-    <p class="note">あとで選ぶ場合は、ご登録のメールアドレスにお送りするご案内からもお選びいただけます。</p>
+    <p class="note">合う日時がない場合は、そのままで大丈夫です。当社からご連絡して調整します。</p>
   </section>
 
   <section class="blk" id="more">
@@ -81,12 +88,12 @@ button.btn:disabled { opacity: .6; cursor: default; }
     </form>
   </section>
 
-  <p style="margin-top:36px"><a href="../" style="color:#5f5f5c;font-size:14px">トップに戻る</a></p>
+  <p class="back"><a href="../">トップに戻る</a></p>
 </main>
 <script>
 {
 // 面談の予約ページ（TimeRex）。URLを入れると「STEP 1 面談の日程を選ぶ」が出る。空の間はメールでのご案内だけを表示する
-const BOOK_URL = "";
+const BOOK_URL = "https://timerex.net/s/ron-solutions/e0929938";
 const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfc5sydYZWsAHmdYRismeBTYP4ul_hbLhGebE4FjMC03CdFXQ/formResponse";
 const E = { agree: 1503122467, name: 693798002, email: 1365522247, tel: 1004742869, other: 1042496414, src: 1096063865 };
 const $ = (id) => document.getElementById(id);
@@ -114,11 +121,14 @@ if (me.mail && !me.mailed) {
 }
 if (BOOK_URL) {
   $("book").hidden = false; $("booklink").href = BOOK_URL;
-  $("lead").textContent = "続けて、面談の日程をお選びください。";
+  $("lead").textContent = "続けて、下のボタンからオンライン面談の日程をお選びください。お選びいただかなかった場合は、2営業日以内に当社からもご連絡します。";
   $("morest").firstChild.textContent = "STEP 2";
-  $("booklink").addEventListener("click", () => gtag("event", "aiconsulbase_book_click"));
+  $("booklink").addEventListener("click", () => { gtag("event", "aiconsulbase_book_click"); log("book", "日程を選ぶを押した"); });
 }
-const THANKS = '<p class="note" style="color:#1c1c1c;font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
+// 登録フォームで選んだ分野は、最初からチェックを入れておく（同じことを2回聞かない）
+const PRE = [[/AI/, "生成AI・AI活用"], [/PM/, "PM・PMO"], [/業務改革/, "構想策定・ITコンサル"], [/SAP/, "SAP・基幹システム"], [/セキュリティ/, "セキュリティ・ガバナンス"]];
+(me.exp || []).forEach((v) => PRE.forEach(([re, to]) => { if (re.test(v)) document.querySelectorAll('input[name="area"]').forEach((x) => { if (x.value === to) x.checked = true; }); }));
+const THANKS = '<p class="note" style="font-size:15px">ありがとうございます。いただいた内容をもとに、面談で案件をご紹介します。</p>';
 if (/[?&]sent=1/.test(location.search)) { $("extra").innerHTML = THANKS; $("more").querySelector("h2").hidden = true; $("more").querySelector("h2 + p").hidden = true; }
 else if (!me.email) $("more").hidden = true;  // 登録フォームを通らずに開いた時は、追加の質問を出さない（誰の回答か分からないため）
 $("extra").addEventListener("submit", async (e) => {
