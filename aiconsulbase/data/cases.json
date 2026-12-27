@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:30:18+09:00",
+ "updated": "2026-12-28T06:30:11+09:00",
  "count": 83,
  "cases": [
   {
@@ -1739,6 +1739,22 @@
    "posted": "2026-12-01"
   },
   {
+   "id": "AB-532",
+   "title": "SaaS導入プロジェクトリード",
+   "category": "AI導入PM・PMO",
+   "industry": "",
+   "summary": "SaaS導入プロジェクトのリード業務。要件定義から実装までを統括し、納期・品質・コストを管理。",
+   "must": [],
+   "nice": [],
+   "reward": "〜99万円",
+   "reward_value": 99,
+   "remote": "一部リモート",
+   "area": "東京都内",
+   "utilization": "",
+   "start": "即日〜",
+   "posted": "2026-12-01"
+  },
+  {
    "id": "AB-465",
    "title": "CSIRT/SOC・セキュリティ支援",
    "category": "セキュリティ・ガバナンス",
@@ -1759,22 +1775,6 @@
    "utilization": "",
    "start": "12月~",
    "posted": "2026-11-30"
-  },
-  {
-   "id": "AB-449",
-   "title": "生成AI導入支援エンジニア",
-   "category": "生成AI開発・PoC",
-   "industry": "金融機関",
-   "summary": "LLM/AIエージェント/RAGを活用した業務組み込みの支援業務に携わる",
-   "must": [],
-   "nice": [],
-   "reward": "〜90万円",
-   "reward_value": 90,
-   "remote": "一部リモート",
-   "area": "東京都内",
-   "utilization": "",
-   "start": "即日",
-   "posted": "2026-11-27"
   }
  ],
  "examples": [
