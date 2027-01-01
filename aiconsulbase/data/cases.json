@@ -1,7 +1,44 @@
 {
- "updated": "2027-01-01T06:30:05+09:00",
- "count": 91,
+ "updated": "2027-01-02T06:30:11+09:00",
+ "count": 92,
  "cases": [
+  {
+   "id": "AB-1704",
+   "title": "ITインフラ運用の業務効率化プロジェクト",
+   "category": "ITコンサル・構想策定",
+   "industry": "",
+   "summary": "ITインフラ運用の自動化とAI活用を通じた業務効率化プロジェクトに参画。顧客との調整やチームマネジメントを担当。",
+   "must": [
+    "AWS設計・運用経験",
+    "チームマネジメント経験",
+    "顧客折衝経験",
+    "意思決定層との調整経験"
+   ],
+   "nice": [],
+   "reward": "〜90万円",
+   "reward_value": 90,
+   "remote": "出社中心",
+   "area": "東京都内",
+   "utilization": "1.0人月",
+   "start": "2027年1月~",
+   "posted": "2027-01-01"
+  },
+  {
+   "id": "AB-1677",
+   "title": "ゼロトラスト/SSE導入プロジェクトのPM・PMO",
+   "category": "セキュリティ・ガバナンス",
+   "industry": "",
+   "summary": "ゼロトラストおよびSSEの導入プロジェクトにおけるPM・PMOとして、全体の進行管理とステークホルダー調整を担当。",
+   "must": [],
+   "nice": [],
+   "reward": "〜103万円",
+   "reward_value": 103,
+   "remote": "出社中心",
+   "area": "東京都内",
+   "utilization": "",
+   "start": "ASAP~10月開始",
+   "posted": "2026-12-30"
+  },
   {
    "id": "AB-1619",
    "title": "金融システム開発プロジェクトのPM支援",
@@ -916,7 +953,7 @@
    "remote": "出社中心",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-22"
   },
   {
@@ -982,7 +1019,7 @@
    "remote": "出社中心",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-18"
   },
   {
@@ -1032,7 +1069,7 @@
    "remote": "出社中心",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-17"
   },
   {
@@ -1058,7 +1095,7 @@
    "remote": "一部リモート",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-17"
   },
   {
@@ -1080,7 +1117,7 @@
    "remote": "一部リモート",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-17"
   },
   {
@@ -1195,7 +1232,7 @@
    "remote": "一部リモート",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-15"
   },
   {
@@ -1542,7 +1579,7 @@
    "remote": "出社中心",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-09"
   },
   {
@@ -1585,7 +1622,7 @@
    "remote": "一部リモート",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-09"
   },
   {
@@ -1605,7 +1642,7 @@
    "remote": "出社中心",
    "area": "東京都内",
    "utilization": "",
-   "start": "2027年1月1日",
+   "start": "即日〜",
    "posted": "2026-12-09"
   },
   {
@@ -1882,7 +1919,7 @@
    "remote": "要相談",
    "area": "東京都内",
    "utilization": "50%",
-   "start": "2027-01-01",
+   "start": "即日〜",
    "posted": "2026-12-03"
   },
   {
@@ -1925,28 +1962,6 @@
    "utilization": "",
    "start": "12月or1月~長期",
    "posted": "2026-12-03"
-  },
-  {
-   "id": "AB-562",
-   "title": "SAP HCM/SF EC導入 UATサポートと運用手順書作成",
-   "category": "SAP・基幹システム",
-   "industry": "製造業",
-   "summary": "SAP HCMおよびSuccessFactors Employee Centralの導入プロジェクトにおけるUATサポートと運用手順書の作成業務。",
-   "must": [
-    "SAP HCMまたはSuccessFactors Employee Centra",
-    "業務マニュアル・運用手順書の作成経験",
-    "システム導入プロジェクトにおけるUATまたは運用設計支援経験",
-    "人事業務（異動・入退社・マスタ管理など）の基本知識",
-    "オンサイトでの業務遂行能力"
-   ],
-   "nice": [],
-   "reward": "〜117万円",
-   "reward_value": 117,
-   "remote": "出社中心",
-   "area": "東京都内",
-   "utilization": "100%",
-   "start": "2027年1月",
-   "posted": "2026-12-02"
   }
  ],
  "examples": [
